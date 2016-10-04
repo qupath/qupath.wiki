@@ -1,4 +1,4 @@
-Download QuPath for your platform (Windows, Linux, OS X) and install it 'as normal':
+Download QuPath for your platform (Windows, Linux, OS X) from the [Releases](https://github.com/qupath/qupath/releases/latest) page and install it 'as normal':
 
 * On **Windows**, double-click the installer
 * On **Linux**, download and extract the package
