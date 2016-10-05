@@ -1,3 +1,5 @@
+**MATLAB extension containing required scripts coming soon - the following instructions will make more sense when it is available...**
+
 There are two main approaches to use QuPath and MATLAB together interactively, each with pros and cons:
 
 1. **Launch QuPath from within MATLAB**
