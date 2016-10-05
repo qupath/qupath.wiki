@@ -4,6 +4,10 @@ This is the main place for **QuPath** documentation, to help you become familiar
 
 ![QuPath logo](wiki/images/qupath_128.png)
 
+## Download
+
+You can download QuPath from the [Latest Release](https://github.com/qupath/qupath/releases/latest) page.
+
 ## Features
 
 Below are some of the main features of the QuPath software.  If you want to learn more, please use the links on the right sidebar to get started.
