@@ -1,4 +1,13 @@
-## Tiling a whole slide image
+## Built-in examples
+
+Some built-in examples of possibly-useful scripts are distributed with QuPath under *Automate &rarr; Show sample scripts*.  These can then be opened up in a script editor and run or modified as required.
+
+
+## Additional examples
+
+Several other sample scripts are included below.
+
+### Tiling a whole slide image
 
 A common approach to handling whole slide images with 'general' image analysis software that can't handle large 2D images directory is to:
 
@@ -145,7 +154,7 @@ for (int z = 0; z < server.nZSlices(); z++) {
 
 
 
-## Showing a directory chooser
+### Showing a directory chooser
 It took a long time for QuPath to have a proper *Preferences* panel <img src="images/icons/Cog.png" width="25px"/>.  Before then, the clumsy workaround was to copy and paste a script such as the following one into QuPath's script editor, then run it:
 
 ```java
