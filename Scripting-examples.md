@@ -1,3 +1,146 @@
+## Tiling a whole slide image
+
+A common approach to handling whole slide images with 'general' image analysis software that can't handle large 2D images directory is to:
+
+1. Break the image into tiles of a fixed size, at a specified resolution
+2. Save the tiles as separate images
+3. Apply processing to each image tile as required
+4. Reassemble a result from the tiles
+
+The following script shows one way in which the first of these steps can be accomplished by QuPath.
+
+```java
+
+/**
+ * Script to split a whole slide image into tiles, saving each tile as a separate image.
+ *
+ * Two things are notable about this script:
+ *  - The location from which each tile was obtained (in terms of pixel values in the full-resolution image)
+ *    is encoded in the filename
+ *  - ImageJ is used to write the output images
+ *
+ *  The significance of using ImageJ to write TIFF images (rather than, say, ImageIO to write PNGs or JPEGs)
+ *  is that this enables the storage of additional metadata, i.e. pixel sizes and coordinates.
+ */
+
+import ij.IJ
+import ij.ImagePlus
+import qupath.imagej.images.servers.ImagePlusServer
+import qupath.imagej.images.servers.ImagePlusServerBuilder
+import qupath.lib.images.servers.ImageServer
+import qupath.lib.regions.RegionRequest
+import qupath.lib.scripting.QP
+
+import java.awt.image.BufferedImage
+
+/*
+ * Adjustable parameters
+ */
+int tileWidthPixels = 1000  // Width of (final) output tile in pixels
+int tileHeightPixels = tileWidthPixels // Width of (final) output tile in pixels
+double downsample = 10      // Downsampling used when extracting tiles
+String format = "tif"       // Format of the output image - TIFF or ZIP is best for ImageJ to preserve pixel sizes
+String dirOutput = null     // BE SURE TO ADD AN OUTPUT DIRECTORY HERE!!!
+
+int maxErrors = 20          // Maximum number of errors... to avoid trying something doomed forever
+int minImageDimension = 16  // If a tile will have a width or height < minImageDimension, it will be skipped
+                            // This is needed to avoid trying to read/write images that are too tiny to be useful (and may even cause errors)
+
+//-------------------------------------------------------
+
+/*
+ * Processing
+ */
+
+// Check we have an output directory
+if (dirOutput == null) {
+    println("Be sure to set the 'dirOutput' variable!")
+    return
+}
+
+// Initialize error counter
+int nErrors = 0
+
+// Get the image server
+ImageServer<BufferedImage> serverOriginal = QP.getCurrentImageData().getServer()
+
+// Get an ImagePlus server
+ImagePlusServer server = ImagePlusServerBuilder.ensureImagePlusWholeSlideServer(serverOriginal)
+
+// Ensure convert the format to a file extension
+String ext
+if (format.startsWith("."))
+    ext = format.substring(1).toLowerCase()
+else
+    ext = format.toLowerCase()
+
+// Extract useful variables
+String path = server.getPath()
+String serverName = serverOriginal.getShortServerName()
+double tileWidth = tileWidthPixels * downsample
+double tileHeight = tileHeightPixels * downsample
+
+// Loop through the image - including z-slices (even though there's normally only one...)
+int counter = 0;
+for (int z = 0; z < server.nZSlices(); z++) {
+    for (double y = 0; y < server.getHeight(); y += tileHeight) {
+
+        // Compute integer y coordinates
+        int yi = (int)(y + 0.5)
+        int y2i = (int)Math.min((int)(y + tileHeight + 0.5), server.getHeight());
+        int hi = y2i - yi
+
+        // Check if we requesting a region that is too small
+        if (hi / downsample < minImageDimension) {
+            println("Image dimension < " + minImageDimension + " - skipping row")
+            continue
+        }
+
+        for (double x = 0; x < server.getWidth(); x += tileWidth) {
+
+            // Compute integer x coordinates
+            int xi = (int)(x + 0.5)
+            int x2i = (int)Math.min((int)(x + tileWidth + 0.5), server.getWidth());
+            int wi = x2i - xi
+
+            // Create request
+            RegionRequest request = RegionRequest.createInstance(path, downsample, xi, yi, wi, hi, z, 0)
+
+            // Check if we requesting a region that is too small
+            if (wi / downsample < minImageDimension) {
+                // Only print warning if we've not skipped this before
+                if (y > 0)
+                    println("Image dimension < " + minImageDimension + " - skipping column")
+                continue
+            }
+
+            // Surround with try/catch in case the server gives us trouble
+            try {
+                // Read the image region
+                ImagePlus imp = server.readImagePlusRegion(request).getImage(false)
+                // Get a suitable file name
+                String name = String.format("%s (d=%.2f, x=%d, y=%d, w=%d, h=%d, z=%d).%s", serverName, downsample, xi, yi, wi, hi, z, ext)
+                // Create an output file
+                File file = new File(dirOutput, name)
+                // Save the image
+                IJ.save(imp, file.getAbsolutePath())
+                // Print progress
+                counter++
+                println("Written tile " + counter + " to " + file.getAbsolutePath())
+            } catch (Exception e) {
+                // Check if we have had a sufficient number of errors to just give up
+                nErrors++;
+                if (nErrors > maxErrors) {
+                    println("Maximum number of errors exceeded - aborting...")
+                    return
+                }
+                e.printStackTrace()
+            }
+        }
+    }
+}
+
+```
 
 
 
