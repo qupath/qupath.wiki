@@ -6,6 +6,8 @@ Download QuPath for your platform (Windows, Linux, OS X) from the [Releases](htt
 
 Once you have done this, it is a good idea to set the **maximum memory** available to QuPath before starting to analyze any large images.  See [Setting memory limits](Troubleshooting#setting-memory-limits) for more information.
 
+> Note: If you are installing QuPath on a **Mac**, you might also want to install the [macOS extension](https://github.com/qupath/qupath-extension-macOS), so that QuPath can be used as the default viewer for selected file types.
+
 ## Troubleshooting
 
 ### macOS
