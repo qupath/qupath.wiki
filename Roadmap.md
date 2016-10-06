@@ -1,12 +1,14 @@
+As you may have seen, documentation here is patchy (starts off complete, but peters off towards the middle) and the 'release' still claims to be 'beta'.
+
 The following is a very broad overview of what is planned over the next few months:
 
 ### Early October 2016
 
-* Add pre-release version of QuPath to GitHub for early testing & feedback
+* ~~Add pre-release version of QuPath to GitHub for early testing & feedback~~ (done [here](https://github.com/qupath/qupath/releases))
+* ~~Set up user forum~~ (a [Google group](https://groups.google.com/forum/#!forum/qupath-users) now exists)
 * Add sample QuPath extensions, e.g.
   * QuPath-MATLAB integration
   * Prototype RNAscope analysis
-* Set up user forum
 
 ### End of October 2016
 
