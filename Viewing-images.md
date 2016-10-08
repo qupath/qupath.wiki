@@ -55,9 +55,9 @@ Gesture controls can also be applied to touchscreens.
 
 
 #### 3D mice
-If you have a 3D mouse, this can be used to navigate slides - tilting to move, and twisting to zoom.  This requires an extension using [https://github.com/jinput/jinput](JInput).
+If you have a 3D mouse, this can (possibly, with some luck) be used to navigate slides - tilting to move, and twisting to zoom.  This requires an extension using [https://github.com/jinput/jinput](JInput).
 
-So far, this has only been tested with a [SpaceNavigator](http://www.3dconnexion.co.uk/products/spacemouse/spacenavigator.html).
+> So far, 3D mouse support has only been tested successfully with a [SpaceNavigator](http://www.3dconnexion.co.uk/products/spacemouse/spacenavigator.html) on a Mac.  Tests have been less successful so far on Windows or using a [SpacePilot](http://www.3dconnexion.co.uk/products/spacemouse/spacepilot-pro.html) - possibly because of [this known issue with JInput](http://bytebites.com/articles/jinput3dconnexion).
 
 
 #### Graphics tablets
