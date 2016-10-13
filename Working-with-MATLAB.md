@@ -13,16 +13,23 @@ This section explains how to get started with both methods, and describes some o
 
 > Here we focus on interactive use of QuPath and MATLAB together.  The [MATLAB Compiler SDK](http://uk.mathworks.com/help/compiler_sdk/gs/create-a-net-application-with-matlab-code.html) offers another way (untested with QuPath!) to combine MATLAB and Java code.
 
+
+## Getting started
+
+To begin:
+
+* Download and install the [**QuPath MATLAB extension**](https://github.com/qupath/qupath-matlab-extension).
+* From within QuPath, run *Extensions &rarr; MATLAB &rarr; Export MATLAB scripts* and select a directory into which the MATLAB ```.m``` files should be exported
+
+
 ## Launch QuPath from within MATLAB
 
-
-### Download the MATLAB-QuPath helper scripts
-
+This section describes how to launch QuPath from inside MATLAB, effectively using QuPath as a whole slide viewer for MATLAB.
 
 ### Run the MATLAB-QuPath setup script from within MATLAB
-Next, MATLAB needs to set the Java classpath so that it knows where all QuPath's requirements lie.
+First, MATLAB needs to set the Java classpath so that it knows where all QuPath's requirements lie.
 
-This can be done by opening a MATLAB command prompt and running the script:
+This can be done by opening a MATLAB command prompt, navigating to the location of the scripts downloaded previously, and running the following:
 ```matlab
 setup_qupath
 ```
@@ -72,9 +79,25 @@ qupath = QuPath.getInstance()
 This should lead to an instance of QuPath being started up from inside MATLAB.
 
 
+### Try a demo script
+
+Open an image within QuPath, and try to control it from within MATLAB using the ```qupath``` object.
+
+Two demo scripts are provided in the directory that you downloaded to show what is involved: ```qupath_superpixels_script.m``` and ```qupath_tma_script.m```.
+
+Both require an image to be opened.  The second script also requires a TMA images, which has been dearrayed within QuPath.
+
+> Warning!  There may be some native library issues setting up MATLAB and OpenSlide, which prevents using OpenSlide for whole slide image reading with MATLAB.  Stay tuned for a workaround coming soon...
+
 
 ## Control MATLAB from inside QuPath
 Starting with **2016b**, MATLAB comes with a [MATLAB Engine API for Java](https://uk.mathworks.com/help/matlab/matlab-engine-api-for-java.html).  This makes it possible to send variables from within QuPath to a running MATLAB session, manipulate them within MATLAB if necessary, and pull back the results if required.
+
+
+### Update QuPath configuration
+
+
+### Set path to MATLAB engine
 
 
 ### Start a shared MATLAB session
@@ -85,9 +108,5 @@ Start up a MATLAB session, and run the following command at the command prompt:
 matlab.engine.shareEngine
 ```
 
-### Install the QuPath-MATLAB helper script
-
 
 ### Create Groovy scripts to exchange data
-
-
