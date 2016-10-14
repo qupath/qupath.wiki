@@ -23,9 +23,11 @@ The commands described here are accessible from the *ImageJ toolbar button* in Q
 
 In general, ImageJ can't open whole slide images directly - the images are just too big (often up to 40 GB when uncompressed), and ImageJ requires all that to be read into the computer's RAM.  QuPath gets around this by quickly pulling out only the bits of the image that it needs at any one moment, and remembering what it has seen before for as long as its memory can cope with.
 
-Using the excellent [Bio-Formats plugin](https://www.openmicroscopy.org/site/support/bio-formats5.1/users/imagej/) it's possible to open some cropped regions of whole slide images within ImageJ, but this involves entering the coordinates for the desired region - which isn't always very easy to do.
+Using the excellent [Bio-Formats plugin for ImageJ](https://www.openmicroscopy.org/site/support/bio-formats5.1/users/imagej/) it's possible to open some cropped regions of whole slide images within ImageJ, but this involves entering the coordinates for the desired region - which isn't always very easy to do.
 
 The alternative is to open the image within QuPath, and interactively draw an annotation around any region of interest.  Then by clicking on the *Send region to ImageJ* command <img src="images/icons/Extract_image.png" width="25px"/>, ImageJ can be launched and passed the pixels from within the selected region.
+
+> By default, QuPath does not offer support for all the same image formats as Bio-Formats.  However there is also a [QuPath Bio-Formats extension](https://github.com/qupath/qupath-bioformats-extension) in development to help add Bio-Formats support to QuPath as well.
 
 #### Sending an image region to ImageJ
 ![Sending an image region to ImageJ](images/imagej_send_region.jpg)
