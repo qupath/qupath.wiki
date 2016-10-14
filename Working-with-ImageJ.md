@@ -108,12 +108,21 @@ Because QuPath keeps its own version of ImageJ internally, which does not match 
 Sometimes, after you've got an image into ImageJ and done some processing there, you might want to get some information back.  Currently, there are two custom ImageJ plugins provided by QuPath that will allow you to do this.  These are found inside ImageJ's *Plugins* menu (probably at the bottom).
 
 #### Send ROI to QuPath
-This will take whichever ROI is currently active in ImageJ, and send it to QuPath as an annotation object.  All rescaling etc. will happen automatically.
+
+![Sending a ROI from ImageJ to QuPath](images/imagej_return_roi.jpg)
+
+Running *Plugins &rarr; Send ROI to QuPath* will take whichever ROI is currently active in ImageJ, and send it to QuPath as an annotation object.  All rescaling etc. will happen automatically.
+
 
 #### Send Overlay to QuPath
-This will take **all** the ROIs on the current ImageJ overlay, and send them back to QuPath as either annotation or detection objects.  Furthermore, the measurement list for each object can optionally be populated by ImageJ measurements, according to ImageJ's *Analyze &rarr; Set Measurements* specifications - in the same ways as this command is used to specify measurements for the *Analyze &rarr; Analyze Particles...* command.
+
+![Sending an overlay from ImageJ to QuPath](images/imagej_return_overlay.jpg)
+
+Running *Plugins &rarr; Send Overlay to QuPath* will take **all** the ROIs on the current ImageJ overlay, and send them back to QuPath as either annotation or detection objects.  Furthermore, the measurement list for each object can optionally be populated by ImageJ measurements, according to ImageJ's *Analyze &rarr; Set Measurements* specifications - in the same ways as this command is used to specify measurements for the *Analyze &rarr; Analyze Particles...* command.
 
 This provides a way to (for example) run some custom cell detection plugin written for ImageJ, which ends up putting the detected cells only an overlay, and then send back the results to QuPath.
+
+> The *Analyze Particles* command has the option of creating ROIs and adding them to an overlay - so this can be a good step along the way to creating an overlay in a QuPath-friendly format.
 
 
 ## Running macros
