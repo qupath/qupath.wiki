@@ -21,8 +21,12 @@ Provided access to many more [file formats](http://www.openmicroscopy.org/site/s
 ### [QuPath MATLAB extension](https://github.com/qupath/qupath-matlab-extension/releases/latest)
 Provides helpful scripts and tools for using QuPath and MATLAB together.
 
+<img src="https://github.com/qupath/qupath/wiki/images/qupath_matlab.jpg" height="200">
+
 ### [QuPath macOS extension](https://github.com/qupath/qupath-macOS-extension/releases/latest)
 Enables QuPath to open files on macOS/OSX from the Finder, by creating file associations.
+
+<img src="https://github.com/qupath/qupath-macOS-extension/raw/master/images/macos_default_association.png" height="200">
 
 ### [QuPath Weka extension](https://github.com/qupath/qupath-weka-extension/releases/latest)
 Provides access to the classifiers provided by the popular data mining library [Weka](http://www.cs.waikato.ac.nz/ml/weka/) (installed separately), and also to export data in a Weka-friendly format for further exploration using Weka's *Explorer* tool.
