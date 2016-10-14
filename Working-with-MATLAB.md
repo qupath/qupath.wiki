@@ -184,7 +184,7 @@ Finally, you should now be able to write Groovy scripts to send data to MATLAB, 
 
 The first example to try is shown below, and also found within *Extensions &rarr; MATLAB &rarr; Groovy MATLAB samples &rarr; MATLAB Hello*
 
-```
+```groovy
 /**
  * Demo script to check QuPath can talk to MATLAB in a friendly way.
  *
