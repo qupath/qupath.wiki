@@ -103,7 +103,7 @@ Both require an image to be opened.  The second script also requires a TMA image
 
 > Warning!  There may be some native library issues setting up MATLAB and OpenSlide, which prevents using OpenSlide for whole slide image reading with MATLAB.
 
-> See the [Extensions](http://go.qub.ac.uk/qupath-extensions) for any alternative image readers that may be added to QuPath.
+> See the [Extensions](http://go.qub.ac.uk/qupath-extensions) for any alternative image readers that may be added to QuPath.  In particular, check out the [QuPath Bio-Formats Extension](https://github.com/qupath/qupath-bioformats-extension/releases/latest) for a Java-based image reader that supports many different file formats.
 
 
 ## Option #2: Control MATLAB from inside QuPath
