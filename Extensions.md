@@ -15,18 +15,18 @@ Installing an extension is easy.  Unless otherwise specified, it should involve 
 
 ## Available extensions
 
-### [QuPath Bio-Formats extension](https://github.com/qupath/qupath-bioformats-extension/releases/latest)
+### [QuPath Bio-Formats extension](https://github.com/qupath/qupath-bioformats-extension)
 Provided access to many more [file formats](http://www.openmicroscopy.org/site/support/bio-formats5.2/supported-formats.html) from within QuPath.
 
-### [QuPath MATLAB extension](https://github.com/qupath/qupath-matlab-extension/releases/latest)
+### [QuPath MATLAB extension](https://github.com/qupath/qupath-matlab-extension)
 Provides helpful scripts and tools for using QuPath and MATLAB together.
 
 <img src="https://github.com/qupath/qupath/wiki/images/qupath_matlab.jpg" height="200">
 
-### [QuPath macOS extension](https://github.com/qupath/qupath-macOS-extension/releases/latest)
+### [QuPath macOS extension](https://github.com/qupath/qupath-macOS-extension)
 Enables QuPath to open files on macOS/OSX from the Finder, by creating file associations.
 
 <img src="https://github.com/qupath/qupath-macOS-extension/raw/master/images/macos_default_association.png" height="200">
 
-### [QuPath Weka extension](https://github.com/qupath/qupath-weka-extension/releases/latest)
+### [QuPath Weka extension](https://github.com/qupath/qupath-weka-extension)
 Provides access to the classifiers provided by the popular data mining library [Weka](http://www.cs.waikato.ac.nz/ml/weka/) (installed separately), and also to export data in a Weka-friendly format for further exploration using Weka's *Explorer* tool.
