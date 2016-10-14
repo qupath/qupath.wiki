@@ -210,3 +210,9 @@ try {
 Running this script from within QuPath's script editor should result both in a friendly message being printing, and also a variable ```a``` appearing within the running MATLAB session.
 
 Other - arguably more interesting - example scripts, which require images to be open, are provided within the *Extensions &rarr; MATLAB &rarr; Groovy MATLAB samples* menu.
+
+
+#### Example of using MATLAB from QuPath
+![Running k-means clustering using MATLAB and QuPath](images/qupath_matlab.jpg)
+
+The screenshot above shows an example of calling MATLAB's k-means clustering applied to features calculated using QuPath's cell detection and (smoothed) feature computations.
