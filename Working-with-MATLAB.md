@@ -27,6 +27,10 @@ To begin using either method:
 * Download and install the [**QuPath MATLAB extension**](https://github.com/qupath/qupath-matlab-extension).
 * From within QuPath, run *Extensions &rarr; MATLAB &rarr; Export MATLAB scripts* and select a directory into which the MATLAB ```.m``` files should be exported
 
+> These instructions have so far only been tested on macOS!
+
+> Please report it on the [user group](https://groups.google.com/forum/#!forum/qupath-users), or raise an [Issue](https://github.com/qupath/qupath/issues), if they don't work on other platforms.
+
 
 ## Option #1: Launch QuPath from within MATLAB
 
