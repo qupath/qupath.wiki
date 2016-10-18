@@ -10,7 +10,7 @@ QuPath can handle a wide range of image formats, including many whole slide form
     * Trestle (.tif)
     * Ventana (.bif, .tif)
     * Generic tiled TIFF (.tif)
-* TIFF
+* ImageJ TIFF
 * JPEG
 * PNG
 
