@@ -2,6 +2,7 @@
 
 1. [[What is QuPath?]]
  * [[System requirements]]
+ * [[Supported image formats]]
  * [[Installing QuPath]]
  * [[Roadmap]]
  * [[Extensions]]
