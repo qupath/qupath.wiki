@@ -7,6 +7,54 @@ Some built-in examples of possibly-useful scripts are distributed with QuPath un
 
 Several other sample scripts are included below.
 
+
+### Exporting detection centroids
+
+At the time of writing, QuPath does not make it easy to export cell locations for spatial analysis.
+
+This may change... however, in the meantime the following script can be used:
+
+```groovy
+
+// Export the centroids for all detections, along with their classifications
+
+// Set this to true to use a nucleus ROI, if available
+boolean useNucleusROI = true
+
+// Start building a String with a header
+sb = new StringBuilder("Class\ty\tx\n")
+
+// Loop through detections
+int n = 0
+for (detection in getDetectionObjects()) {
+    def roi = detection.getROI()
+    // Use a Groovy metaClass trick to check if we can get a nucleus ROI... if we need to
+    // (could also use Java's instanceof qupath.lib.objects.PathCellObject)
+    if (useNucleusROI && detection.metaClass.respondsTo(detection, "getNucleusROI") && detection.getNucleusROI() != null)
+        roi = detection.getNucleusROI()
+    // ROI shouldn't be null... but still feel I should check...
+    if (roi == null)
+        continue
+    // Get class
+    def pathClass = detection.getPathClass()
+    def className = pathClass == null ? "" : pathClass.getName()
+    // Get centroid
+    double cx = roi.getCentroidX()
+    double cy = roi.getCentroidY()
+    // Append to String
+    sb.append(String.format("%s\t%.2f\t%.2f\n", className, cx, cy))
+    // Count
+    n++
+}
+
+// Don't print if you've many objects - might take too long...
+if (n <= 5000)
+    println(sb)
+else
+    println("Best not print " + n + " centroids - perhaps you should try writing them to a file instead?")
+```
+
+
 ### Tiling a whole slide image
 
 A common approach to handling whole slide images with 'general' image analysis software that can't handle large 2D images directory is to:
@@ -18,7 +66,7 @@ A common approach to handling whole slide images with 'general' image analysis s
 
 The following script shows one way in which the first of these steps can be accomplished by QuPath.
 
-```java
+```groovy
 
 /**
  * Script to split a whole slide image into tiles, saving each tile as a separate image.
