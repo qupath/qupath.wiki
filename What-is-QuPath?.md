@@ -79,7 +79,7 @@ QuPath incorporates optional view tracking to help with studies like these.  See
 #### QuPath is free, open & extensible
 It's free & open source - you can make it do something else if you like!
 
-The easiest way to start is by scripting.  See the [[Automation]] section to get started, and in particular [[Groovy scripting with IntelliJ]] to find out how to set up scripting with all the benefits of a full IDE.
+The easiest way to start is by scripting.  See the [[Automation]] section to get started, and in particular [[Advanced scripting with IntelliJ]] to find out how to set up scripting with all the benefits of a full IDE.
 
 
 #### Supporting QuPath can help cancer research
