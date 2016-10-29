@@ -10,12 +10,9 @@ The following is a very broad overview of what is planned over the next few mont
   * QuPath-MATLAB integration
   * Prototype RNAscope analysis
 
-### End of October 2016
-
-* First 'official' QuPath release (same version as used for submitted research paper)
-
 ### November 2016
 
+* First 'official' QuPath release (same version as used for submitted research paper)
 * Improved user documentation, with more tutorials & screencasts
 * Developer documentation & API stabilization
 
