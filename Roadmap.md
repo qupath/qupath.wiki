@@ -6,9 +6,7 @@ The following is a very broad overview of what is planned over the next few mont
 
 * ~~Add pre-release version of QuPath to GitHub for early testing & feedback~~ (done [here](https://github.com/qupath/qupath/releases))
 * ~~Set up user forum~~ (a [Google group](https://groups.google.com/forum/#!forum/qupath-users) now exists)
-* Add sample QuPath extensions, e.g.
-  * QuPath-MATLAB integration
-  * Prototype RNAscope analysis
+* ~~Examples of QuPath extensions~~ (now available under [[Extensions]])
 
 ### November 2016
 
