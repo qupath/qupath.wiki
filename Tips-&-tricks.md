@@ -1,3 +1,5 @@
+This section contains a (growing) list of tips for working with QuPath effectively - mostly by using shortcuts or not-entirely-obvious features and options.
+
 ## Find commands quickly
 
 Pressing ```Ctrl + L``` (or ```Cmd + L``` on a Mac) brings up the *Command List*.  This is a much more effective way to find commands than searching through the menus.  It is described under [[Getting help]].
@@ -48,3 +50,24 @@ Remember there are [various ways to set annotation classifications](Object-class
 
 ![Set class of annotation by shift + right-click](images/classify_annotation_circle_menu_small.jpg)
 
+
+#### Annotate with restraint
+
+When training a detection classifier, it can be tempting to select large 'easy' areas - and neglect fiddly, awkward areas that are harder to draw around.  Don't!  This can horribly bias the training data, and will harm performance.  It will also mean that training may be slower, because it is based on a huge amount of training data... although much of it is the same.
+
+#### Select features cautiously
+
+It can be tempting to just create classifiers using all available features and default settings.  That may be ok, but it's unlikely to be 'best'.  Consider looking through the features (under the *Advanced options*), and choosing them more cautiously.  If some features are highly correlated with others (e.g. perimeter and area), it may be best to choose only one of these.
+
+You might also consider using a tool such as [Weka](http://www.cs.waikato.ac.nz/ml/weka/) to help perform feature selection.  The [QuPath Weka Extension](https://github.com/qupath/qupath-weka-extension) can help you get your data into the right format.
+
+#### Delete unnecessary features entirely
+
+If you identify that certain features are not needed, consider removing them entirely.  This will mean that QuPath needs less memory, and may perform better - and give smaller file sizes.  This can be done using the *Measure &rarr; Show measurement manager* command.
+
+**However**, it is **essential** that you don't use features for classification in one image which are unavailable (or deleted) in an other image where the classifier will be used.  The classification may still run - but is unlikely to perform very well.
+
+
+#### Sub-sample where necessary
+
+Classification is often very fast whenever few training objects are available, but may slow down considerably as more training annotations are created.  In this case, consider subsampling the training data.  This can be done by reducing the *Training set split* value under *Advanced options*.  Setting this to 50% will mean that only half the detections falling inside your annotations will be used for training.  However, very often this is not a bad thing since many of the detections are similar to one another - indeed, often they fall next to one another in the same annotation, and probably have very similar features.  So not much is lost this way, and classification speed may improve considerably.
