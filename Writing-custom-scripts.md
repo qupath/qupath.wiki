@@ -13,7 +13,7 @@ The scripts produced by QuPath are created for a particular programming language
 
 > **Other scripting languages**
 
-> It's also possible to scripting languages other than Groovy.  To switch to [Javascript](http://www.w3schools.com/js/), simply open the *Script Editor* and select *Language &rarr; Javascript*.  The information [here](https://docs.oracle.com/javase/8/docs/technotes/guides/scripting/nashorn/api.html) might also be useful to understand how Javascript works with Java.
+> It's also possible to scripting languages other than Groovy.  To switch to [Javascript](http://www.w3schools.com/js/), simply open the *Script Editor* and select *Language &rarr; Javascript*.  The information [here](https://docs.oracle.com/javase/8/docs/technotes/guides/scripting/nashorn/api.html) might be useful to understand how Javascript works with Java.
 
 > Alternatively, the [[Data exchange]] contains information on how to use QuPath with [Python](Working-with-Python), [MATLAB](Working-with-MATLAB) or the [ImageJ macro language](Working-with-ImageJ).
 
@@ -35,9 +35,12 @@ n = nObjects()
 print("I have " + n + " objects in total")
 ```
 
-This section does not try to explain all the principles of scripting, or programming in general - a bit of googling can find many tutorials for this.  So here we focus on the specifics of scripting in QuPath, after the following three poitns of introduction:
+This section does not try to explain all the principles of scripting, or programming in general - a bit of googling can find many tutorials for this.  So here we focus on the specifics of scripting in QuPath, after the following three points of introduction:
 
-* ```nObjects()``` and ```print()``` are **methods** (sometimes called **functions**).  Methods *do* something, and sometimes require extra information (provided between the parentheses) and sometimes return a result.
+* ```nObjects()``` and ```print()``` are **methods** (sometimes called **functions**).  Characteristics of methods are that they:
+    * *do* something
+    * sometimes require extra information (provided between the parentheses), and
+    * sometimes return a result.
 * ```n``` is a **variable**.  It represents the result of whatever ```nObjects()``` returns, i.e. the number of objects in the image.  ```=``` is the *assignment operator* that makes this happen.
 * Text is referred to as a **string**.  Strings are created by putting text inside double quotes (or, optionally, in single quotes).  It is possible to make a longer string by concatenating parts using the ```+``` operator.
 
@@ -65,7 +68,7 @@ Things get more interesting whenever we start to 'loop' through objects of parti
 
 For example, this script loops through all the annotation objects and prints out a representation of the object.
 
-> For more about 'for' loops in Groovy, see the documentation [here](http://groovy-lang.org/semantics.html#_looping_structures).
+> To learn more about ```for``` loops in Groovy, see the documentation [here](http://groovy-lang.org/semantics.html#_looping_structures).
 
 ``` java
 for (annotation in getAnnotationObjects()) {
@@ -75,7 +78,7 @@ for (annotation in getAnnotationObjects()) {
 
 > **Warning!** Printing all detection objects is generally not a good idea, since there may be many very detections - and printing many thousands of lines can be very slow.
 
-Alternatively, a representation of some particular property of the annotation could be printed instead.  The following script prints the ROI:
+Alternatively, a representation of some particular property of the annotation could be printed instead.  The following script prints the ROI, rather than the object itself:
 
 ``` java
 for (annotation in getAnnotationObjects()) {
@@ -127,19 +130,19 @@ for (detection in getDetectionObjects()) {
 print("Number of tumor detections: " + nTumor)
 ```
 
-By using the ```isAncestorOf``` method built-in to each classification, then a check is performed to see whether the classification of the object is either equal to or derived from the tumor classification.  The method returns ```true``` if either of these is the case.
+By using the ```isAncestorOf``` method built-in to each classification, a check is performed to see whether the classification of the object is either equal to or derived from the tumor classification.  The method returns ```true``` if either of these is the case.
 
 If derived classifications were not used, the two scripts give the same results.  Therefore for most applications it is safest to use the more exact second script, and test for ancestry - since that is likely to be what is expected.
 
 > The way classifications are represented is very QuPath-specific, and it is not immediately obvious why ```isAncestorOf``` should work - or even that the method exists.
 
-> However, please don't let this put you off scripting.  It is important to be aware that such gotchas exist, however the situation is not hopeless.  The [[Advanced scripting with IntelliJ]] section shows you how you can set things up to be able to quickly check the QuPath source code to find out how things are implemented and what methods are available.
+> However, please don't let this put you off scripting.  It is important to be aware that such gotchas exist, however the situation is not hopeless.  The [[Advanced scripting with IntelliJ]] section shows you how you can set things up to be able to quickly check the QuPath source code to find out how things are implemented and what methods are available.  It should also be evident when looking carefully at the output of a script when something has gone wrong.
 
 > Therefore, the tools exist to help find out this kind of thing.  And there are also a variety of ways to get help and ask questions, as described in the [[Getting help]] section.
 
 ### Calculating percentages
 
-Using a small modification of the last script, it is possible to then also count up the non-tumor classifications and determine proportions of percentages, e.g.
+Using a small modification of the last script, it is possible to then also count up the non-tumor classifications and determine proportions or percentages, e.g.
 
 ``` java
 tumorClass = getPathClass("Tumor")
@@ -189,6 +192,8 @@ print("Percentage of tumor area: " + percentageAreaTumor)
 
 Note that this script does not output the absolute values of the areas.  This is because, by default, the area values will be given in pixels.  Therefore percentages can still be meaningful, but absolute values may be misleading unless they are scaled by the pixel sizes.
 
+> Of course, it's possible to get the pixel sizes in a script as well... but that's for another tutorial, or a discussion forum question.
+
 
 -----
 
@@ -214,9 +219,9 @@ Clicking on the links above should open the source code, allowing the methods to
 
 ```QP.java``` contains methods that do not depend upon the user-interface, while ```QPEx.java``` contains all the same methods - plus a few more that do depend on the user-interface.
 
-Does this distinction matter when writing a simple script?  Probably not, but it is made to try to help make most QuPath scripts still work in scenarios where the user interface may not be available.
+Does this distinction matter when writing a simple script?  Probably not, but it is made to try to help make most QuPath scripts still work in scenarios where the user interface may not be available.  If you don't care about this, just use ```QPEx.java```.  It *extends* from ```QP.java```, which means that it includes everything that ```QP.java``` does.
 
-> The use of static methods has some troublesome limitations in terms of maintainability (particular with regard to subclassing), so this approach may change in the future... although any changes that are made will hopefully remain backwards-compatible.
+> The use of static methods has some troublesome limitations in terms of maintainability (particular with regard to subclassing), so the implementation underpinning this approach may change in the future... although any changes that are made will hopefully remain backwards-compatible.
 
 
 #### Importing the static methods
