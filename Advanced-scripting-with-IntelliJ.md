@@ -84,9 +84,18 @@ import qupath.lib.scripting.QP
 imageData = QP.
 ```
 
-* After typing the 'dot' after *QP.* press *Ctrl + space* to see QuPath's autocomplete in action (which is a big part of why IntelliJ beat's QuPath's own script editor).
+* After typing the 'dot' after *QP.* press *Ctrl + space* to see QuPath's autocomplete in action - which is considerably more extensive and helpful than that included in QuPath's own script editor.
 
-> Note: ```java qupath.lib.scripting.QP ``` is a Java class that contains various static methods that can be useful during scripting.
+> Note: ```java qupath.lib.scripting.QP``` is a Java class that contains various static methods that can be useful during scripting, described [here](Writing-custom-scripts#static-methods-in-qp--qpex).  ```java qupath.lib.scripting.QPEx``` could also be used instead, since it contains everything in ```QP``` plus a bit more (the 'ex' stands for 'extended').
+
+> Since all the methods in both ```QP``` and ```QPEx``` are imported in QuPath by default, you don't actually need to type them to get the script to run.  So in other words the following three lines all do the same:
+```java
+detections = QP.getDetectionObjects()
+detections = QPEx.getDetectionObjects()
+detections = getDetectionObjects()
+```
+> However you do need to type them if you want IntelliJ to help with autocomplete suggestions.
+
 
 <center>
 ![IntelliJ and QUPath](images/intellij_autocomplete.jpg)
