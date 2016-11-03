@@ -32,8 +32,19 @@ Alternatively, for other types of data (e.g. 16-bit, multichannel/multidimension
 However, this is only appropriate for small images, since ImageJ does not support whole slide data directly.
 
 
-### Notes on Zeiss CZI
+### Notes on JPEG-XR
+
+### Zeiss CZI
 
 Currently, the ```.czi``` files saved by Zeiss whole slide scanners cannot be read with either OpenSlide or Bio-Formats, due primarily to the JPEG-XR compression used.  Therefore, there is unfortunately no way to read them into QuPath... yet.
 
 However, thanks to recent developments [this situation should change soon](https://www.openmicroscopy.org/site/news/jpeg-xr-compression-support-coming-to-bio-formats).
+
+
+### MRXS
+
+Some MRXS files may also use JPEG-XR compression, which [OpenSlide does not currently handle](https://github.com/openslide/openslide/issues/184).
+
+If you encounter problems with MRXS images within QuPath whereby only the low-resolution version of the image is readable, this may be the source of the problem.  If so, to be able to open the images in QuPath you could try:
+* changing your settings when saving your images in the first place to avoid JPEG-XR (regular JPEG compression should work), or
+* opening the images within [Pannoramic Viewer](http://www.3dhistech.com/pannoramic_viewer) and exporting (all or part of the image) to an alternative format that does not use JPEG-XR
