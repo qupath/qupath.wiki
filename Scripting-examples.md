@@ -8,6 +8,33 @@ Some built-in examples of possibly-useful scripts are distributed with QuPath un
 Several other sample scripts are included below.
 
 
+### Adding measurements to detections
+
+Sometimes it can be useful to derive new measurements from existing ones.
+
+This script calculates 'integrated density' values for all detected cells in an image, which are equal to the mean * area.  In this case, a brightfield image with hematoxylin and DAB staining is assumed - although by changing the measurement name this could be adapted to other stainings.
+
+```groovy
+// Loop through the detections (we assume cells...)
+for (detection in getDetectionObjects()) {
+    // Request cell measurements & calculate integrated density
+    double cellMean = measurement(detection, "Cell: DAB OD mean")
+    double cellArea = measurement(detection, "Cell: Area")
+    double cellIntegratedDensity = cellMean * cellArea
+    // Only add measurement if it's not 'Not a Number' - this implies both mean & area were available
+    if (!Double.isNaN(cellIntegratedDensity)) {
+        // Add new measurement to the measurement list of the detection
+        detection.getMeasurementList().addMeasurement("Cell: DAB integrated density", cellIntegratedDensity)
+        // It's important for efficiency reasons to close the list
+        detection.getMeasurementList().closeList()
+    }
+}
+
+// Make sure to update the hierarchy
+fireHierarchyUpdate()
+print("Done!")
+```
+
 ### Exporting detection centroids
 
 At the time of writing, QuPath does not make it easy to export cell locations for spatial analysis.
