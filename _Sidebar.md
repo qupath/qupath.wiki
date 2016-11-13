@@ -10,6 +10,7 @@
 2. [[Getting started]]
  * [[First steps]]
  * [[Viewing images]]
+ * [[Changing colors]]
  * [[Drawing regions]]
  * [[Counting cells]]
  * [[Projects]]
