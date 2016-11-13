@@ -160,6 +160,6 @@ One of the primary reasons for this is that QuPath's user interface is written u
 
 JavaFX and AWT don't live very happily with one another.  Each of these has a particular thread used for interacting with the GUI... and it is ([officially, at least](https://bugs.openjdk.java.net/browse/JDK-8087465?focusedCommentId=13763730&page=com.atlassian.jira.plugin.system.issuetabpanels:comment-tabpanel#comment-13763730)) a different thread in each case.  This can lead to some stability problems or errors appearing.  It is also one of the reasons why (currently) it's not possible to run ImageJ macros in parallel from within QuPath... only sequentially.
 
-The data exchange functions within QuPath try to take care of this using the ```Platform.runLater``` and ```EDT.invokeLater methods```.  Any developer looking to develop any further ImageJ plugins or QuPath extensions to share data will need to be cautious about this too.
+The data exchange functions within QuPath try to take care of this using the ```Platform.runLater``` and ```EDT.invokeLater``` methods.  Any developer looking to develop any further ImageJ plugins or QuPath extensions to share data will need to be cautious about this too.
 
 Finally, JavaFX vs. AWT is the cause of an [irritating bug](https://github.com/qupath/qupath/issues/6) within QuPath whereby the ImageJ menubar is appended to the end of the QuPath menubar whenever ImageJ is launched - and it doesn't go away easily.  Any fixes for this issue would be much appreciated...
