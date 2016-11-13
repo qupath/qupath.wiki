@@ -121,7 +121,7 @@ To increase the contrast, simply move one or both sliders so that they come clos
 
 ![High contrast image](images/bc_contrast_high.jpg)
 
-This effectively clips the pixels with values outside the defined range so that they all look the same.  The histogram shows an approximate distribution for the pixels across the image, to give some idea of how many pixels will fall within and outside the range.
+This effectively clips the pixels with values outside the defined range so that they all look the same.  The histogram shows an approximate distribution for the pixels across the image, to give some idea of how many pixels will fall within and outside the range that is set.
 
 For extra control, it is also possible to double-click on either *Min display* or *Max display* and enter in any specific value.  This can be useful, e.g. to ensure that the minimum is set to 0, or some low threshold below which the values are less interesting.
 
