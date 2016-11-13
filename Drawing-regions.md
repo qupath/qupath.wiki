@@ -61,6 +61,8 @@ This provides a very powerful way to annotate regions quickly and with a high le
 
 > Like the *Brush tool*, the *Wand tool* adapts according to magnification: zoom out to select large regions, zoom in to select smaller, more detailed regions.
 
+> Additionally, the *Wand tool* is influenced by any color transforms that have been applied - so these can be used to adjust the image so the areas of interest have higher contrast.  See [[Changing colors]] for more information.
+
 #### <img src="images/icons/Points.png" width="50px"/> Points tool
 This is something of a special case, covered in the next section...
 
