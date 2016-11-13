@@ -1,4 +1,8 @@
-There are many ways to display an image.  The 'original' is not always 'best', and it can help to know QuPath's controls that provide alternatives that may allow the information in the image to be seen and interpreted more clearly.
+There are many ways to display an image.  The original is not always best, and it can help to know QuPath's controls that provide alternatives that may allow the information in the image to be seen and interpreted more clearly.
+
+> There is a quick alternative to reading this section: just click the <img src="images/icons/Contrast.png" width="25px"/> button on the toolbar, and start pressing things and moving sliders to figure out what they do.
+
+> However, if you would like more information about what is happening and how to use this tool more effectively, please read on.
 
 ## Instant color transforms
 
