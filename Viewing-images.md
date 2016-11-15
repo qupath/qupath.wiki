@@ -21,6 +21,7 @@ Alternatively, to move quickly to a specific region simply click on the area you
 #### Zooming
 Use the scroll wheel to zoom in and out.
 
+The location of the cursor determines where will be centered whenever zooming - so it is a good idea to put the cursor on top of the area that you would like to zoom to.
 
 > **If everything seems inverted:** In some cases, it may appear that scrolling makes things move in the opposite direction from what is expected.  This can happen, for example, when using a Mac with *Scroll direction: natural* turned off in the *System Preferences*.  If this affects you, open QuPath's *Preferences* panel <img src="images/icons/Cog.png" width="25px"/> (*Edit &rarr; Preferences...*) and change the setting for *Invert scrolling*.  It should behave better afterwards.
 
