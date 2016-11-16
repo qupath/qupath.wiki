@@ -25,6 +25,6 @@ On **Linux**, if you want to be able to read whole slide images using [OpenSlide
 
 You may also need to change the permissions to make QuPath executable.
 
-If that fails (or even if it doesn't), the [QuPath Bio-Formats extension](https://github.com/qupath/qupath-bioformats-extension) provides an alternative way to incorporate whole slide support.
+If that fails (or even if it doesn't), the [QuPath Bio-Formats extension](https://github.com/qupath/qupath-bioformats-extension) provides an alternative way to incorporate whole slide support - in addition to support for other kinds of images.
 
 > The current Linux binaries were made on Ubuntu 16.04 by someone with limited Linux experience... advice for how to generate more general, portable distributions (ideally including OpenSlide directly) would be welcome.
