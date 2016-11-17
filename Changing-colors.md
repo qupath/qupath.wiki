@@ -43,6 +43,8 @@ As an example, consider the brightfield image below.  When first opened, *Origin
 
 Clicking on the next checkbox down, beside *Hematoxylin* then turns on the hematoxylin transform.  Technically, QuPath is applying color deconvolution to digitally separate the hematoxylin optical densities and display these.
 
+> For an excellent description of the principles, uses and limitations of color deconvolution, see Gabriel Landini's description [here](http://www.mecourse.com/landinig/software/cdeconv/cdeconv.html).
+
 ![Hematoxylin transform](images/bc_hematoxylin.jpg)
 
 By default, the hematoxylin information is shown using colors related to what QuPath expects hematoxylin to typically look like.  Checking *Show grayscale* results in the same information being depicted with shades of gray instead.
