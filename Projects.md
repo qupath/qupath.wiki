@@ -14,12 +14,27 @@ For any serious studies using QuPath where you need to work with more than one i
 ## Creating a project
 To create a project, choose *File &rarr; Project... &rarr; Create new project*.  You will then have to select a folder in which the project will be made.
 
-> **Warning!**  The new project folder must be empty. QuPath will assume it's allowed to do whatever you like within the folder you give it - which may include overwriting files.  For this reason, it's best to leave the management of that folder entirely up to QuPath and to avoid adding, removing or renaming files manually within it (at least unless you've read the [[Project structure]] section thoroughly).
+> **Warning!**  The new project folder must be empty. QuPath will assume it's allowed to do whatever you like within the folder you give it - which may include overwriting files.
 
-## Adding single images to a project
-Once a project has been created and opened, any time you open another image you will be asked whether you want to add it to the project.  If so, it will appear in the list shown on the *Project* tab of the left-hand panel, along with a thumbnail image.
+> For this reason, it's best to leave the management of that folder entirely up to QuPath and to avoid adding, removing or renaming files manually within it (at least unless you've read the [[Project structure]] section thoroughly).
 
-## Adding multiple images to a project
+
+### Adding images to a project
+
+Before adding images to a project, you have a choice to make.
+
+You can either add the images directly from wherever they are on your hard disk.  QuPath will then store the path to the images.  This will work for so long as you keep them in the same place, but if you move the images (or transfer the project to another computer) then the images won't be found - and you will need to manually update the paths.
+
+Alternatively, at this stage you can create an ```images``` folder inside your project folder, and copy (or move) your images inside it now.  In this case, everything will be in the same directory - and continue to work, no matter where you move the project folder.  The disadvantage of this is that your project folder will be a lot bigger... since it needs to contain all the images inside it.
+
+Either way, you need to do the following steps as well to tell QuPath which images you want.
+
+### Adding single images to a project
+Once a project has been created and opened, any time you open another image you will be asked whether you want to add it to the project.
+
+So if you want to add a single image, just open it as normal - i.e. drag it only QuPath, or use *File &rarr; Open*.  If you choose *Yes* when prompted to add the image to the project, it will appear in the list shown on the *Project* tab of the left-hand panel, along with a thumbnail image.
+
+### Adding multiple images to a project
 One of the main benefits of projects is that they help with managing large numbers of images.  Adding them one-by-one to a project would be rather time-consuming.
 
 A better option is *File &rarr; Project... &rarr; Import images to project*.  Here, you can manually select multiple files from a file chooser, or else copy and paste lists of file paths or URLs.  For the latter, the paths should be represented as plain text, with each path on a new line.
