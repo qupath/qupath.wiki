@@ -23,11 +23,11 @@ To create a project, choose *File &rarr; Project... &rarr; Create new project*. 
 
 Before adding images to a project, you have a choice to make.
 
-You can either add the images directly from wherever they are on your hard disk.  QuPath will then store the path to the images.  This will work for so long as you keep them in the same place, but if you move the images (or transfer the project to another computer) then the images won't be found - and you will need to manually update the paths.
+One option is to add the images directly from wherever they are on your hard disk.  QuPath will then store the path to the images.  This will work for so long as you keep them in the same place, but if you move the images (or transfer the project to another computer) then the images won't be found - and you will need to manually update the paths.
 
-Alternatively, at this stage you can create an ```images``` folder inside your project folder, and copy (or move) your images inside it now.  In this case, everything will be in the same directory - and continue to work, no matter where you move the project folder.  The disadvantage of this is that your project folder will be a lot bigger... since it needs to contain all the images inside it.
+Alternatively, you can create an ```images``` folder inside your project folder, and copy (or move) your images inside it now.  In this case, everything will be kept in the same folder - and continue to work, no matter where you move the project folder.  The disadvantage of this is that your project folder will be a lot bigger... since it needs to contain all the images inside it.
 
-Either way, you need to do the following steps as well to tell QuPath which images you want.
+Either way, you will also need to do the following steps to tell QuPath which images you want.
 
 ### Adding single images to a project
 Once a project has been created and opened, any time you open another image you will be asked whether you want to add it to the project.
