@@ -229,3 +229,9 @@ Does this distinction matter when writing a simple script?  Probably not, but it
 To answer the second part of the question above, QuPath knows about the methods in ```QP``` and ```QPEx``` because they are imported automatically for every script that is run through the *Script Editor*.  Furthermore, the variables returned by ```getCurrentImageData()``` and ```getCurrentHierarchy()``` are set appropriately, depending upon what image is active at the time.
 
 However, it may be important to note that this is only true so long as *Run &rarr; Include default bindings* is selected (it is by default).  Turning this setting off means that QuPath will not import the methods are set the variables.  This tends to result in scripts needing to be longer and more complicated, with more ```import``` statements - but may be useful if the default imports are found to somehow conflict with a script that is being written.
+
+If you want to import ```QP``` or ```QPEx``` manually, then you need to add one or both of these lines to the top of your script:
+``` groovy
+import qupath.lib.scripting.QP
+import qupath.lib.scripting.QPEx
+```
