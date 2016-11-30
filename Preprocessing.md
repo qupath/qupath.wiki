@@ -2,6 +2,8 @@
 
 *Estimate stain vectors* is used to help improve the stain separation in brightfield images.
 
+> The example image here is from the [OpenSlide freely-distributable test data](http://openslide.cs.cmu.edu/download/openslide-testdata/).
+
 ### Background
 
 QuPath uses the *color deconvolution* method for stain separation, as described by Ruifrok and Johnston:
