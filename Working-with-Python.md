@@ -8,7 +8,7 @@ Consequently, Jython is of somewhat limited use in terms of linking QuPath with 
 
 To get started with Jython, it may already be available under *Automate &rarr; Show script editor*, and then change the language to *Jython* under the *Language &rarr;* menu.
 
-If Jython isn't available, you can install it simply be downloading *Jython-standalone.jar* from the [Jython downloads page](http://www.jython.org/downloads.html) and drag it onto QuPath while it is running.  The next time QuPath is restarted and the script editor is opened, the Jython menu option should appear.
+If Jython isn't available, you can install it simply by downloading *Jython-standalone.jar* from the [Jython downloads page](http://www.jython.org/downloads.html) and drag it onto QuPath while it is running.  The next time QuPath is restarted and the script editor is opened, the Jython menu option should appear.
 
 
 ## QuPath and CPython
