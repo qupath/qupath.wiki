@@ -44,11 +44,17 @@ Setup on **Linux** has some extra troubles because of the way Python needs to be
 
 
 
-#### Test script
+#### Test script #1: Computing the mean pixel value with Numpy
 
 Assuming the paths have been set appropriately, the following Groovy script can then be used to get started.  It takes a thumbnail from an open image, then calculates the mean value for each RGB channel - first using Java, then secondly using Python.
 
 ```groovy
+/**
+ * Demonstration of using QuPath with JEP + Numpy.
+ *
+ * @author Pete Bankhead
+ */
+
 import jep.Jep
 import jep.JepConfig
 import jep.NDArray
@@ -58,14 +64,9 @@ import qupath.lib.scripting.QPEx
 
 import java.awt.image.BufferedImage
 
-/**
- * Demonstration of using QuPath with JEP + Numpy.
- *
- * Created by pete on 11/09/2016.
- */
 
 // Get an RGB thumbnail from the current image
-BufferedImage img = QPEx.getCurrentImageData().getServer().getBufferedThumbnail(200, -1, 0);
+def img = QPEx.getCurrentImageData().getServer().getBufferedThumbnail(200, -1, 0);
 
 // Extract pixels for each channel as float arrays
 int w = img.getWidth();
@@ -84,6 +85,7 @@ Jep jep = null;
 try {
    jep = new Jep(new JepConfig()
             .setInteractive(false)
+            .addSharedModule("numpy")
             .setClassLoader(QuPathGUI.getClassLoader()));
 } catch (Throwable t) {
     // This is clumsy, but will show if there is library-locating trouble
@@ -94,7 +96,7 @@ try {
 print("Started JEP: " + jep.toString())
 
 // Send float arrays to JEP
-NDArray<float[]> nd = new NDArray<>(red, h, w);
+def nd = new NDArray<>(red, h, w);
 jep.set("r", nd);
 nd = new NDArray<>(green, h, w);
 jep.set("g", nd);
@@ -103,7 +105,7 @@ jep.set("b", nd);
 
 // Print mean values for each channel using JEP + Numpy
 // Note!  This won't appear in QuPath's log window, since the printing goes to the 'wrong' place...
-String script = """
+def script = """
 print('Mean red value: ' + str(r.mean()))
 print('Mean green value: ' + str(g.mean()))
 print('Mean blue value: ' + str(b.mean()))
@@ -112,7 +114,7 @@ print('Mean blue value: ' + str(b.mean()))
 // Move through script, line by line
 // See https://github.com/mrj0/jep/issues/55
 // Also, consider jep.runScript(String path) instead
-for (String s : script.split("\n")) {
+for (s in script.readLines()) {
     // Skip empty lines (they might interfere with blocks?)
     if (s.trim().isEmpty())
         continue;
@@ -126,12 +128,137 @@ println("Mean red from Python: " + jep.getValue("r.mean()"))
 println("Mean green from Python: " + jep.getValue("g.mean()"))
 println("Mean blue from Python: " + jep.getValue("b.mean()"))
 
-// Flush & finish
-jep.eval(null)
+// Clean up
+jep.close();
+```
 
-// I really should close this... however, when doing so it can throw an exception if run more than once
-// It appears that running the first time without closing is somehow 'helpful'
-// jep.close();
+#### Test script #2: Clustering with scikit-learn
+
+One potentially very useful reason to linking QuPath with Python is the ability to start applying some of the many machine learning, clustering and feature selection possibilities within [scikit-learn](http://scikit-learn.org).
+
+The following script shows the basic idea by packaging up the features for all QuPath detection objects in an image, and then sending them to scikit-learn for some k-means clustering.
+
+```groovy
+/**
+ * Code to illustrate the use of scikit-learn with QuPath, via JEP.
+ *
+ * This will apply k-means clustering to detection objects within QuPath based
+ * on their feature measurements.
+ *
+ * @author Pete Bankhead
+ */
+
+
+import jep.*
+import qupath.lib.classifiers.PathClassificationLabellingHelper
+import qupath.lib.common.ColorTools
+import qupath.lib.objects.classes.PathClassFactory
+import qupath.lib.scripting.QPEx
+
+//----------------------------------------------------------------------
+// Parameters & code for Python
+
+int nClusters = 5;
+
+def pythonSharedModules = ["numpy", "sklearn", "sklearn.cluster"]
+
+def pythonCode = String.format("""
+from sklearn.cluster import KMeans
+predictions = KMeans(n_clusters=%s, random_state=1).fit_predict(features)
+""", nClusters)
+
+def pythonResultVariable = "predictions"
+
+def printCode = true
+
+//----------------------------------------------------------------------
+
+// Request all detections
+def detections = QPEx.getDetectionObjects()
+
+// Create an array of features
+// Note: JEP requires that this must be a 1-D array in Java
+def measurements = PathClassificationLabellingHelper.getAvailableFeatures(detections)
+float[] features = new float[detections.size() * measurements.size()]
+int i = 0
+for (detection in detections) {
+    for (m in measurements) {
+        float val = (float) detection.getMeasurementList().getMeasurementValue(m)
+        // Unfortunately, JEP doesn't seem to like NaNs or infinite values... for now, replace with zero
+        // (it would probably be best to do this after mean-centering)
+        if (!Float.isFinite(val))
+            val = 0
+        features[i] = val
+        i++
+    }
+}
+
+// Try the JEP-specific work in a try/catch block
+Jep jep = null
+def result = null
+try {
+    // Create JEP with shared modules
+    def config = new JepConfig()
+    for (module in pythonSharedModules)
+        config.addSharedModule(module)
+    jep = new Jep(config);
+
+    // Send the required data
+    NDArray<float[]> nd = new NDArray<>(features, detections.size(), measurements.size())
+    jep.set("features", nd);
+
+    // Run the code
+    for (line in pythonCode.readLines()) {
+        if (printCode)
+            println(line)
+        // Evaluate any non-empty line
+        if (!line.trim().isEmpty())
+            jep.eval(line)
+    }
+
+    // Request the result
+    result = (NDArray)jep.getValue(pythonResultVariable)
+
+} catch (Throwable t) {
+    println(t)
+    t.printStackTrace();
+    return;
+} finally {
+    if (jep != null)
+        jep.close()
+}
+
+// Shouldn't happen... but should probably check anyway
+if (result == null) {
+    print("No clusters found")
+    return
+}
+
+// Set any clusters
+for (int c = 1; c <= nClusters; c++) {
+    def pathClass = PathClassFactory.getPathClass("Cluster " + c)
+    pathClass.setColor(ColorTools.makeRGB(
+            (int)(Math.random()*255),
+            (int)(Math.random()*255),
+            (int)(Math.random()*255)))
+}
+
+// Apply the clusters
+int[] clusterCounts = new int[nClusters]
+for (i = 0; i < detections.size(); i++) {
+    int cluster = (int)result.data[i]
+    clusterCounts[cluster]++
+    def classification = PathClassFactory.getPathClass("Cluster " + cluster)
+    detections.get(i).setPathClass(classification)
+}
+
+// Fire an update
+QPEx.fireHierarchyUpdate()
+
+// Print some info
+for (int c = 0; c < nClusters; c++) {
+    println("Number in cluster " + (c+1) + ": " + clusterCounts[c])
+}
 ```
 
 
