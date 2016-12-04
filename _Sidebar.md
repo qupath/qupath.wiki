@@ -52,7 +52,7 @@
  * [[Writing an ImageServer]]
 9. [[Appendices]]
  * [[Changing colors]]
- * [[QuPath.cfg]]
+ * [[Paths-&-configuration]]
  * [[Project structure]]
  * [[Tissue Microarrays]]
  * [[Viewer tracking]]

@@ -28,7 +28,7 @@ Setting up QuPath to work with JEP is not entirely straightforward, since it's n
 
 The Jar will have a name something like ```jep-3.6.1.jar```.  It needs to be added to the Java classpath.  There are a few ways this can be done:
 
-* Add it to the classpath by modifying your [QuPath.cfg](Paths-&-configuration#QuPath.cfg) file
+* Add it to the classpath by modifying your [QuPath.cfg](Paths-&-configuration) file
 * Launch QuPath from the command line, with the Jar included on the classpath (along with everything else QuPath requires)
 * Copy the Jar to your QuPath extensions directory - this can be done by simply dragging it onto QuPath while it is running
 * Create a symbolic link to the JEP directory within your *QuPath extensions directory*
@@ -36,7 +36,7 @@ The Jar will have a name something like ```jep-3.6.1.jar```.  It needs to be add
 The native library will have an extension that depends upon the platform being used, e.g. ```.dll``` (Windows), ```.jnilib``` (Mac), or ```.so``` (Linux).  This needs to be added to the Java library path.  Options for doing this include:
 
 * Copy the library to the main QuPath installation, alongside where all the other required native libraries are to be found
-* Add ```-Djava.library.path=\path\to\JEP\directory:.:..``` or similar to the ```[JVMOptions]``` inside your [QuPath.cfg](QuPath.cfg) file
+* Add ```-Djava.library.path=\path\to\JEP\directory:.:..``` or similar to the ```[JVMOptions]``` inside your [QuPath.cfg](Paths-&-configuration) file
 * Launch QuPath from the command line, with the appropriate ```-Djava.library.path``` setting
 
 
