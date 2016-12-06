@@ -1,8 +1,8 @@
 Download QuPath for your platform (Windows, Linux, OS X) from the [Releases](https://github.com/qupath/qupath/releases/latest) page and install it 'as normal':
 
 * On **Windows**, double-click the installer
-* On **Linux**, download and extract the package
 * On **macOS**, drag *QuPath.app* to wherever you want to keep it
+* On **Linux**, download and extract the package
 
 **Once you have done this, it is a good idea to set the *maximum memory* available to QuPath before starting to analyze any large images.  See [Setting memory limits](Troubleshooting#setting-memory-limits) for more information.**
 
@@ -10,27 +10,44 @@ Download QuPath for your platform (Windows, Linux, OS X) from the [Releases](htt
 
 ## Troubleshooting
 
-### Windows
+### Windows (.zip)
 
+If QuPath does not start, make sure that you are not trying to run it directly from within the *.zip* file that you downloaded.
+
+It is important to first *extract* the files into their own 'QuPath' folder, and then run ```QuPath.exe``` from within that.
+
+### Windows (.exe)
+
+#### The QuPath installer gives a scary warning
+
+It is expected that Windows will give a scary-looking warning whenever the QuPath installer is first run, as it tries to protect you from software it does not know.
+
+![Windows warning](images/windows_warning.png)
+
+If you would like to get past this screen, press *'More info'* and the option to *'Run anyway'* appears.
+
+![Windows warning run anyway](images/windows_warning_run_anyway.png)
+
+
+#### The QuPath installer does not start
+
+If the QuPath installer does not start at all, you may not have administrator privileges on your computer - and therefore cannot install it.
 
 
 **Note that running QuPath on 32-bit Windows is not supported.  Some things may work, but not all features will be available.**
 
 ### macOS
-On a **Mac**, if you see a complaint from *Gatekeeper* similar to that shown below:
+Mac users may see a similar security message to that experienced by Windows users running the QuPath installer:
 
 ![Gatekeeper](images/installing_gatekeeper.jpg)
 
-**If this happens, try right-clicking on the QuPath icon and select *Open* from the popup menu that appears**.
+If this happens, try right-clicking on the QuPath icon and select *Open* from the popup menu that appears to be able to use QuPath anyway.
 
-This alternative method to run QuPath should only be necessary the first time you run it - double-clicking as normal should work afterwards.
+> This alternative method to run QuPath should only be necessary the first time you run it - double-clicking as normal should work afterwards.
 
 
 ### Linux
-On **Linux**, if you want to be able to read whole slide images using [OpenSlide](http://www.openslide.org) (and you probably do), you need to install *OpenSlide* separately (e.g. using [Synaptic Package Manager](https://apps.ubuntu.com/cat/applications/synaptic/)).
 
-You may also need to change the permissions to make QuPath executable.
+QuPath for Linux was compiled on Ubuntu 16.04, with best efforts made to include all dependencies - including the OpenJDK Java Runtime and JavaFX files from OpenJFX.
 
-If that fails (or even if it doesn't), the [QuPath Bio-Formats extension](https://github.com/qupath/qupath-bioformats-extension) provides an alternative way to incorporate whole slide support - in addition to support for other kinds of images.
-
-> The current Linux binaries were made on Ubuntu 16.04 by someone with limited Linux experience... advice for how to generate more general, portable distributions (ideally including OpenSlide directly) would be welcome.
+Please report any issues running on Linux [here](https://github.com/qupath/qupath/issues).
