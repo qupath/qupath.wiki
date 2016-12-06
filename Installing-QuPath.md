@@ -10,6 +10,12 @@ Download QuPath for your platform (Windows, Linux, OS X) from the [Releases](htt
 
 ## Troubleshooting
 
+### Windows
+
+
+
+**Note that running QuPath on 32-bit Windows is not supported.  Some things may work, but not all features will be available.**
+
 ### macOS
 On a **Mac**, if you see a complaint from *Gatekeeper* similar to that shown below:
 
