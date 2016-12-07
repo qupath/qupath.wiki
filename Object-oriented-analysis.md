@@ -1,4 +1,4 @@
-***This section is still in note form... and likely quite incomprehensible...***
+***This section is still in note form... it may not be entirely comprehensible, and may duplicate other sections.***
 
 Digital images are composed of **pixels**.  Pixels are essentially numeric values, often derived from 'amounts of detected light', which can be visualized as colors on a computer monitor.  When we *look at* these colors on the monitor, we don't *see* the numeric values of the individual pixels, but rather we *see* the shapes and structures that the colors suggest: the nuclei, glands, blood vessels, muscle, overall tissue, for example.
 
