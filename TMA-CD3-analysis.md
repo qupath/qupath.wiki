@@ -2,9 +2,15 @@ This tutorial goes through all the steps involved in a fast analysis of two tiss
 
 The intended output is a measurement of the average number of CD3-positive cells per mm<sup>2</sup> tissue for each TMA core, which can then be associated with survival data for each patient.
 
+> Most steps are illustrated with videos.  To view the full playlist, click [here](https://www.youtube.com/playlist?list=PL87AjRiLthaQ9pwwGYk45Fi07w8EXBGKX).
+
+> <a href="https://www.youtube.com/playlist?list=PL87AjRiLthaQ9pwwGYk45Fi07w8EXBGKX" target="_blank">
+<img src="https://img.youtube.com/vi/A8w1iq0OdtI/0.jpg" width=200 />
+</a>
+
 ### Preprocessing
 
-#### TMA dearraying
+#### TMA dearraying [(Watch)](https://www.youtube.com/watch?v=HkRCtOiBRRA&list=PL87AjRiLthaQ9pwwGYk45Fi07w8EXBGKX)
 
 First, identify the TMA cores using *TMA &rarr; TMA dearrayer*.
 
@@ -32,7 +38,7 @@ For example, cores that are considered unsuitable for analysis, can be marked as
 > The *TMA &rarr; Add* and *TMA &rarr; Remove* submenus can also be used to add or remove rows and columns if needed.  Where this is done, it is also necessary to relabel the TMA grid according to its new dimensions.
 
 
-#### Estimate stain vectors
+#### Estimate stain vectors [(Watch)](https://www.youtube.com/watch?v=N30SSqinoak&list=PL87AjRiLthaQ9pwwGYk45Fi07w8EXBGKX)
 
 While not an essential step in all cases, it is generally good practice to refine the stain estimates for each new image.
 
@@ -47,7 +53,7 @@ After this, the *Auto* button under *Analyze &rarr; Estimate stain vectors* can 
 The process of estimating stain vectors is described in more detail [here](Preprocessing#estimate-stain-vectors).
 
 
-### Tissue detection
+### Tissue detection [(Watch)](https://www.youtube.com/watch?v=Kqz-Qal1v98&list=PL87AjRiLthaQ9pwwGYk45Fi07w8EXBGKX)
 
 The TMA dearrayer generates a circular region for each individual tissue core, which is generally larger than the tissue itself.
 
@@ -95,7 +101,7 @@ After that, simply double-click some background area to make sure no objects are
 ![Tissue detection](images/cd3_tissue_parallel.jpg)
 
 
-### Fast cell detection
+### Fast cell detection [(Watch)](https://www.youtube.com/watch?v=EHFWmJ90zl8&list=PL87AjRiLthaQ9pwwGYk45Fi07w8EXBGKX)
 
 The *Positive cell detection* command introduced in the [[Detecting-objects]] section could be used here to find positive cells, although it requires a bit more time and effort than is really required.
 
@@ -145,7 +151,7 @@ Then press the *Run* button to run the command, and this time ensure that *Proce
 ![Cell detection in parallel](images/cd3_cells_parallel.jpg)
 
 
-### View the results
+### View the results [(Watch)](https://www.youtube.com/watch?v=A8w1iq0OdtI&list=PL87AjRiLthaQ9pwwGYk45Fi07w8EXBGKX)
 
 Having completed the tissue and cell detection steps above, QuPath will then automatically (and dynamically) calculate several values for each TMA core - including the percentage of detected cells that are considered positive, and the average number of CD3-positive cells per mm<sup>2</sup> tissue.
 
@@ -154,7 +160,7 @@ One way to visualize these is under *TMA &rarr; TMA grid summary view*.  You can
 ![Grid results view](images/cd3_grid_results.jpg)
 
 
-### Import TMA map & survival data (optional)
+### Import TMA map & survival data (optional) [(Watch)](https://www.youtube.com/watch?v=bqTDX0bOOyY&list=PL87AjRiLthaQ9pwwGYk45Fi07w8EXBGKX)
 
 Having got this far, you may then find that you want to associate the measurements with survival information for individual patients.
 
@@ -204,7 +210,7 @@ Any other columns containing corresponding data can be added, with any headings.
 
 
 
-#### View survival analysis in the *TMA data viewer*
+#### View survival analysis in the *TMA data viewer* [(Watch)](https://www.youtube.com/watch?v=08DyZGCCBX0&list=PL87AjRiLthaQ9pwwGYk45Fi07w8EXBGKX)
 
 Having imported the Unique IDs and survival data, *File &rarr; Launch TMA data viewer* will open QuPath's TMA data viewer to explore the results.
 
@@ -231,7 +237,7 @@ Under the **Workflow** tab in QuPath, the **Command history** has been watching 
 
 Below this sit two buttons: **Create workflow** and **Create script**.  You can use either, but if you don't like the thought of programming then **Create workflow** is the best to start with.
 
-#### Working with workflows
+#### Working with workflows [(Watch)](https://www.youtube.com/watch?v=laN9pq8HJo0&list=PL87AjRiLthaQ9pwwGYk45Fi07w8EXBGKX)
 
 The **Create workflow** button basically creates a version of your command history that you can edit.
 
@@ -258,7 +264,7 @@ Choosing which items to remove requires a bit of consideration about what comman
 You may also have additional subsequent combinations of ***Select objects by class*** and then some other processing command.  That is the case in this example, where annotations need to be selected after the tissue detection and before the cell detection.
 
 
-#### Creating the script
+#### Creating the script [(Watch)](https://www.youtube.com/watch?v=MpjxSCHWNak&list=PL87AjRiLthaQ9pwwGYk45Fi07w8EXBGKX)
 
 Once your workflow looks ok, and like it should contain everything necessary, you can press the **Create script** button below the workflow.
 
@@ -274,7 +280,7 @@ To run the script, simply choose *Run &rarr; Run* from the Script Editor menu.
 
 The final script created in this example is shown below.
 
-```java
+```groovy
 setImageType('BRIGHTFIELD_H_DAB');
 if (!isTMADearrayed()) {
 	runPlugin('qupath.imagej.detect.dearray.TMADearrayerPluginIJ', '{"coreDiameterMM": 1.2,  "labelsHorizontal": "1-16",  "labelsVertical": "A-J",  "labelOrder": "Row first",  "densityThreshold": 5,  "boundsScale": 105}');
@@ -297,7 +303,7 @@ However, you will likely find that it does not.
 
 The reason for this is that the part of the script generated by the TMA command tries to be a bit smart.
 
-```java
+```groovy
 if (!isTMADearrayed()) {
 	runPlugin('qupath.imagej.detect.dearray.TMADearrayerPluginIJ', '{"coreDiameterMM": 1.2,  "labelsHorizontal": "1-16",  "labelsVertical": "A-J",  "labelOrder": "Row first",  "densityThreshold": 5,  "boundsScale": 105}');
 	return;
