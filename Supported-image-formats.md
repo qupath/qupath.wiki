@@ -20,7 +20,7 @@ The OpenSlide list was copied from the [OpenSlide website](http://openslide.org)
 
 ### Using Bio-Formats
 
-The popular [Bio-Formats library](http://www.openmicroscopy.org/site/products/bio-formats) can support reading a much [wider range of image formats](http://www.openmicroscopy.org/site/support/bio-formats5.2/supported-formats.html) - including many microscopy formats.
+The popular [Bio-Formats library](http://www.openmicroscopy.org/site/products/bio-formats) can support reading a much [wider range of image formats](http://www.openmicroscopy.org/site/support/bio-formats5.3/supported-formats.html) - including many microscopy formats.
 
 The [QuPath Bioformats extension](https://github.com/qupath/qupath-bioformats-extension) provides a way of using Bio-Formats with QuPath.
 
@@ -36,14 +36,14 @@ However, this is only appropriate for small images, since ImageJ does not suppor
 
 ### Zeiss CZI
 
-Currently, the ```.czi``` files saved by Zeiss whole slide scanners cannot be read with either OpenSlide or Bio-Formats, due primarily to the JPEG-XR compression used.  Therefore, there is unfortunately no way to read them into QuPath... yet.
+Since the release of [Bio-Formats v5.3.0](https://www.openmicroscopy.org/site/support/bio-formats5.3/about/whats-new.html), it is possible to use QuPath with Zeiss' ```.czi``` files - including those with JPEG-XR compression.
 
-However, thanks to recent developments [this situation should change soon](https://www.openmicroscopy.org/site/news/jpeg-xr-compression-support-coming-to-bio-formats).
+You should just need to install the [QuPath Bioformats extension](https://github.com/qupath/qupath-bioformats-extension) along with the latest version of Bio-Formats.
 
 
 ### MRXS
 
-Some MRXS files may also use JPEG-XR compression, which [OpenSlide does not currently handle](https://github.com/openslide/openslide/issues/184).
+Some MRXS files may also use JPEG-XR compression, which [OpenSlide does not currently handle](https://github.com/openslide/openslide/issues/184), while [Bio-Formats does not handle MRXS files at all](http://blog.openmicroscopy.org/file-formats/community/2016/01/06/format-support/).
 
 If you encounter problems with MRXS images within QuPath whereby only the low-resolution version of the image is readable, this may be the source of the problem.  If so, to be able to open the images in QuPath you could try:
 * changing your settings when saving your images in the first place to avoid JPEG-XR (regular JPEG compression should work), or
