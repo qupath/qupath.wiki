@@ -24,7 +24,7 @@ But that quickly becomes tiresome.  A better plan is to simply drag the file you
 
 > If you do not have a whole slide image handy, there are freely-available examples from the people at [OpenSlide](http://openslide.cs.cmu.edu/download/openslide-testdata/).  Not all formats are fully-supported, but the *Aperio* folder is a good place to start.  The H&E image used here is [CMU-1.svs](http://openslide.cs.cmu.edu/download/openslide-testdata/Aperio/).
 
-> The **Bio-Formats extension (coming soon)** enables additional file formats.
+> The [**Bio-Formats extension**](https://github.com/qupath/qupath-bioformats-extension) enables additional file formats.
 
 > The **File &rarr; Open URL...** option is only useful if any extra QuPath extensions are available for loading images hosted remotely.  Currently, no such extensions are publicly available... but that will hopefully change.
 
