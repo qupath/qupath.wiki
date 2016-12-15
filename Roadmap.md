@@ -10,13 +10,13 @@ The following is a very broad overview of what is planned over the next few mont
 
 ### November 2016
 
-* First 'official' QuPath release (same version as used for submitted research paper)
+* ~~First 'official' QuPath release~~
 * Improved user documentation, with more tutorials & screencasts
 * Developer documentation & API stabilization
 
 ### December 2016
 
-* Presentation at [Global Engage Digital Pathology Congress](http://www.globalengage.co.uk/digital-pathology.html) in London (1 December)
+* ~~Presentation at [Global Engage Digital Pathology Congress](http://www.globalengage.co.uk/digital-pathology.html) in London (1 December)~~
 
 
 ----
