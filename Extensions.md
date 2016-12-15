@@ -18,7 +18,7 @@ Installing an extension is easy.  Unless otherwise specified, it should involve 
 ### [QuPath Bio-Formats extension](https://github.com/qupath/qupath-bioformats-extension)
 Provided access to many more [file formats](http://www.openmicroscopy.org/site/support/bio-formats5.2/supported-formats.html) from within QuPath.
 
-[![Bio-Formats](bio-formats-logo-200.png)](http://openmicroscopy.org)
+[![Bio-Formats](images/bio-formats-logo-200.png)](http://openmicroscopy.org)
 
 ### [QuPath MATLAB extension](https://github.com/qupath/qupath-matlab-extension)
 Provides helpful scripts and tools for using QuPath and MATLAB together.
