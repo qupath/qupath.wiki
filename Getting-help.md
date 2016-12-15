@@ -1,4 +1,6 @@
-Since these are the early days of QuPath availability, sources of help and documentation are limited.  Here are the main ones:
+Since these are the early days of QuPath availability, sources of help and documentation are limited - but growing.
+
+Here are the main ones:
 
 * [This documentation](First-steps)
 * [Demos on YouTube](https://www.youtube.com/channel/UCk5fn7cjMZFsQKKdy-YWOFQ)
