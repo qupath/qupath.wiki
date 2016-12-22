@@ -52,6 +52,7 @@
  * [[Creating extensions]]
  * [[Writing an ImageServer]]
 9. [[Appendices]]
+ * [[FAQs]]
  * [[Changing colors]]
  * [[Paths-&-configuration]]
  * [[Project structure]]
