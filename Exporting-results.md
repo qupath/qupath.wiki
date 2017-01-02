@@ -8,7 +8,7 @@ Results tables can be generated using the commands described in the [[Detecting 
 
 ### Scripting export
 
-Starting with ```v0.1.2```, whenever you save measurements from a table in this way, this is logged in the command history and can be [included in a script for batch processing](From-workflows-to-scripts.md).
+Starting with ```v0.1.2```, whenever you save measurements from a table in this way, this is logged in the command history and can be [included in a script for batch processing](From-workflows-to-scripts).
 
 The required script is only one line, depending up what you want to export and where, e.g.
 ```groovy
@@ -21,7 +21,7 @@ saveDetectionMeasurements('/path/to/export/My detections.txt')
 
 ## Exporting TMA data
 
-There is a special export command intended for [tissue microarray (TMA)](Tissue-Microarrays.md) data, found under *File &rarr; Export TMA data*.
+There is a special export command intended for [tissue microarray (TMA)](Tissue Microarrays) data, found under *File &rarr; Export TMA data*.
 
 This will not only export a summary of the TMA results, but also (optionally) thumbnail images of each TMA core - with and without markup showing any detections, using whatever display settings are currently active.
 
