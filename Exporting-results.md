@@ -5,6 +5,46 @@ Results tables can be generated using the commands described in the [[Detecting 
 
 ![Cell detection results table](images/ki67_detecting_results_detections.jpg)
 
+
+### Scripting export
+
+Starting with ```v0.1.2```, whenever you save measurements from a table in this way, this is logged in the command history and can be [included in a script for batch processing](From-workflows-to-scripts.md).
+
+The required script is only one line, depending up what you want to export and where, e.g.
+```groovy
+saveAnnotationMeasurements('/path/to/export/My annotations.txt')
+saveDetectionMeasurements('/path/to/export/My detections.txt')
+```
+
+> If you want to use scripting export in ```v0.1.2```, please [read this](https://github.com/qupath/qupath/issues/25#issuecomment-269953909).
+
+
+## Exporting TMA data
+
+There is a special export command intended for [tissue microarray (TMA)](Tissue-Microarrays.md) data, found under *File &rarr; Export TMA data*.
+
+This will not only export a summary of the TMA results, but also (optionally) thumbnail images of each TMA core - with and without markup showing any detections, using whatever display settings are currently active.
+
+> The *TMA export downsample factor** option under **Preferences** <img src="images/icons/Cog.png" width="25px"/> can be used to adjust the size of any exported TMA core images.  Setting this value to anything < 0 will result in no cores being exported.
+
+Upon running *File &rarr; Export TMA data*, the following will be exported:
+
+* A file with the extension ```.qptma```, containing some basic information about the export
+* A folder containing any exported images, and a ```.txt``` file containing summary results
+
+It is important to keep the ```.qptma``` file and the corresponding folder together, since they relate to one another (i.e. do not delete or remove one but not the other).
+
+### Viewing exported TMA data
+
+The images saved by *File &rarr; Export TMA data* are simply standard JPEG images that can be viewed by a wide range of software, and the ```.txt``` file containing results can be opened in any spreadsheet application.
+
+However, an alternative way to view the exported data is through QuPath's *TMA data viewer*.  This can be opened from within QuPath under *File &rarr; Launch TMA data viewer*.  Then simply drag a ```.qptma``` file onto the main window of the data viewer to open all the data found within that directory.
+
+This can by very helpful to view data from multiple TMA slides within the same place, and to associate measurements with images of TMA cores.
+
+![TMA data viewer](images/tma_data_viewer.jpg)
+
+
 ## Exporting snapshots
 
 *Snapshots* are basically equivalent to screenshots, but cropped to only include all or part of the QuPath window.  They are particularly useful for creating documentation (such as throughout this Wiki).
