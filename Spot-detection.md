@@ -33,7 +33,7 @@ Once the cells have been detected, *Analyze &rarr; Cell analysis &rarr; Subcellu
 
 This produces a dialog box containing options.
 
-At the top, a detection threshold is set.  The available thresholds will depend upon which type of image (fluorescence or brightfield) and the number of stains present.  In this case, only a DAB-stained channel is suitable for thresholding.
+At the top, one or more *Detection thresholds* can be set.  The available thresholds will depend upon which type of image (fluorescence or brightfield) and the number of stains present.  In this case, only a DAB-stained channel is suitable for thresholding.
 
 By default, the *Detection threshold* for all channels is set to -1, which really means that no threshold will be applied.  This is useful whenever multiple channels are present, but the detection is only required on a subset of the channels.
 
