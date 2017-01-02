@@ -1,7 +1,7 @@
 ## Exporting results tables
 Results tables can be generated using the commands described in the [[Detecting objects]] section (e.g. [here](Detecting-objects#view-cell-by-cell-results), using the *Measure* menu or *Table* toolbar button <img src="images/icons/Table.png" width=25 />.  These tables have an option to *Save* the contents of the table.  This will produce a text file that can be imported into other applications, such as a spreadsheet.
 
-> Beware of exporting huge tables containing millions of measurements as text!  The export can take a long time, and the resulting files can be huge.  It is generally more useful to export summary measurements this way (e.g. annotations, TMA cores).  If detections are needed, they could be exported more selectively or flexibly by writing a script - see [[Introduction to scripting]].
+> Beware of exporting huge tables containing millions of measurements as text!  The export can take a long time, and the resulting files can be huge.  It is generally more useful to export summary measurements this way (e.g. annotations, TMA cores).  If detections are needed, they could be exported more selectively or flexibly by [writing a script](Automation).
 
 ![Cell detection results table](images/ki67_detecting_results_detections.jpg)
 
