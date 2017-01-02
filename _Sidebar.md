@@ -24,6 +24,7 @@
  * [[TMA CD3 analysis]]
  * [[TMA ER analysis]]
  * [[Survival analysis]]
+ * [[Spot detection]]
  * [[Tissue section analysis]]
 5. [[QuPath concepts]]
  * [[Object-oriented analysis]]
