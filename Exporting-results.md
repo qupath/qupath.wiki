@@ -42,6 +42,7 @@ However, an alternative way to view the exported data is through QuPath's *TMA d
 
 This can by very helpful to view data from multiple TMA slides within the same place, and to associate measurements with images of TMA cores.
 
+#### TMA data viewer
 ![TMA data viewer](images/tma_data_viewer.jpg)
 
 
