@@ -61,7 +61,7 @@
  * [[Tips & tricks]]
  * [[Fluorescence handbook]]
 10. [[Reference]]
- * [[A-note-on-version-numbers]]
+ * [[A note on version numbers]]
  * [[Preprocessing]]
  * [[Region identification]]
  * [[Calculate features]]

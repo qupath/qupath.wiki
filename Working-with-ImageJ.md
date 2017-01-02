@@ -135,8 +135,13 @@ Here, QuPath offers an **ImageJ macro runner**.  This enables any ImageJ macro t
 
 Together, these integration features add up to both enabling ImageJ to operate with support for whole slide images, and providing QuPath with a wide-range of pixel-based functionality to supplement its existing object-based tools.
 
-
 > Unfortunately, it is not currently possible to send color-transformed pixels from QuPath to ImageJ through the macro runner.
+
+### Macros and parallelization
+In QuPath ```v0.1.2```, an 'experimental' ability to run macros in parallel was added (which can be turned on or off in the macro runner dialog).  Parallelization can speed up processing, however it can also have unintended consequences - and therefore is turned off by default.
+
+In particular, if your macro creates additional images (e.g. by duplication, or by splitting color channels), then this can cause a parallelized macro to fail (since macros work with an 'active' image, which changes unpredictably under these circumstances).  The solution in this case is simply to turn off parallelization and run the processing sequentially.
+
 
 ## Demonstration video
 
@@ -158,7 +163,7 @@ Integrating QuPath and ImageJ isn't straightforward.
 
 One of the primary reasons for this is that QuPath's user interface is written using **JavaFX**, while ImageJ (mostly) uses **Java AWT**.
 
-JavaFX and AWT don't live very happily with one another.  Each of these has a particular thread used for interacting with the GUI... and it is ([officially, at least](https://bugs.openjdk.java.net/browse/JDK-8087465?focusedCommentId=13763730&page=com.atlassian.jira.plugin.system.issuetabpanels:comment-tabpanel#comment-13763730)) a different thread in each case.  This can lead to some stability problems or errors appearing.  It is also one of the reasons why (currently) it's not possible to run ImageJ macros in parallel from within QuPath... only sequentially.
+JavaFX and AWT don't live very happily with one another.  Each of these has a particular thread used for interacting with the GUI... and it is ([officially, at least](https://bugs.openjdk.java.net/browse/JDK-8087465?focusedCommentId=13763730&page=com.atlassian.jira.plugin.system.issuetabpanels:comment-tabpanel#comment-13763730)) a different thread in each case.  This can lead to some stability problems or errors appearing.
 
 The data exchange functions within QuPath try to take care of this using the ```Platform.runLater``` and ```EDT.invokeLater``` methods.  Any developer looking to develop any further ImageJ plugins or QuPath extensions to share data will need to be cautious about this too.
 
