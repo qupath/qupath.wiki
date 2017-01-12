@@ -2,13 +2,12 @@
 
 ----
 
-In the meantime, please cite this preprint:
+In the meantime, please cite [this preprint on bioRxiv](http://biorxiv.org/content/early/2017/01/12/099796):
 
+> *QuPath: Open source software for digital pathology image analysis*
 
-> Peter Bankhead, David P Boyle, Manuel Salto-Tellez, Peter W Hamilton
+> Peter Bankhead, Maurice B Loughrey, José A Fernández, Yvonne Dombrowski, Darragh G McArt, Philip D Dunne, Stephen McQuaid, Ronan T Gray, Liam J Murray, Helen G Coleman, Jacqueline A James, Manuel Salto-Tellez, Peter W Hamilton
 
-> *QuPath: A general framework for visualization and quantification of tissue biomarkers in whole slide images*
+> bioRxiv 099796; doi: https://doi.org/10.1101/099796
 
-> At Global Engage's 1st Digital Pathology Congress, London, December 2014.
-
-Link to abstract book [here](http://www.globalengage.co.uk/pathology/posters14.pdf)
+> This article is a preprint and has not been peer-reviewed
