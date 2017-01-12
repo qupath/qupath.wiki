@@ -2,7 +2,8 @@
 
 ----
 
-In the meantime, here is the information for a very early poster-presentation introducing QuPath:
+In the meantime, please cite this preprint:
+
 
 > Peter Bankhead, David P Boyle, Manuel Salto-Tellez, Peter W Hamilton
 
