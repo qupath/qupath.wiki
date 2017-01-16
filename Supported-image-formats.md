@@ -40,6 +40,8 @@ Since the release of [Bio-Formats v5.3.0](https://www.openmicroscopy.org/site/su
 
 You should just need to install the [QuPath Bioformats extension](https://github.com/qupath/qupath-bioformats-extension) along with the latest version of Bio-Formats.
 
+> If CZI files still do not open on **Windows**, it may also be necessary to install the *Visual Studio 2015 C++ Redistributable* - see https://www.openmicroscopy.org/site/support/bio-formats5.3/formats/zeiss-czi.html for more information
+
 
 ### MRXS
 
