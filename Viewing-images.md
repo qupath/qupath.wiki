@@ -13,10 +13,8 @@ If another tool is currently selected, press *spacebar* to temporarily activate 
 
 Alternatively, to move quickly to a specific region simply click on the area you wish to navigate to in the *overview* shown in the top right corner.
 
-<center>
+#### Clicking on the image overview (top right) shifts to view another part of the image.
 ![Image overview](images/steps_overview.jpg)
-<div style="font-style: italic;" >Clicking on the image overview (top right) shifts to view another part of the image.</div><br/>
-</center>
 
 #### Zooming
 Use the scroll wheel to zoom in and out.
