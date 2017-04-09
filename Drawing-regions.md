@@ -9,10 +9,8 @@ This section describes the main tools that are available.
 > Note: When you use these tools, you create **Annotation objects**.  These differ from **TMA core objects** (defining tissue microarray cores) and **Detection objects** (for small detected items, e.g. nuclei or cells).  You may ignore this distinction without trouble, but if you care to know more why this is and what it means, it is described in more detail in the [Advanced concepts](concepts.md) section.
 
 
-<center>
+#### Annotations made using different drawing tools: (left to right) Rectangle, Ellipse, Line, Brush, Polygon, Wand.
 ![Drawings](images/drawings.jpg)
-<div style="font-style: italic;" >Annotations made using different drawing tools: (left to right) Rectangle, Ellipse, Line, Brush, Polygon, Wand.</div><br/>
-</center>
 
 
 ## Drawing tools
