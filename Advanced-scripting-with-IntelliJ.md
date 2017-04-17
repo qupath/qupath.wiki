@@ -18,9 +18,7 @@ First, you will need to install the following on your computer:
 
 * When you start up IntelliJ, select the option *Create New Project*.
 
-<center>
-![IntelliJ and QUPath](images/intellij_startup.jpg)<p>
-</center>
+![IntelliJ and QUPath](images/intellij_startup.jpg)
 
 * In the next dialog, select *Groovy* from the left menu in the *New Project* dialog.
 
@@ -28,22 +26,17 @@ First, you will need to install the following on your computer:
 
 * Similarly, set up the *Groovy library* by clicking *Create...* and find the installation location of Groovy.
 
-<center>
-![IntelliJ and QUPath](images/intellij_project_groovy.jpg)<p>
-</center>
+![IntelliJ and QUPath](images/intellij_project_groovy.jpg)
 
 ### Setup project with QuPath
 
 * You should now have an empty project, which looks something like that shown below.
 
-<center>
 ![IntelliJ and QUPath](images/intellij_project_empty.jpg)
-<p>
-</center>
 
 * Go to *File &rarr; Project Structure...* and select *Modules* on the left menu and the *Dependencies* tab in the center
 
-![IntelliJ and QUPath](images/intellij_dependencies.jpg)<p>
+![IntelliJ and QUPath](images/intellij_dependencies.jpg)
 
 * Click the *+* symbol in the bottom left, and locate your QuPath installation.  Somewhere inside, you should find a *qupath* subdirectory containing files ending with *.jar*.  Select this and press *OK*.
 
@@ -51,18 +44,18 @@ First, you will need to install the following on your computer:
 
 * Optionally do the same with the *jars* subdirectory in your QuPath installation, if you want access to some of QuPath's existing third-party dependencies.
 
-![IntelliJ and QUPath](images/intellij_dependencies_complete.jpg)<p>
+![IntelliJ and QUPath](images/intellij_dependencies_complete.jpg)
 
 
 ### Add QuPath source code (optional)
 
 * Before closing the window from the previous step, double-click on the imported *qupath* directory.  In the small window that appears, click on the *+* symbol on the bottom left to attach another directory.
 
-![IntelliJ and QUPath](images/intellij_attaching_sources.jpg)<p>
+![IntelliJ and QUPath](images/intellij_attaching_sources.jpg)
 
 * Find the *sources* subdirectory inside the *qupath* directory, and add this.  This will give IntelliJ access to the QuPath source code, which can be a huge help when figuring out how QuPath works and writing scripts.
 
-![IntelliJ and QUPath](images/intellij_sources.jpg)<p>
+![IntelliJ and QUPath](images/intellij_sources.jpg)
 
 > By clicking on a method while holding down the *Ctrl* (or *Cmd*) key, IntelliJ will open up the source code for that method - if available.
 
@@ -72,9 +65,7 @@ First, you will need to install the following on your computer:
 
 * Returning to your empty project, choose *File &rarr; New &rarr; Groovy script*.
 
-<center>
-![IntelliJ and QUPath](images/intellij_new_script.jpg)<p>
-</center>
+![IntelliJ and QUPath](images/intellij_new_script.jpg)
 
 * Start typing your script... you can kick it off by entering
 
@@ -97,10 +88,7 @@ detections = getDetectionObjects()
 > However you do need to type them if you want IntelliJ to help with autocomplete suggestions.
 
 
-<center>
 ![IntelliJ and QUPath](images/intellij_autocomplete.jpg)
-<p>
-</center>
 
 * Continue entering a script.  Here's a possibility below:
 
@@ -120,9 +108,7 @@ hierarchy = imageData.getHierarchy();
 print("Current hierarchy contains " + hierarchy.nObjects() + " objects");
 ```
 
-<center>
-![IntelliJ and QUPath](images/intellij_script.jpg)<p>
-</center>
+![IntelliJ and QUPath](images/intellij_script.jpg)
 
 
 ### Run your script through QuPath
@@ -135,7 +121,4 @@ print("Current hierarchy contains " + hierarchy.nObjects() + " objects");
 
 > Note: Within QuPath's *Script Editor*, if the option *File &rarr; Auto refresh files* is selected, then QuPath will automatically update your script whenever you make and save changes to it in IntelliJ.  This means you can happily work in IntelliJ, writing and editing your script, and then return to QuPath when necessary to run it.
 
-<center>
 ![IntelliJ and QUPath](images/intellij_qupath.jpg)
-<p>
-</center>
