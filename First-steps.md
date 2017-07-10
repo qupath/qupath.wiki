@@ -210,10 +210,6 @@ When you're done, you can save your analysis with **File &rarr; Save As...**, or
 
 This will save a *.qpdata* file, which is QuPath's primary file format for storing objects and other image-related data.  Note that this *does not* actually store the image itself (which may be huge), but rather only a link to it.
 
-> You can also export your annotations as XML (e.g. for reading into free Aperio's *ImageScope* viewer software, and some other commercial platforms) with **File &rarr; Export annotations as XML**.
-
-> You can't export detections in this way (the files could be huge if you did), but you can create screenshots using **Edit &rarr; Copy view to clipboard**.
-
 
 ### Reopening data
 You can reopen *.qpdata* files in the same way as you could open any image - by dragging it onto the QuPath viewer, or by choosing **File &rarr; Open**.
