@@ -68,3 +68,4 @@
  * [[Calculate features]]
  * [[Cell analysis]]
  * [[Classification]]
+ * [[Shortcut keys]]
