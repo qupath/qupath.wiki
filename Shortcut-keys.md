@@ -7,11 +7,9 @@ Learning the shortcut keys for the tools and commands you use most frequently ca
 
 The following shortcuts apply to the viewer.  They are worth remembering, because they can be used *very frequently* when navigating and annotating images.
 
-> **Important!** These shortcuts only work whenever the viewer is 'in focus', i.e. it is the last thing that was clicked.
+> **Important!** These shortcuts only work whenever the viewer is 'in focus', i.e. it is the last thing that was clicked.  If a shortcut doesn't seem to work, click on the viewer once to bring it into focus, then try the shortcut again.
 
-> If a shortcut doesn't seem to work, click on the viewer once to bring it into focus, then try the shortcut again.
-
-#### Drawing & navigation
+### Drawing & navigation
 
 | Tool      | Shortcut |
 |-----------|:--------:|
@@ -25,14 +23,13 @@ The following shortcuts apply to the viewer.  They are worth remembering, becaus
 | Wand      | W |
 | Points    | . |
 
-> **The *Alt* key**
+#### The *Alt* key
 
-> When the *Move* tool is selected, use the *Alt* key to click on multiple objects to select them.
+* When the *Move* tool is selected, use the *Alt* key to click on multiple objects to select them.
+* When the *Brush* or *Wand* tools are selected, use the *Alt* key to switch to 'eraser' mode when drawing.
 
-> When the *Brush* or *Wand* tools are selected, use the *Alt* key to switch to 'eraser' mode when drawing.
 
-
-#### Display shortcuts
+### Display shortcuts
 
 | Action | Shortcut |
 |--------|:--------:|
