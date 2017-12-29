@@ -9,9 +9,15 @@ An earlier version of this work was also available on [bioRxiv](https://doi.org/
 
 ---
 
-### Publications involving QuPath
+### Publications where QuPath was used
 
-The following publications describe having used QuPath for analysis.  Please let us know if you publish work using QuPath, so that your paper can be added to this list!
+The following publications describe having used QuPath for analysis.  Please report any corrections or additions!
+
+* del Barco Barrantes et al., Regulation of Mammary Luminal Cell Fate and Tumorigenesis by p38a. Stem Cell Reports (2017), https://doi.org/10.1016/j.stemcr.2017.11.021
+
+* Gorlé, N. et al. The choroid plexus epithelium as a novel player in the stomach-brain axis during _Helicobacter_ infection. Brain Behav Immun. 2017
+
+* Gharun, K. et al. Mycobacteria exploit nitric oxide‐induced transformation of macrophages into permissive giant cells. EMBO Rep. 2017 Dec;18(12):2144-2159. doi: 10.15252/embr.201744121
 
 * Bankhead, P. et al. Integrated tumor identification and automated scoring minimizes pathologist involvement and provides new insights to key biomarkers in breast cancer. Lab. Investig. (2017 - epub, ahead of print).
 https://www.nature.com/articles/labinvest2017131
