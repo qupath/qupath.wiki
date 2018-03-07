@@ -13,7 +13,7 @@ An earlier version of this work was also available on [bioRxiv](https://doi.org/
 
 The following publications describe having used QuPath for analysis.  Please report any corrections or additions!
 
-**IMPORTANT!  Please remember to cite the *Scientific Reports* paper if you use QuPath!**  
+**IMPORTANT!  Please remember to cite our *Scientific Reports* paper if you use QuPath!**  
 Several papers reference only the website or name of the software, but it is *really* important that the publication is always referenced to help support ongoing work on QuPath.
 
 * Kim, K. et al. Androgen Deprivation Therapy Potentiates the Efficacy of Vascular Targeted Photodynamic Therapy of Prostate Cancer Xenografts. **Clin. Cancer Res.** (2018). doi:10.1158/1078-0432.CCR-17-3474
