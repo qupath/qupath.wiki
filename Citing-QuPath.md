@@ -13,24 +13,27 @@ An earlier version of this work was also available on [bioRxiv](https://doi.org/
 
 The following publications describe having used QuPath for analysis.  Please report any corrections or additions!
 
-*And please remember to cite the **Scientific Reports** paper if you use QuPath in any future studies!*
+**IMPORTANT!  Please remember to cite the *Scientific Reports* paper if you use QuPath!**  
+Several papers reference only the website or name of the software, but it is *really* important that the publication is always referenced to help support ongoing work on QuPath.
 
-* Tauriello, D. V. F. et al. TGF-beta drives immune evasion in genetically reconstituted colon cancer metastasis. Nature (2018), doi:10.1038/nature25492
+* Kim, K. et al. Androgen Deprivation Therapy Potentiates the Efficacy of Vascular Targeted Photodynamic Therapy of Prostate Cancer Xenografts. **Clin. Cancer Res.** (2018). doi:10.1158/1078-0432.CCR-17-3474
 
-* Delvaeye, T. et al. Noninvasive whole-body imaging of phosphatidylethanolamine as a cell death marker using 99m Tc-duramycin during TNF-induced SIRS. J. Nucl. Med. (2018).
+* Tauriello, D. V. F. et al. TGF-beta drives immune evasion in genetically reconstituted colon cancer metastasis. **Nature** (2018), doi:10.1038/nature25492
 
-* del Barco Barrantes et al., Regulation of Mammary Luminal Cell Fate and Tumorigenesis by p38a. Stem Cell Reports (2017), https://doi.org/10.1016/j.stemcr.2017.11.021
+* Delvaeye, T. et al. Noninvasive whole-body imaging of phosphatidylethanolamine as a cell death marker using 99m Tc-duramycin during TNF-induced SIRS. **J. Nucl. Med.** (2018).
 
-* Gorlé, N. et al. The choroid plexus epithelium as a novel player in the stomach-brain axis during _Helicobacter_ infection. Brain Behav Immun. (2017).
+* del Barco Barrantes et al., Regulation of Mammary Luminal Cell Fate and Tumorigenesis by p38a. **Stem Cell Reports** (2017), https://doi.org/10.1016/j.stemcr.2017.11.021
 
-* Gharun, K. et al. Mycobacteria exploit nitric oxide‐induced transformation of macrophages into permissive giant cells. EMBO Rep. Dec;18(12):2144-2159 (2017).
+* Gorlé, N. et al. The choroid plexus epithelium as a novel player in the stomach-brain axis during _Helicobacter_ infection. **Brain Behav Immun.** (2017).
 
-* Bankhead, P. et al. Integrated tumor identification and automated scoring minimizes pathologist involvement and provides new insights to key biomarkers in breast cancer. Lab. Invest. 98, 15–26 (2018).
+* Gharun, K. et al. Mycobacteria exploit nitric oxide‐induced transformation of macrophages into permissive giant cells. **EMBO Rep.** Dec;18(12):2144-2159 (2017).
+
+* Bankhead, P. et al. Integrated tumor identification and automated scoring minimizes pathologist involvement and provides new insights to key biomarkers in breast cancer. **Lab. Invest.** 98, 15–26 (2018).
 https://www.nature.com/articles/labinvest2017131
 
 * **Bankhead, P. et al. QuPath: Open source software for digital pathology image analysis. Sci. Rep. 7, 16878 (2017).**
 **https://www.nature.com/articles/s41598-017-17204-5**
 
-* Gray, R. T. et al. Evaluation of PTGS2 Expression, PIK3CA Mutation, Aspirin Use and Colon Cancer Survival in a Population-Based Cohort Study. Clin. Transl. Gastroenterol. 8, e91 (2017).
+* Gray, R. T. et al. Evaluation of PTGS2 Expression, PIK3CA Mutation, Aspirin Use and Colon Cancer Survival in a Population-Based Cohort Study. **Clin. Transl. Gastroenterol.** 8, e91 (2017).
 
-* Gray, R. T. et al. Statin use, candidate mevalonate pathway biomarkers, and colon cancer survival in a population-based cohort study. Br. J. Cancer 116, 1652–1659 (2017).
+* Gray, R. T. et al. Statin use, candidate mevalonate pathway biomarkers, and colon cancer survival in a population-based cohort study. **Br. J. Cancer** 116, 1652–1659 (2017).
