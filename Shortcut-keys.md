@@ -74,3 +74,22 @@ Because the shortcuts are shown in the menus as well, only a small number of the
 | File &rarr; Save         | Ctrl + S |
 | File &rarr; Close script | Ctrl + W |
 | Edit &rarr; Find         | Ctrl + F |
+
+**An extra, essential script editor shortcut:** for any built-in function, start typing the name and then press `Ctrl + space`.  
+
+If the script editor can find the function you are aiming at, it should then auto-complete the name.  If there are multiple options, press `Ctrl + space` repeatedly to cycle through them.
+
+For example, starting to type
+```groovy
+cells = getC
+```
+and pressing `Ctrl + space` should automatically produce
+```groovy
+cells = getCellObjects
+```
+
+Pressing `Ctrl + space` again immediately would produce
+```groovy
+cells = getColorRGB
+```
+Probably not what you want in this case, admittedly, but useful to know.  Especially if, like me, you often do not *quite* remember the function name or capitalization used.
