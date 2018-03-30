@@ -18,6 +18,8 @@ Several papers reference only the website or name of the software, but it is *re
 
 * Loughrey, M. B. et al. Validation of the systematic scoring of immunohistochemically‐stained tumour tissue microarrays using _QuPath_ digital image analysis. **Histopathology** (2018) doi: 10.1111/his.13516
 
+* Vesterinen, T. et al. Clinicopathological indicators of survival among patients with pulmonary carcinoid tumor. **Acta Oncologica** (2018) doi: 10.1080/0284186X.2018.1441543
+
 * Ge, Y. et al. Alternative splice variants of DCLK1 mark cancer stem cells, promote self‐renewal and drug‐resistance, and can be targeted to inhibit tumorigenesis in kidney cancer. **Int. J. Cancer** (2018) doi: 10.1002/ijc.31400
 
 * Dunn, P. D. et al. _Bcl-xL_ as a poor prognostic biomarker and predictor of response to adjuvant chemotherapy specifically in _BRAF_-mutant stage II and III colon cancer. **Oncotarget** (2018) doi: 10.18632/oncotarget.24481
