@@ -18,6 +18,8 @@ Several papers reference only the website or name of the software, but it is *re
 
 * Loughrey, M. B. et al. Validation of the systematic scoring of immunohistochemically‐stained tumour tissue microarrays using _QuPath_ digital image analysis. **Histopathology** (2018) doi: 10.1111/his.13516
 
+* Liu, B. et al. PD-1/PD-L1 expression in a series of intracranial germinoma and its association with Foxp3+ and CD8+ infiltrating lymphocytes. **PLoS ONE** (2018) https://doi.org/10.1371/journal.pone.0194594
+
 * Vesterinen, T. et al. Clinicopathological indicators of survival among patients with pulmonary carcinoid tumor. **Acta Oncologica** (2018) doi: 10.1080/0284186X.2018.1441543
 
 * Ge, Y. et al. Alternative splice variants of DCLK1 mark cancer stem cells, promote self‐renewal and drug‐resistance, and can be targeted to inhibit tumorigenesis in kidney cancer. **Int. J. Cancer** (2018) doi: 10.1002/ijc.31400
