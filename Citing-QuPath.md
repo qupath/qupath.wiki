@@ -16,35 +16,45 @@ The following publications describe having used QuPath for analysis.  Please rep
 **IMPORTANT!  Please remember to cite our *Scientific Reports* paper if you use QuPath!**  
 Several papers reference only the website or name of the software, but it is *really* important that the publication is always referenced to help support ongoing work on QuPath.
 
-* Momcilovic, M. at al. (2018). The GSK3 Signaling Axis Regulates Adaptive Glutamine Metabolism in Lung Squamous Cell Carcinoma. **Cancer Cell**, 33(5), 905–921.e5. http://doi.org/10.1016/j.ccell.2018.04.002
-
-* Zhang, A. W. et al. (2018). Interfaces of Malignant and Immunologic Clonal Dynamics in Ovarian Cancer. **Cell**, 173(1), 1–15. http://doi.org/10.1016/j.cell.2018.03.073
-
-* Loughrey, M. B. et al. (2018). Validation of the systematic scoring of immunohistochemically-stained tumour tissue microarrays using QuPath digital image analysis. **Histopathology**. http://doi.org/10.1111/his.13516
-
-* Kim, K. et al. (2018). Androgen Deprivation Therapy Potentiates the Efficacy of Vascular Targeted Photodynamic Therapy of Prostate Cancer Xenografts. **Clinical Cancer Research**, 24(9), clincanres.3474.2017. http://doi.org/10.1158/1078-0432.CCR-17-3474
-
-* Liu, B. et al. (2018). PD-1 / PD-L1 expression in a series of intracranial germinoma and its association with Foxp3 + and CD8 + infiltrating lymphocytes. **PLoS One**, 13(4), 1–17.
-
-* Vesterinen, T. et al. (2018). Clinicopathological indicators of survival among patients with pulmonary carcinoid tumor. **Acta Oncologica**, 0(0), 1–8. http://doi.org/10.1080/0284186X.2018.1441543
-
-* Ge, Y. etal. (2018). Alternative splice variants of DCLK1 mark cancer stem cells, promote self-renewal and drug-resistance, and can be targeted to inhibit tumorigenesis in kidney cancer. **International Journal of Cancer**. http://doi.org/10.1002/ijc.31400
-
-* Dunne, P. D. et al. (2018). Bcl-xL as a poor prognostic biomarker and predictor of response to adjuvant chemotherapy specifically in BRAF-mutant stage II and III colon cancer. **Oncotarget**, 9(17). http://doi.org/10.18632/oncotarget.24481
-
-* Tauriello, D. V. F. et al. (2018). TGFβ drives immune evasion in genetically reconstituted colon cancer metastasis. **Nature**, 554(7693), 538–543. http://doi.org/10.1038/nature25492
-
-* Delvaeye, T. et al. (2018). Noninvasive whole-body imaging of phosphatidylethanolamine as a cell death marker using 99m Tc-duramycin during TNF-induced SIRS. **Journal of Nuclear Medicine**, jnumed.117.205815. http://doi.org/10.2967/jnumed.117.205815
+#### 2018
 
 * Bankhead, P. et al. (2018). Integrated tumor identification and automated scoring minimizes pathologist involvement and provides new insights to key biomarkers in breast cancer. **Laboratory Investigation**, 98(1), 15–26. http://doi.org/10.1038/labinvest.2017.131
 
-* Gorlé, N. et al. (2018). The choroid plexus epithelium as a novel player in the stomach-brain axis during Helicobacter infection. **Brain, Behavior, and Immunity**, 69, 35–47. http://doi.org/10.1016/J.BBI.2017.12.010
-
 * del Barco Barrantes, I. et al. (2017). Regulation of Mammary Luminal Cell Fate and Tumorigenesis by p38α. **Stem Cell Reports**, 10(1), 257–271. http://doi.org/10.1016/j.stemcr.2017.11.021
 
-* Gharun, K. et al. (2017). Mycobacteria exploit nitric oxide-induced transformation of macrophages into permissive giant cells. **EMBO Reports**, 18(12), 2144–2159. http://doi.org/10.15252/embr.201744121
+* Delvaeye, T. et al. (2018). Noninvasive whole-body imaging of phosphatidylethanolamine as a cell death marker using 99m Tc-duramycin during TNF-induced SIRS. **Journal of Nuclear Medicine**, jnumed.117.205815. http://doi.org/10.2967/jnumed.117.205815
+
+* Dunne, P. D. et al. (2018). Bcl-xL as a poor prognostic biomarker and predictor of response to adjuvant chemotherapy specifically in BRAF-mutant stage II and III colon cancer. **Oncotarget**, 9(17). http://doi.org/10.18632/oncotarget.24481
+
+* Ge, Y. etal. (2018). Alternative splice variants of DCLK1 mark cancer stem cells, promote self-renewal and drug-resistance, and can be targeted to inhibit tumorigenesis in kidney cancer. **International Journal of Cancer**. http://doi.org/10.1002/ijc.31400
+
+* Gorlé, N. et al. (2018). The choroid plexus epithelium as a novel player in the stomach-brain axis during Helicobacter infection. **Brain, Behavior, and Immunity**, 69, 35–47. http://doi.org/10.1016/J.BBI.2017.12.010
+
+* Herfs, M. et al. (2018). A dualistic model of primary anal canal adenocarcinoma with distinct cellular origins , etiologies , in fl ammatory microenvironments and mutational signatures : implications for personalised medicine. **British Journal of Cancer**. http://doi.org/10.1038/s41416-018-0049-2
+
+* Kim, K. et al. (2018). Androgen Deprivation Therapy Potentiates the Efficacy of Vascular Targeted Photodynamic Therapy of Prostate Cancer Xenografts. **Clinical Cancer Research**, 24(9), clincanres.3474.2017. http://doi.org/10.1158/1078-0432.CCR-17-3474
+
+* Liu, B. at al. (2018). PD-1/PD-L1 expression in a series of intracranial germinoma and its association with Foxp3+ and CD8+ infiltrating lymphocytes. **PLoS ONE**, 13(4), 1–17. http://doi.org/10.1371/journal.pone.0194594
+
+* Loughrey, M. B. et al. (2018). Validation of the systematic scoring of immunohistochemically-stained tumour tissue microarrays using QuPath digital image analysis. **Histopathology**. http://doi.org/10.1111/his.13516
+
+* Momcilovic, M. at al. (2018). The GSK3 Signaling Axis Regulates Adaptive Glutamine Metabolism in Lung Squamous Cell Carcinoma. **Cancer Cell**, 33(5), 905–921.e5. http://doi.org/10.1016/j.ccell.2018.04.002
+
+* Tauriello, D. V. F. et al. (2018). TGFβ drives immune evasion in genetically reconstituted colon cancer metastasis. **Nature**, 554(7693), 538–543. http://doi.org/10.1038/nature25492
+
+* Tutturen, A. E. V et al. (2018). Characterization of the small intestinal lesion in celiac disease by label-free quantitative mass spectrometry. **The American Journal of Pathology**. http://doi.org/10.1016/j.ajpath.2018.03.017
+
+* Vesterinen, T. et al. (2018). Clinicopathological indicators of survival among patients with pulmonary carcinoid tumor. **Acta Oncologica**, 0(0), 1–8. http://doi.org/10.1080/0284186X.2018.1441543
+
+* Wang, J. at al. (2018). Lysosomal acid lipase promotes cholesterol ester metabolism and drives clear cell renal cell carcinoma progression. **Cell Proliferation**, (January), 1–16. http://doi.org/10.1111/cpr.12452
+
+* Zhang, A. W. et al. (2018). Interfaces of Malignant and Immunologic Clonal Dynamics in Ovarian Cancer. **Cell**, 173(1), 1–15. http://doi.org/10.1016/j.cell.2018.03.073
+
+#### 2017
 
 * **Bankhead, P. et al. (2017). QuPath: Open source software for digital pathology image analysis. _Scientific Reports_, 7(1), 16878. http://doi.org/10.1038/s41598-017-17204-5**
+
+* Gharun, K. et al. (2017). Mycobacteria exploit nitric oxide-induced transformation of macrophages into permissive giant cells. **EMBO Reports**, 18(12), 2144–2159. http://doi.org/10.15252/embr.201744121
 
 * Gray, R. T. et al. (2017). Evaluation of PTGS2 Expression, PIK3CA Mutation, Aspirin Use and Colon Cancer Survival in a Population-Based Cohort Study. **Clinical and Translational Gastroenterology**, 8(4), e91. http://doi.org/10.1038/ctg.2017.18
 
