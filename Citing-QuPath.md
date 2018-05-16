@@ -20,8 +20,6 @@ Several papers reference only the website or name of the software, but it is *re
 
 * Bankhead, P. et al. (2018). Integrated tumor identification and automated scoring minimizes pathologist involvement and provides new insights to key biomarkers in breast cancer. **Laboratory Investigation**, 98(1), 15–26. http://doi.org/10.1038/labinvest.2017.131
 
-* del Barco Barrantes, I. et al. (2017). Regulation of Mammary Luminal Cell Fate and Tumorigenesis by p38α. **Stem Cell Reports**, 10(1), 257–271. http://doi.org/10.1016/j.stemcr.2017.11.021
-
 * Delvaeye, T. et al. (2018). Noninvasive whole-body imaging of phosphatidylethanolamine as a cell death marker using 99m Tc-duramycin during TNF-induced SIRS. **Journal of Nuclear Medicine**, jnumed.117.205815. http://doi.org/10.2967/jnumed.117.205815
 
 * Dunne, P. D. et al. (2018). Bcl-xL as a poor prognostic biomarker and predictor of response to adjuvant chemotherapy specifically in BRAF-mutant stage II and III colon cancer. **Oncotarget**, 9(17). http://doi.org/10.18632/oncotarget.24481
@@ -53,6 +51,8 @@ Several papers reference only the website or name of the software, but it is *re
 #### 2017
 
 * **Bankhead, P. et al. (2017). QuPath: Open source software for digital pathology image analysis. _Scientific Reports_, 7(1), 16878. http://doi.org/10.1038/s41598-017-17204-5**
+
+* del Barco Barrantes, I. et al. (2017). Regulation of Mammary Luminal Cell Fate and Tumorigenesis by p38α. **Stem Cell Reports**, 10(1), 257–271. http://doi.org/10.1016/j.stemcr.2017.11.021
 
 * Gharun, K. et al. (2017). Mycobacteria exploit nitric oxide-induced transformation of macrophages into permissive giant cells. **EMBO Reports**, 18(12), 2144–2159. http://doi.org/10.15252/embr.201744121
 
