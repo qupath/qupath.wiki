@@ -20,6 +20,8 @@ Several papers reference only the website or name of the software, but it is *re
 
 * Bankhead, P. et al. (2018). Integrated tumor identification and automated scoring minimizes pathologist involvement and provides new insights to key biomarkers in breast cancer. **Laboratory Investigation**, 98(1), 15–26. http://doi.org/10.1038/labinvest.2017.131
 
+* Charni-Natan, M. et al. (2018). Various stress stimuli rewire the profile of liver secretome in a p53-dependent manner. **Cell Death & Disease**, 9(6), 647. http://doi.org/10.1038/s41419-018-0697-4
+
 * Delvaeye, T. et al. (2018). Noninvasive whole-body imaging of phosphatidylethanolamine as a cell death marker using 99m Tc-duramycin during TNF-induced SIRS. **Journal of Nuclear Medicine**, jnumed.117.205815. http://doi.org/10.2967/jnumed.117.205815
 
 * Dunne, P. D. et al. (2018). Bcl-xL as a poor prognostic biomarker and predictor of response to adjuvant chemotherapy specifically in BRAF-mutant stage II and III colon cancer. **Oncotarget**, 9(17). http://doi.org/10.18632/oncotarget.24481
@@ -35,6 +37,8 @@ Several papers reference only the website or name of the software, but it is *re
 * Liu, B. at al. (2018). PD-1/PD-L1 expression in a series of intracranial germinoma and its association with Foxp3+ and CD8+ infiltrating lymphocytes. **PLoS ONE**, 13(4), 1–17. http://doi.org/10.1371/journal.pone.0194594
 
 * Loughrey, M. B. et al. (2018). Validation of the systematic scoring of immunohistochemically-stained tumour tissue microarrays using QuPath digital image analysis. **Histopathology**. http://doi.org/10.1111/his.13516
+
+* Manresa-Arraut, A. et al. (2018). RhoA Drives T-Cell Activation and Encephalitogenic Potential in an Animal Model of Multiple Sclerosis. **Frontiers in Immunology**. http://doi.org/10.3389/fimmu.2018.01235
 
 * Momcilovic, M. at al. (2018). The GSK3 Signaling Axis Regulates Adaptive Glutamine Metabolism in Lung Squamous Cell Carcinoma. **Cancer Cell**, 33(5), 905–921.e5. http://doi.org/10.1016/j.ccell.2018.04.002
 
