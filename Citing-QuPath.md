@@ -18,6 +18,8 @@ Several papers reference only the website or name of the software, but it is *re
 
 #### 2018
 
+* Allen, W. L. et al. (2018). Transcriptional Subtyping and CD8 Immunohistochemistry Identifies Patients With Stage II and III Colorectal Cancer With Poor Prognosis Who Benefit From Adjuvant Chemotherapy. **JCO Precision Oncology**, (2), 1–15. http://doi.org/10.1200/PO.17.00241
+
 * Bankhead, P. et al. (2018). Integrated tumor identification and automated scoring minimizes pathologist involvement and provides new insights to key biomarkers in breast cancer. **Laboratory Investigation**, 98(1), 15–26. http://doi.org/10.1038/labinvest.2017.131
 
 * Charni-Natan, M. et al. (2018). Various stress stimuli rewire the profile of liver secretome in a p53-dependent manner. **Cell Death & Disease**, 9(6), 647. http://doi.org/10.1038/s41419-018-0697-4
