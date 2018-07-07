@@ -24,6 +24,8 @@ Several papers reference only the website or name of the software, but it is *re
 
 1. Charni-Natan, M. et al. (2018). Various stress stimuli rewire the profile of liver secretome in a p53-dependent manner. **Cell Death & Disease**, 9(6), 647. http://doi.org/10.1038/s41419-018-0697-4
 
+1. Coulson-Gilmer, C. et al. (2018). Stanniocalcin 2 expression is associated with a favourable outcome in male breast cancer. **Journal of Pathology: Clinical Research**. http://doi.org/10.1002/cjp2.106
+
 1. Delvaeye, T. et al. (2018). Noninvasive whole-body imaging of phosphatidylethanolamine as a cell death marker using 99m Tc-duramycin during TNF-induced SIRS. **Journal of Nuclear Medicine**, jnumed.117.205815. http://doi.org/10.2967/jnumed.117.205815
 
 1. Dunne, P. D. et al. (2018). Bcl-xL as a poor prognostic biomarker and predictor of response to adjuvant chemotherapy specifically in BRAF-mutant stage II and III colon cancer. **Oncotarget**, 9(17). http://doi.org/10.18632/oncotarget.24481
