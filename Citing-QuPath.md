@@ -14,7 +14,9 @@ An earlier version of this work was also available on [bioRxiv](https://doi.org/
 The following publications describe having used QuPath for analysis.  Please report any corrections or additions!
 
 **IMPORTANT!  Please remember to cite our *Scientific Reports* paper if you use QuPath!**  
-Several papers reference only the website or name of the software, but it is *really* important that the publication is always referenced to help support ongoing work on QuPath.
+Several papers below reference only the website or name of the software, but it is *really* important that the publication is always referenced to help support ongoing work on QuPath.
+
+Manuscripts citing the QuPath paper, but not using the software for analysis, are excluded from this list.
 
 #### 2018
 
@@ -40,6 +42,8 @@ Several papers reference only the website or name of the software, but it is *re
 
 1. Kim, K. et al. (2018). Androgen Deprivation Therapy Potentiates the Efficacy of Vascular Targeted Photodynamic Therapy of Prostate Cancer Xenografts. **Clinical Cancer Research**, 24(9), clincanres.3474.2017. http://doi.org/10.1158/1078-0432.CCR-17-3474
 
+1. Lambrechts, D. et al. (2018). Phenotype molding of stromal cells in the lung tumor microenvironment. **Nature Medicine**. http://doi.org/10.1038/s41591-018-0096-5
+
 1. Liu, B. at al. (2018). PD-1/PD-L1 expression in a series of intracranial germinoma and its association with Foxp3+ and CD8+ infiltrating lymphocytes. **PLoS ONE**, 13(4), 1–17. http://doi.org/10.1371/journal.pone.0194594
 
 1. Loughrey, M. B. et al. (2018). Validation of the systematic scoring of immunohistochemically-stained tumour tissue microarrays using QuPath digital image analysis. **Histopathology**. http://doi.org/10.1111/his.13516
@@ -54,7 +58,9 @@ Several papers reference only the website or name of the software, but it is *re
 
 1. Vesterinen, T. et al. (2018). Clinicopathological indicators of survival among patients with pulmonary carcinoid tumor. **Acta Oncologica**, 0(0), 1–8. http://doi.org/10.1080/0284186X.2018.1441543
 
-1. Wang, J. at al. (2018). Lysosomal acid lipase promotes cholesterol ester metabolism and drives clear cell renal cell carcinoma progression. **Cell Proliferation**, (January), 1–16. http://doi.org/10.1111/cpr.12452
+1. Wang, J. at al. (2018). Lysosomal acid lipase promotes cholesterol ester metabolism and drives clear cell renal cell carcinoma progression. **Cell Proliferation**, 1–16. http://doi.org/10.1111/cpr.12452
+
+1. Warren, S. C. (2018). Removing physiological motion from intravital and clinical functional imaging data. **eLife**, 7. http://doi.org/10.7554/eLife.35800
 
 1. Zhang, A. W. et al. (2018). Interfaces of Malignant and Immunologic Clonal Dynamics in Ovarian Cancer. **Cell**, 173(1), 1–15. http://doi.org/10.1016/j.cell.2018.03.073
 
