@@ -9,6 +9,8 @@ Here are the main ones:
 * The [[FAQs]] page (which also links to particularly useful GitHub issues)
 * Gitter - via this: [![Join the chat at https://gitter.im/qupath-users/Lobby](https://badges.gitter.im/qupath-users/Lobby.svg)](https://gitter.im/qupath-users/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
+Both Google Groups and Gitter have a private messaging facility if you want to discuss something outside the public eye.
+
 ---
 
 If your needs for instruction are more modest, it's always worthwhile to try hovering your mouse over nearby buttons or input controls - there's a good chance that an explanation will popup to explain what the control does.

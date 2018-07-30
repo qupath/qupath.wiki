@@ -32,6 +32,16 @@ Alternatively, for other types of data (e.g. 16-bit, multichannel/multidimension
 However, this is only appropriate for small images, since ImageJ does not support whole slide data directly.
 
 
+## Issues & discussions
+
+Questions about file formats are frequent; here are some links to previous discussions:
+
+* `.mrxs` https://github.com/qupath/qupath/issues/187
+* `.scn` https://github.com/qupath/qupath/issues/184
+
+
+## Additional notes
+
 ### Notes on JPEG-XR
 
 ### Zeiss CZI
