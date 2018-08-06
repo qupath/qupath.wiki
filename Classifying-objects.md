@@ -114,6 +114,16 @@ Once you are satisfied with QuPath's ability to identify tumor cells, it is now 
 
 ![Intensity classification](images/ki67_auto_training_intensity.jpg)
 
+> If you want to update the intensity classification threshold later, without needing to go through the whole detection classification thing, you can use this one-line script:
+> ```groovy
+> setCellIntensityClassifications("Nucleus: DAB OD mean", 0.2)
+> ``` 
+> This script also works if you are assigning up to 3 thresholds (e.g. to calculate an H-score), e.g.
+> ```groovy
+> setCellIntensityClassifications("Nucleus: DAB OD mean", 0.2, 0.4, 0.6)
+> ``` 
+> For more thoughts and tips on assigning intensity-based classifications, see [this blog post](https://petebankhead.github.io/qupath/tips/2018/03/22/setting-positive.html).
+
 
 ### View the results
 
