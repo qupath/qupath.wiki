@@ -52,6 +52,8 @@ Manuscripts citing the QuPath paper, but not using the software for analysis, ar
 
 1. Momcilovic, M. at al. (2018). The GSK3 Signaling Axis Regulates Adaptive Glutamine Metabolism in Lung Squamous Cell Carcinoma. **Cancer Cell**, 33(5), 905–921.e5. http://doi.org/10.1016/j.ccell.2018.04.002
 
+1. Silva B. a. et al. (2018). A cFos activation map of remote fear memory attenuation. **Psychopharmacology**. https://doi.org/10.1007/s00213-018-5000-y
+
 1. Tauriello, D. V. F. et al. (2018). TGFβ drives immune evasion in genetically reconstituted colon cancer metastasis. **Nature**, 554(7693), 538–543. http://doi.org/10.1038/nature25492
 
 1. Tutturen, A. E. V et al. (2018). Characterization of the small intestinal lesion in celiac disease by label-free quantitative mass spectrometry. **The American Journal of Pathology**. http://doi.org/10.1016/j.ajpath.2018.03.017
