@@ -7,6 +7,7 @@
  * [[Extensions]]
  * [[Citing QuPath]]
 2. [[Getting started]]
+ * [[Video tutorials]]
  * [[First steps]]
  * [[Viewing images]]
  * [[Drawing regions]]

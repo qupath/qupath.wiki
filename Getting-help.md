@@ -3,7 +3,7 @@ Since these are the early days of QuPath availability, sources of help and docum
 Here are the main ones:
 
 * [This documentation](First-steps)
-* [Demos on YouTube](https://www.youtube.com/channel/UCk5fn7cjMZFsQKKdy-YWOFQ)
+* [[Video tutorials]]
 * [QuPath Users Google Group](https://groups.google.com/d/forum/qupath-users)
 * [Open issues on GitHub](https://github.com/qupath/qupath/issues) for bug-reports & status
 * The [[FAQs]] page (which also links to particularly useful GitHub issues)
