@@ -40,6 +40,8 @@ Manuscripts citing the QuPath paper, but not using the software for analysis, ar
 
 1. Kather, J. N. et al. (2018). High-throughput screening of combinatorial immunotherapies with patient-specific in silico models of metastatic colorectal cancer. **Cancer Research**. http://doi.org/10.1158/0008-5472.CAN-18-1126
 
+1. Isambert, N, et al. (2018. Fluorouracil and Bevacizumab plus Anakinra for Patients with Metastatic Colorectal Cancer Refractory to Standard Therapies (IRAFU): A Single-Arm Phase 2 Study. **OncoImmunology**. https://doi.org/10.1080/2162402X.2018.1474319
+
 1. Kim, K. et al. (2018). Androgen Deprivation Therapy Potentiates the Efficacy of Vascular Targeted Photodynamic Therapy of Prostate Cancer Xenografts. **Clinical Cancer Research**, 24(9), clincanres.3474.2017. http://doi.org/10.1158/1078-0432.CCR-17-3474
 
 1. Lambrechts, D. et al. (2018). Phenotype molding of stromal cells in the lung tumor microenvironment. **Nature Medicine**. http://doi.org/10.1038/s41591-018-0096-5
