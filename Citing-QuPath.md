@@ -32,13 +32,15 @@ Manuscripts citing the QuPath paper, but not using the software for analysis, ar
 
 1. Dunne, P. D. et al. (2018). Bcl-xL as a poor prognostic biomarker and predictor of response to adjuvant chemotherapy specifically in BRAF-mutant stage II and III colon cancer. **Oncotarget**, 9(17). http://doi.org/10.18632/oncotarget.24481
 
-1. Ge, Y. etal. (2018). Alternative splice variants of DCLK1 mark cancer stem cells, promote self-renewal and drug-resistance, and can be targeted to inhibit tumorigenesis in kidney cancer. **International Journal of Cancer**. http://doi.org/10.1002/ijc.31400
+1. Ge, Y. et al. (2018). Alternative splice variants of DCLK1 mark cancer stem cells, promote self-renewal and drug-resistance, and can be targeted to inhibit tumorigenesis in kidney cancer. **International Journal of Cancer**. http://doi.org/10.1002/ijc.31400
 
 1. Gorlé, N. et al. (2018). The choroid plexus epithelium as a novel player in the stomach-brain axis during Helicobacter infection. **Brain, Behavior, and Immunity**, 69, 35–47. http://doi.org/10.1016/J.BBI.2017.12.010
 
 1. Herfs, M. et al. (2018). A dualistic model of primary anal canal adenocarcinoma with distinct cellular origins, etiologies, inflammatory microenvironments and mutational signatures: implications for personalised medicine. **British Journal of Cancer**. http://doi.org/10.1038/s41416-018-0049-2
 
 1. Kather, J. N. et al. (2018). High-throughput screening of combinatorial immunotherapies with patient-specific in silico models of metastatic colorectal cancer. **Cancer Research**. http://doi.org/10.1158/0008-5472.CAN-18-1126
+
+1. Kriegsmann, K. et al. (2018). Combined Immunohistochemistry after Mass Spectrometry Imaging for superior spatial information. **PROTEOMICS - Clinical Applications**. http://doi.wiley.com/10.1002/prca.201800035
 
 1. Isambert, N, et al. (2018. Fluorouracil and Bevacizumab plus Anakinra for Patients with Metastatic Colorectal Cancer Refractory to Standard Therapies (IRAFU): A Single-Arm Phase 2 Study. **OncoImmunology**. https://doi.org/10.1080/2162402X.2018.1474319
 
@@ -51,6 +53,8 @@ Manuscripts citing the QuPath paper, but not using the software for analysis, ar
 1. Loughrey, M. B. et al. (2018). Validation of the systematic scoring of immunohistochemically-stained tumour tissue microarrays using QuPath digital image analysis. **Histopathology**. http://doi.org/10.1111/his.13516
 
 1. Manresa-Arraut, A. et al. (2018). RhoA Drives T-Cell Activation and Encephalitogenic Potential in an Animal Model of Multiple Sclerosis. **Frontiers in Immunology**. http://doi.org/10.3389/fimmu.2018.01235
+
+1. Medfai, H. et al. (2018). Human Peroxidasin 1 Promotes Angiogenesis through ERK1/2, Akt and FAK Pathways. **Cardiovascular Research** https://doi.org/10.1093/cvr/cvy179
 
 1. Momcilovic, M. at al. (2018). The GSK3 Signaling Axis Regulates Adaptive Glutamine Metabolism in Lung Squamous Cell Carcinoma. **Cancer Cell**, 33(5), 905–921.e5. http://doi.org/10.1016/j.ccell.2018.04.002
 
