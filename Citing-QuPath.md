@@ -27,7 +27,11 @@ Please report any corrections or additions!
 
 1. Bankhead, P. et al. (2018). Integrated tumor identification and automated scoring minimizes pathologist involvement and provides new insights to key biomarkers in breast cancer. **Laboratory Investigation**. http://doi.org/10.1038/labinvest.2017.131
 
+1. Bevan, R. J. et al. (2018). Meningeal inflammation and cortical demyelination in acute multiple sclerosis. **Annals of Neurology**. https://doi.org/10.1002/ana.25365
+
 1. Charni-Natan, M. et al. (2018). Various stress stimuli rewire the profile of liver secretome in a p53-dependent manner. **Cell Death & Disease**. http://doi.org/10.1038/s41419-018-0697-4
+
+1. Cherif-Feildel, M. et al. (2018). Morphological and molecular criteria allow the identification of putative germ stem cells in a lophotrochozoan, the Pacific oyster Crassostrea gigas. **Histochemistry and Cell Biology**. https://doi.org/10.1007/s00418-018-1740-3
 
 1. Coulson-Gilmer, C. et al. (2018). Stanniocalcin 2 expression is associated with a favourable outcome in male breast cancer. **Journal of Pathology: Clinical Research**. http://doi.org/10.1002/cjp2.106
 
