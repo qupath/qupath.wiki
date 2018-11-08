@@ -15,7 +15,7 @@ The following publications describe _having used QuPath for analysis_.
 
 **IMPORTANT!  Please remember to cite our *Scientific Reports* paper if you use QuPath!**  
 
-Because not everyone does that, there is some manual curation involved.  I've included papers where there is clear evidence that QuPath was used, even if only the name of the software or the website is given.  On the other side, I've omitted citations where QuPath is just referred to - but not actually used.
+Because not everyone does that, there is some manual curation involved.  I've included papers where there is clear evidence that QuPath was used, even if only the name of the software or the website is given.  I've also omitted citations where QuPath is just referred to - but not actually used.
 
 Please report any corrections or additions!
 
