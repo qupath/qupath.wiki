@@ -17,7 +17,7 @@ The following publications describe _having used QuPath for analysis_.
 
 Because not everyone does that, there is some manual curation involved.  I've included papers where there is clear evidence that QuPath was used, even if only the name of the software or the website is given.  I've also omitted citations where QuPath is just referred to - but not actually used.
 
-Please report any corrections or additions!
+> **Please report any corrections or additions!**
 
 #### 2018
 
@@ -78,6 +78,8 @@ Please report any corrections or additions!
 1. Momcilovic, M. at al. (2018). The GSK3 Signaling Axis Regulates Adaptive Glutamine Metabolism in Lung Squamous Cell Carcinoma. **Cancer Cell**, 33(5), 905–921.e5. http://doi.org/10.1016/j.ccell.2018.04.002
 
 1. Prall, F., & Hühns, M. (2018). Quantitative evaluation of TP53 immunohistochemistry to predict gene mutations: lessons learnt from a series of colorectal carcinomas. **Human Pathology**. https://doi.org/10.1016/j.humpath.2018.10.012
+
+1. Seyed Jafari, S. M. et al. (2018). Correlation of Vascular Endothelial Growth Factor subtypes and their receptors with melanoma progression: A next-generation Tissue Microarray (ngTMA) automated analysis. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0207019
 
 1. Silva B. a. et al. (2018). A cFos activation map of remote fear memory attenuation. **Psychopharmacology**. https://doi.org/10.1007/s00213-018-5000-y
 
