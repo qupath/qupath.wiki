@@ -1,4 +1,4 @@
-Projects provide a means to:
+**Projects** provide a means to:
 
 * Group together related images
 * Easily switch between images (by clicking on thumbnails in the project image list)
@@ -6,6 +6,8 @@ Projects provide a means to:
 * View a larger thumbnail and some file data by hovering the mouse over an image, without needing to open it fully
 
 For any serious studies using QuPath where you need to work with more than one image, you will almost certainly want to make a project.
+
+> There is also a [tutorial video](https://www.youtube.com/watch?v=2yoRMl1IaJ4&index=3&list=PL4ta8RxZklWkPB_pwW-ZDVAGPGktAlE5Y) showing projects in action.
 
 #### Project image list within QuPath
 ![Importing images to project](images/project_images.jpg)
