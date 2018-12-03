@@ -57,6 +57,8 @@ Because not everyone does that, there is some manual curation involved.  I've in
 
 1. Herfs, M. et al. (2018). A dualistic model of primary anal canal adenocarcinoma with distinct cellular origins, etiologies, inflammatory microenvironments and mutational signatures: implications for personalised medicine. **British Journal of Cancer**. http://doi.org/10.1038/s41416-018-0049-2
 
+1. Humphries, M. P. et al. (2018). Critical Appraisal of Programmed Death Ligand 1 Reflex Diagnostic Testing: Current Standards and Future Opportunities. **Journal of Thoracic Oncology**. https://doi.org/10.1016/j.jtho.2018.09.025
+
 1. Isambert, N, et al. (2018). Fluorouracil and Bevacizumab plus Anakinra for Patients with Metastatic Colorectal Cancer Refractory to Standard Therapies (IRAFU): A Single-Arm Phase 2 Study. **OncoImmunology**. https://doi.org/10.1080/2162402X.2018.1474319
 
 1. Kather, J. N. et al. (2018). High-throughput screening of combinatorial immunotherapies with patient-specific in silico models of metastatic colorectal cancer. **Cancer Research**. http://doi.org/10.1158/0008-5472.CAN-18-1126
