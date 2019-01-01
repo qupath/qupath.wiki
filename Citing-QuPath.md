@@ -27,6 +27,8 @@ Because not everyone does that, there is some manual curation involved.  I've in
 
 1. Avgustinova A. et al. (2018) Loss of G9a preserves mutation patterns but increases chromatin accessibility, genomic instability and aggressiveness in skin tumours. **Nature Cell Biology**. https://doi.org/10.1038/s41556-018-0233-x
 
+1. Bathini P. et al. (2018) Progressive signaling changes in the olfactory nerve of Alzheimer’s disease patients. **Neurobiology of Aging**. https://doi.org/10.1016/j.neurobiolaging.2018.12.006
+
 1. Bankhead, P. et al. (2018). Integrated tumor identification and automated scoring minimizes pathologist involvement and provides new insights to key biomarkers in breast cancer. **Laboratory Investigation**. https://doi.org/10.1038/labinvest.2017.131
 
 1. Bevan, R. J. et al. (2018). Meningeal inflammation and cortical demyelination in acute multiple sclerosis. **Annals of Neurology**. https://doi.org/10.1002/ana.25365
