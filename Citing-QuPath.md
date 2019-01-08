@@ -25,6 +25,11 @@ The following key indicates what, if anything, was cited in the main references 
 
 > A small number of papers don't have an associated icon because the primary work was carried out at Queen's University Belfast and pre-dated QuPath's public release.
 
+#### 2019
+
+1.  Binzer-Panchal, A. et al. (2019). Integrated Molecular Analysis of Undifferentiated Uterine Sarcomas Reveals Clinically Relevant Molecular Subtypes. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-18-2792 📗 
+
+
 #### 2018
 
 1. Acs, B. et al. (2018). Ki67 Reproducibility Using Digital Image Analysis : An Inter-Platform and Inter-Operator Study. **Laboratory Investigation**. https://doi.org/10.1038/s41374-018-0123-7 📗 
