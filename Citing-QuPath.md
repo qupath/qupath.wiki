@@ -29,6 +29,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1.  Binzer-Panchal, A. et al. (2019). Integrated Molecular Analysis of Undifferentiated Uterine Sarcomas Reveals Clinically Relevant Molecular Subtypes. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-18-2792 📗 
 
+1. Jäkel, S. et al. (2019). Altered human oligodendrocyte heterogeneity in multiple sclerosis.  **Nature**. https://doi.org/10.1038/s41586-019-0903-2 📗
+
 1. Micossé, C. et al. (2019) Human “T<sub>H</sub>9” cells are a subpopulation of PPAR-γ<sup>+</sup> T<sub>H</sub>2 cells. **Science Immunology** https://doi.org/10.1126/sciimmunol.aat5943 😞
 
 1. Murakawa, T. et al. (2019). A Mammalian Mitophagy Receptor, Bcl2-L-13, Recruits the ULK1 Complex to Induce Mitophagy.  **Cell Reports**. https://doi.org/10.1016/j.celrep.2018.12.050 😞
