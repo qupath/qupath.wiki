@@ -14,7 +14,9 @@ QuPath can handle a wide range of image formats, including many whole slide form
 * JPEG
 * PNG
 
-The OpenSlide list was copied from the [OpenSlide website](http://openslide.org).  However, note that the support for all formats using OpenSlide may not be complete.  For example, OpenSlide can only return 2D RGB images for all formats - even if the original data was (for example) a z-stack.
+The OpenSlide list was copied from the [OpenSlide website](http://openslide.org).  However, note that the support for all formats using OpenSlide may not be complete.  For example, _OpenSlide can only return 2D RGB images for all formats - even if the original data was (for example) a z-stack_.
+
+> For an image file to work with QuPath, an open source reader needs to exist.  Proprietary formats that don't have a reader available can't be used, unfortunately.
 
 ## Other image formats
 
@@ -60,3 +62,6 @@ Some MRXS files may also use JPEG-XR compression, which [OpenSlide does not curr
 If you encounter problems with MRXS images within QuPath whereby only the low-resolution version of the image is readable, this may be the source of the problem.  If so, to be able to open the images in QuPath you could try:
 * changing your settings when saving your images in the first place to avoid JPEG-XR (regular JPEG compression should work), or
 * opening the images within [Pannoramic Viewer](http://www.3dhistech.com/pannoramic_viewer) and exporting (all or part of the image) to an alternative format that does not use JPEG-XR
+
+### Z-stacks, time series & multichannel data
+Bio-Formats supports z-stacks, time series and images with multiple color channels (e.g. multiplexed images) - but OpenSlide does not.  Therefore if you have a file format that is only supported by OpenSlide (e.g. mrxs) it will only be possible to work with a single plane or RGB data (at best), and not the full image.
