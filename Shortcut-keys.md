@@ -2,6 +2,7 @@ QuPath would like you to be able to work easily with your images, and not get in
 
 Learning the shortcut keys for the tools and commands you use most frequently can help a lot to get things done quickly, and with less frustration.
 
+> **Note for Linux users:** Replace _Alt_ with _Alt + Super_ (thanks to [Philipp Tschandl for this info](https://groups.google.com/d/msg/qupath-users/QB03tHjRrZs/od-nL_9SBQAJ)).
 
 ## Viewer shortcuts
 
@@ -28,6 +29,9 @@ The following shortcuts apply to the viewer.  They are worth remembering, becaus
 * When the *Move* tool is selected, use the *Alt* key to click on multiple objects to select them.
 * When the *Brush* or *Wand* tools are selected, use the *Alt* key to switch to 'eraser' mode when drawing.
 
+#### The *Shift* key
+
+* When the *Brush* or *Wand* tools are selected, use the *Shift* key to continue adding to an existing selected annotation (rather than creating a new one).
 
 ### Display shortcuts
 
