@@ -37,6 +37,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Nokin, M. et al. (2019). Methylglyoxal, a glycolysis metabolite, triggers metastasis through MEK/ERK/SMAD1 pathway activation in breast cancer. **Breast Cancer Research**. https://doi.org/10.1186/s13058-018-1095-7 😞
 
+1. Perotti, V. et al. (2019). An actionable axis linking NFATc2 to EZH2 controls the EMT-like program of melanoma cells. **Oncogene**. https://doi.org/10.1038/s41388-019-0729-2 📗
+
 
 #### 2018
 
