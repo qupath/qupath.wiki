@@ -27,6 +27,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 #### 2019
 
+1. Ahtiainen, M. et al. (2019). Combined prognostic value of CD274 (PD-L1)/PDCDI (PD-1) expression and immune cell infiltration in colorectal cancer as per mismatch repair status. **Modern Pathology**. https://doi.org/10.1038/s41379-019-0219-7
+
 1.  Binzer-Panchal, A. et al. (2019). Integrated Molecular Analysis of Undifferentiated Uterine Sarcomas Reveals Clinically Relevant Molecular Subtypes. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-18-2792 📗 
 
 1. Jäkel, S. et al. (2019). Altered human oligodendrocyte heterogeneity in multiple sclerosis.  **Nature**. https://doi.org/10.1038/s41586-019-0903-2 📗
