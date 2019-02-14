@@ -35,6 +35,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Micossé, C. et al. (2019) Human “T<sub>H</sub>9” cells are a subpopulation of PPAR-γ<sup>+</sup> T<sub>H</sub>2 cells. **Science Immunology** https://doi.org/10.1126/sciimmunol.aat5943 😞
 
+1. Misra, S. et al. (2019). Ex vivo organotypic culture system of precision-cut slices of human pancreatic ductal adenocarcinoma.  **Scientific Reports**. https://doi.org/10.1038/s41598-019-38603-w 📗
+
 1. Murakawa, T. et al. (2019). A Mammalian Mitophagy Receptor, Bcl2-L-13, Recruits the ULK1 Complex to Induce Mitophagy.  **Cell Reports**. https://doi.org/10.1016/j.celrep.2018.12.050 😞
 
 1. Nokin, M. et al. (2019). Methylglyoxal, a glycolysis metabolite, triggers metastasis through MEK/ERK/SMAD1 pathway activation in breast cancer. **Breast Cancer Research**. https://doi.org/10.1186/s13058-018-1095-7 😞
