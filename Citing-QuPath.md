@@ -37,11 +37,15 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Misra, S. et al. (2019). Ex vivo organotypic culture system of precision-cut slices of human pancreatic ductal adenocarcinoma.  **Scientific Reports**. https://doi.org/10.1038/s41598-019-38603-w 📗
 
+1. Morra, F. et al. (2019). CCDC6 and USP7 expression levels suggest novel treatment options in high-grade urothelial bladder cancer.  **Journal of Experimental & Clinical Cancer Research**. https://doi.org/10.1186/s13046-019-1087-1 😞
+
 1. Murakawa, T. et al. (2019). A Mammalian Mitophagy Receptor, Bcl2-L-13, Recruits the ULK1 Complex to Induce Mitophagy.  **Cell Reports**. https://doi.org/10.1016/j.celrep.2018.12.050 😞
 
 1. Nokin, M. et al. (2019). Methylglyoxal, a glycolysis metabolite, triggers metastasis through MEK/ERK/SMAD1 pathway activation in breast cancer. **Breast Cancer Research**. https://doi.org/10.1186/s13058-018-1095-7 😞
 
 1. Perotti, V. et al. (2019). An actionable axis linking NFATc2 to EZH2 controls the EMT-like program of melanoma cells. **Oncogene**. https://doi.org/10.1038/s41388-019-0729-2 📗
+
+1. Vassileva, V. et al. (2019). Evaluation of apoptosis imaging biomarkers in a genetic model of cell death. **EJNMMI Research**. https://doi.org/10.1186/s13550-019-0487-8 📗
 
 
 #### 2018
