@@ -31,6 +31,10 @@ The following key indicates what, if anything, was cited in the main references 
 
 1.  Binzer-Panchal, A. et al. (2019). Integrated Molecular Analysis of Undifferentiated Uterine Sarcomas Reveals Clinically Relevant Molecular Subtypes. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-18-2792 📗 
 
+1. Damgaard, R. B. et al. (2019). OTULIN deficiency in ORAS causes cell type‐specific LUBAC degradation, dysregulated TNF signalling and cell death.  **EMBO Molecular Medicine**.  https://doi.org/10.15252/emmm.201809324 📗
+
+1. Gutjahr, E. & Madea, B. (2019). Inflammatory reaction patterns of the lung as a response to alveolar hypoxia and their significance for the diagnosis of asphyxiation.  **Forensic Science International**.  https://doi.org/10.1016/j.forsciint.2019.02.026 😞
+
 1. Jäkel, S. et al. (2019). Altered human oligodendrocyte heterogeneity in multiple sclerosis.  **Nature**. https://doi.org/10.1038/s41586-019-0903-2 📗
 
 1. Micossé, C. et al. (2019) Human “T<sub>H</sub>9” cells are a subpopulation of PPAR-γ<sup>+</sup> T<sub>H</sub>2 cells. **Science Immunology** https://doi.org/10.1126/sciimmunol.aat5943 😞
