@@ -51,7 +51,11 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Perotti, V. et al. (2019). An actionable axis linking NFATc2 to EZH2 controls the EMT-like program of melanoma cells. **Oncogene**. https://doi.org/10.1038/s41388-019-0729-2 📗
 
+1. van der Merwe, J. et al. (2019). Early neuropathological and neurobehavioral consequences of preterm birth in a rabbit model. **Scientific Reports**. https://doi.org/10.1038/s41598-019-39922-8 📗
+
 1. Vassileva, V. et al. (2019). Evaluation of apoptosis imaging biomarkers in a genetic model of cell death. **EJNMMI Research**. https://doi.org/10.1186/s13550-019-0487-8 📗
+
+1. Vaupel, P. et al. (2019). The Warburg effect: Essential part of metabolic reprogramming and central contributor to cancer progression. **International Journal of Radiation Biology**. https://doi.org/10.1080/09553002.2019.1589653 📗
 
 
 #### 2018
