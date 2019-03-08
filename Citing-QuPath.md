@@ -51,6 +51,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Perotti, V. et al. (2019). An actionable axis linking NFATc2 to EZH2 controls the EMT-like program of melanoma cells. **Oncogene**. https://doi.org/10.1038/s41388-019-0729-2 📗
 
+1. Prasad, B. et al. (2019). Quantitative Estimation of the Equivalent Radiation Dose Escalation using Radiofrequency Hyperthermia in Mouse Xenograft Models of Human Lung Cancer. **Scientific Reports**. https://doi.org/10.1038/s41598-019-40595-6 📗
+
 1. van der Merwe, J. et al. (2019). Early neuropathological and neurobehavioral consequences of preterm birth in a rabbit model. **Scientific Reports**. https://doi.org/10.1038/s41598-019-39922-8 📗
 
 1. Vassileva, V. et al. (2019). Evaluation of apoptosis imaging biomarkers in a genetic model of cell death. **EJNMMI Research**. https://doi.org/10.1186/s13550-019-0487-8 📗
