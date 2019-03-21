@@ -47,6 +47,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Nokin, M. et al. (2019). Methylglyoxal, a glycolysis metabolite, triggers metastasis through MEK/ERK/SMAD1 pathway activation in breast cancer. **Breast Cancer Research**. https://doi.org/10.1186/s13058-018-1095-7 😞
 
+1. Oh, H. J. et al. (2019). p53 expression status is associated with cancer-specific survival in stage III and high-risk stage II colorectal cancer patients treated with oxaliplatin-based adjuvant chemotherapy. **British Journal of Cancer**. https://doi.org/10.1038/s41416-019-0429-2 📗
+
 1. Pénzváltó, Z. et al. (2019). A Syngeneic ErbB2 Mammary Cancer Model for Preclinical Immunotherapy Trials.   **A Syngeneic ErbB2 Mammary Cancer Model for Preclinical Immunotherapy Trials**. https://doi.org/10.1007/s10911-019-09425-3 📗
 
 1. Perotti, V. et al. (2019). An actionable axis linking NFATc2 to EZH2 controls the EMT-like program of melanoma cells. **Oncogene**. https://doi.org/10.1038/s41388-019-0729-2 📗
