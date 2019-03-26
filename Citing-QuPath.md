@@ -33,6 +33,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Damgaard, R. B. et al. (2019). OTULIN deficiency in ORAS causes cell type‐specific LUBAC degradation, dysregulated TNF signalling and cell death.  **EMBO Molecular Medicine**.  https://doi.org/10.15252/emmm.201809324 📗
 
+1. del-Pozo, J. et al. (2019). Chronic otitis media is initiated by a bulla cavitation defect in the FBXO11 mouse model.  **Disease Models & Mechanisms**. https://doi.org/10.1242/dmm.038315 📗
+
 1. Gutjahr, E. & Madea, B. (2019). Inflammatory reaction patterns of the lung as a response to alveolar hypoxia and their significance for the diagnosis of asphyxiation.  **Forensic Science International**.  https://doi.org/10.1016/j.forsciint.2019.02.026 😞
 
 1. Hänninen, U. A. et al. (2019). Exome and immune cell score analyses reveal great variation within synchronous primary colorectal cancers. **British Journal of Cancer**. https://doi.org/10.1038/s41416-019-0427-4 📗
@@ -46,6 +48,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Morra, F. et al. (2019). CCDC6 and USP7 expression levels suggest novel treatment options in high-grade urothelial bladder cancer.  **Journal of Experimental & Clinical Cancer Research**. https://doi.org/10.1186/s13046-019-1087-1 😞
 
 1. Murakawa, T. et al. (2019). A Mammalian Mitophagy Receptor, Bcl2-L-13, Recruits the ULK1 Complex to Induce Mitophagy.  **Cell Reports**. https://doi.org/10.1016/j.celrep.2018.12.050 😞
+
+1. Nicaise, A. M. et al. (2019). Cellular senescence in progenitor cells contributes to diminished remyelination potential in progressive multiple sclerosis. **PNAS**. https://doi.org/10.1073/pnas.1818348116 📗
 
 1. Nokin, M. et al. (2019). Methylglyoxal, a glycolysis metabolite, triggers metastasis through MEK/ERK/SMAD1 pathway activation in breast cancer. **Breast Cancer Research**. https://doi.org/10.1186/s13058-018-1095-7 😞
 
