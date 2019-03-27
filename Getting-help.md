@@ -4,12 +4,10 @@ Here are the main ones:
 
 * [This documentation](First-steps)
 * [[Video tutorials]]
-* [QuPath Users Google Group](https://groups.google.com/d/forum/qupath-users)
-* [Open issues on GitHub](https://github.com/qupath/qupath/issues) for bug-reports & status
-* The [[FAQs]] page (which also links to particularly useful GitHub issues)
-* Gitter - via this: [![Join the chat at https://gitter.im/qupath-users/Lobby](https://badges.gitter.im/qupath-users/Lobby.svg)](https://gitter.im/qupath-users/Lobby?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-
-Both Google Groups and Gitter have a private messaging facility if you want to discuss something outside the public eye.
+* [forum.image.sc](https://forum.image.sc/tags/qupath) - _**new user forum**, shared with other open source projects!_
+* [Issues on GitHub](https://github.com/qupath/qupath/issues) - _bug-reports, **not** general questions_
+* The [[FAQs]] page
+* [~~QuPath Users Google Group~~](https://groups.google.com/d/forum/qupath-users) - _old user forum, now replaced by forum.image.sc_
 
 ---
 
