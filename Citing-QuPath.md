@@ -71,6 +71,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Santiago, I. et al. (2019). Susceptibility perturbation MRI (SPI) maps tumor infiltration into mesorectal lymph nodes. **Cancer Research**.  https://doi.org/10.1158/0008-5472.CAN-18-3682 😞
 
+1. Schürch, C. M. et al. (2019). Targeting CD47 in anaplastic thyroid carcinoma enhances tumor phagocytosis by macrophages and is a promising therapeutic strategy. **Thyroid**. https://doi.org/10.1089/thy.2018.0555 😞
+
 1. van der Merwe, J. et al. (2019). Early neuropathological and neurobehavioral consequences of preterm birth in a rabbit model. **Scientific Reports**. https://doi.org/10.1038/s41598-019-39922-8 📗
 
 1. Vassileva, V. et al. (2019). Evaluation of apoptosis imaging biomarkers in a genetic model of cell death. **EJNMMI Research**. https://doi.org/10.1186/s13550-019-0487-8 📗
