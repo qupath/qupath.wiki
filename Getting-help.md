@@ -6,6 +6,8 @@ Here are the main ones:
 * [[Video tutorials]]
 * [forum.image.sc](https://forum.image.sc/tags/qupath) - _**new user forum**, shared with other open source projects!_
 * [Issues on GitHub](https://github.com/qupath/qupath/issues) - _bug-reports, **not** general questions_
+* [Pete's blog](https://petebankhead.github.io/) - _especially useful for opinions, plans & scripting info_
+* [Twitter](https://twitter.com/QuPath)
 * The [[FAQs]] page
 * [~~QuPath Users Google Group~~](https://groups.google.com/d/forum/qupath-users) - _old user forum, now replaced by forum.image.sc_
 
