@@ -39,11 +39,13 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. del-Pozo, J. et al. (2019). Chronic otitis media is initiated by a bulla cavitation defect in the FBXO11 mouse model.  **Disease Models & Mechanisms**. https://doi.org/10.1242/dmm.038315 📗
 
-1. Gray, M. et al. (2019. Development and characterisation of acquired radioresistant breast cancer cell lines. **Radiation Oncology**. https://doi.org/10.1186/s13014-019-1268-2 📗
+1. Gray, M. et al. (2019). Development and characterisation of acquired radioresistant breast cancer cell lines. **Radiation Oncology**. https://doi.org/10.1186/s13014-019-1268-2 📗
 
 1. Gutjahr, E. & Madea, B. (2019). Inflammatory reaction patterns of the lung as a response to alveolar hypoxia and their significance for the diagnosis of asphyxiation.  **Forensic Science International**.  https://doi.org/10.1016/j.forsciint.2019.02.026 😞
 
 1. Hänninen, U. A. et al. (2019). Exome and immune cell score analyses reveal great variation within synchronous primary colorectal cancers. **British Journal of Cancer**. https://doi.org/10.1038/s41416-019-0427-4 📗
+
+1. Haas, Q. et al. (2019). Siglec-9 regulates an effector memory CD8+ T-cell subset that congregates in the melanoma tumor microenvironment. **Cancer Immunology Research**. https://doi.org/10.1158/2326-6066.CIR-18-0505 📗
 
 1. Jäkel, S. et al. (2019). Altered human oligodendrocyte heterogeneity in multiple sclerosis.  **Nature**. https://doi.org/10.1038/s41586-019-0903-2 📗
 
