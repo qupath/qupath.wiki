@@ -61,6 +61,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Murakawa, T. et al. (2019). A Mammalian Mitophagy Receptor, Bcl2-L-13, Recruits the ULK1 Complex to Induce Mitophagy.  **Cell Reports**. https://doi.org/10.1016/j.celrep.2018.12.050 😞
 
+1. Nguyen, T. M. et al. (2019). The proportion of alveolar type 1 cells decreases in murine hypoplastic congenital diaphragmatic hernia lungs. **PLoS ONE**. https://doi.org/10.1371/journal.pone.0214793 📗
+
 1. Nicaise, A. M. et al. (2019). Cellular senescence in progenitor cells contributes to diminished remyelination potential in progressive multiple sclerosis. **PNAS**. https://doi.org/10.1073/pnas.1818348116 📗
 
 1. Nokin, M. et al. (2019). Methylglyoxal, a glycolysis metabolite, triggers metastasis through MEK/ERK/SMAD1 pathway activation in breast cancer. **Breast Cancer Research**. https://doi.org/10.1186/s13058-018-1095-7 😞
@@ -76,6 +78,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Santiago, I. et al. (2019). Susceptibility perturbation MRI (SPI) maps tumor infiltration into mesorectal lymph nodes. **Cancer Research**.  https://doi.org/10.1158/0008-5472.CAN-18-3682 😞
 
 1. Schürch, C. M. et al. (2019). Targeting CD47 in anaplastic thyroid carcinoma enhances tumor phagocytosis by macrophages and is a promising therapeutic strategy. **Thyroid**. https://doi.org/10.1089/thy.2018.0555 😞
+
+1. Stålhammar, G. et al. (2019). Expression of immune checkpoint receptors Indoleamine 2,3‐dioxygenase and T cell Ig and ITIM domain in metastatic versus nonmetastatic choroidal melanoma. **Cancer Medicine**. https://doi.org/10.1002/cam4.2167 📗
 
 1. van der Merwe, J. et al. (2019). Early neuropathological and neurobehavioral consequences of preterm birth in a rabbit model. **Scientific Reports**. https://doi.org/10.1038/s41598-019-39922-8 📗
 
