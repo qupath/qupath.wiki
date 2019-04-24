@@ -39,6 +39,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. del-Pozo, J. et al. (2019). Chronic otitis media is initiated by a bulla cavitation defect in the FBXO11 mouse model.  **Disease Models & Mechanisms**. https://doi.org/10.1242/dmm.038315 📗
 
+1. Gorchs, L. et al. (2019). Human Pancreatic Carcinoma-Associated Fibroblasts Promote Expression of Co-inhibitory Markers on CD4+ and CD8+ T-Cells.  **Frontiers in Immunology**. https://doi.org/10.3389/fimmu.2019.00847 📗
+
 1. Gray, M. et al. (2019). Development and characterisation of acquired radioresistant breast cancer cell lines. **Radiation Oncology**. https://doi.org/10.1186/s13014-019-1268-2 📗
 
 1. Gutjahr, E. & Madea, B. (2019). Inflammatory reaction patterns of the lung as a response to alveolar hypoxia and their significance for the diagnosis of asphyxiation.  **Forensic Science International**.  https://doi.org/10.1016/j.forsciint.2019.02.026 😞
