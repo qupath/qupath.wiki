@@ -51,6 +51,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Haas, Q. et al. (2019). Siglec-9 regulates an effector memory CD8+ T-cell subset that congregates in the melanoma tumor microenvironment. **Cancer Immunology Research**. https://doi.org/10.1158/2326-6066.CIR-18-0505 📗
 
+1. Hollis, R. et al. (2019). Clinical and molecular characterization of ovarian carcinoma displaying isolated lymph node relapse. **American Journal of Obstetrics & Gynecology**. https://doi.org/10.1016/j.ajog.2019.04.035 📗
+
 1. Jäkel, S. et al. (2019). Altered human oligodendrocyte heterogeneity in multiple sclerosis.  **Nature**. https://doi.org/10.1038/s41586-019-0903-2 📗
 
 1. Klein, S. et al. (2019). Immune-phenotyping of pleomorphic dermal sarcomas suggests this entity as a potential candidate for immunotherapy. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-019-02339-3 📗
