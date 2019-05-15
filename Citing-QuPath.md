@@ -41,6 +41,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. del-Pozo, J. et al. (2019). Role of ectodysplasin signalling in middle ear and nasal pathology in rat and mouse models of hypohidrotic ectodermal dysplasia. **Disease Models & Mechanisms**. https://doi.org/10.1242/dmm.037804 📗
 
+1. Evans, R. et al. (2019). Integrin-Mediated Macrophage Adhesion Promotes Lymphovascular Dissemination in Breast Cancer. **Cell Reports.** https://doi.org/10.1016/j.celrep.2019.04.076 😞
+
 1. Gorchs, L. et al. (2019). Human Pancreatic Carcinoma-Associated Fibroblasts Promote Expression of Co-inhibitory Markers on CD4+ and CD8+ T-Cells.  **Frontiers in Immunology**. https://doi.org/10.3389/fimmu.2019.00847 📗
 
 1. Gray, M. et al. (2019). Development and characterisation of acquired radioresistant breast cancer cell lines. **Radiation Oncology**. https://doi.org/10.1186/s13014-019-1268-2 📗
