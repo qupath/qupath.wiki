@@ -87,6 +87,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Prasad, B. et al. (2019). Quantitative Estimation of the Equivalent Radiation Dose Escalation using Radiofrequency Hyperthermia in Mouse Xenograft Models of Human Lung Cancer. **Scientific Reports**. https://doi.org/10.1038/s41598-019-40595-6 📗
 
+1. Sarr, A. et. al. (2019). Genome-scale CRISPR/Cas9 screen determines factors modulating sensitivity to ProTide NUC-1031. **Scientific Reports**. https://doi.org/10.1038/s41598-019-44089-3 📗
+
 1. Santiago, I. et al. (2019). Susceptibility perturbation MRI (SPI) maps tumor infiltration into mesorectal lymph nodes. **Cancer Research**.  https://doi.org/10.1158/0008-5472.CAN-18-3682 😞
 
 1. Schürch, C. M. et al. (2019). Targeting CD47 in anaplastic thyroid carcinoma enhances tumor phagocytosis by macrophages and is a promising therapeutic strategy. **Thyroid**. https://doi.org/10.1089/thy.2018.0555 😞
