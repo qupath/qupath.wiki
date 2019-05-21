@@ -31,6 +31,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Alvim, R. G. (2019). The potential risk of tumor progression after use of dehydrated human amnion/chorion membrane allograft in a positive margin resection model. **Therapeutic Advances in Urology**. https://doi.org/10.1177/1756287219837771 📗
 
+1. Atif, S. M. et al. (2019). Protective role of B cells in sterile particulate-induced lung injury. **JCI Insight**. https://doi.org/10.1172/jci.insight.125494 📗
+
 1. Benitz, S. et al. (2019). Ring1b-dependent epigenetic remodelling is an essential prerequisite for pancreatic carcinogenesis. **Gut**. https://doi.org/10.1136/gutjnl-2018-317208 😞
 
 1.  Binzer-Panchal, A. et al. (2019). Integrated Molecular Analysis of Undifferentiated Uterine Sarcomas Reveals Clinically Relevant Molecular Subtypes. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-18-2792 📗 
