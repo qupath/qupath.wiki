@@ -85,7 +85,11 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Perotti, V. et al. (2019). An actionable axis linking NFATc2 to EZH2 controls the EMT-like program of melanoma cells. **Oncogene**. https://doi.org/10.1038/s41388-019-0729-2 📗
 
+1. Persson, E. K. et al. (2019). Protein crystallization promotes type 2 immunity and is reversible by antibody treatment. **Science**. https://doi.org/10.1126/science.aaw4295 📗
+
 1. Prasad, B. et al. (2019). Quantitative Estimation of the Equivalent Radiation Dose Escalation using Radiofrequency Hyperthermia in Mouse Xenograft Models of Human Lung Cancer. **Scientific Reports**. https://doi.org/10.1038/s41598-019-40595-6 📗
+
+1. Prawira, A. et al. (2019). Assessment of _PARP4_ as a candidate breast cancer susceptibility gene. **Breast Cancer Research and Treatment**. https://doi.org/10.1007/s10549-019-05286-w 📗
 
 1. Sarr, A. et. al. (2019). Genome-scale CRISPR/Cas9 screen determines factors modulating sensitivity to ProTide NUC-1031. **Scientific Reports**. https://doi.org/10.1038/s41598-019-44089-3 📗
 
