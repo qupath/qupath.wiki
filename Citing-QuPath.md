@@ -67,6 +67,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Lebdai, S. et al. (2019). Potentiating vascular-targeted photodynamic therapy through CSF-1R modulation of myeloid cells in a preclinical model of prostate cancer. **OncoImmunology**. https://doi.org/10.1080/2162402X.2019.1581528 😞
 
+1. Marshall, A. E. (2019) RB1 deletion in RB-pathway disrupted cells results in DNA damage and cancer progression. **Molecular and Cellular Biology**. https://doi.org/10.1128/MCB.00105-19 📗
+
 1. Michael, I. P. et al. (2019). ALK7 Signaling Manifests a Homeostatic Tissue Barrier That Is Abrogated during Tumorigenesis and Metastasis. **Developmental Cell**. https://doi.org/10.1016/j.devcel.2019.04.015 📗
 
 1. Micossé, C. et al. (2019). Human “T<sub>H</sub>9” cells are a subpopulation of PPAR-γ<sup>+</sup> T<sub>H</sub>2 cells. **Science Immunology** https://doi.org/10.1126/sciimmunol.aat5943 😞
