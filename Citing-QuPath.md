@@ -115,6 +115,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Vaupel, P. et al. (2019). The Warburg effect: Essential part of metabolic reprogramming and central contributor to cancer progression. **International Journal of Radiation Biology**. https://doi.org/10.1080/09553002.2019.1589653 📗
 
+1. Welz, P-S. et al. (2019). BMAL1-Driven Tissue Clocks Respond Independently to Light to Maintain Homeostasis. **Cell**. https://doi.org/10.1016/j.cell.2019.05.009 📗
+
 1. Yao, J. et al. (2019). Metabolic characterization of human IDH mutant and wild type gliomas using simultaneous pH- and oxygen-sensitive molecular MRI. **Neuro-Oncology**. https://doi.org/10.1093/neuonc/noz078 📗
 
 #### 2018
