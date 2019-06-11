@@ -57,11 +57,13 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Gutjahr, E. & Madea, B. (2019). Inflammatory reaction patterns of the lung as a response to alveolar hypoxia and their significance for the diagnosis of asphyxiation.  **Forensic Science International**.  https://doi.org/10.1016/j.forsciint.2019.02.026 😞
 
-1. Hänninen, U. A. et al. (2019). Exome and immune cell score analyses reveal great variation within synchronous primary colorectal cancers. **British Journal of Cancer**. https://doi.org/10.1038/s41416-019-0427-4 📗
-
 1. Haas, Q. et al. (2019). Siglec-9 regulates an effector memory CD8+ T-cell subset that congregates in the melanoma tumor microenvironment. **Cancer Immunology Research**. https://doi.org/10.1158/2326-6066.CIR-18-0505 📗
 
 1. Habats, R. A. et al. (2019). Safe targeting of T cell acute lymphoblastic leukemia by pathology-specific NOTCH inhibition. **Science Translational Medicine**. https://doi.org/10.1126/scitranslmed.aau6246 📗
+
+1. Hänninen, U. A. et al. (2019). Exome and immune cell score analyses reveal great variation within synchronous primary colorectal cancers. **British Journal of Cancer**. https://doi.org/10.1038/s41416-019-0427-4 📗
+
+1. Haragan, A. et al. (2019). Heterogeneity of PD-L1 expression in non-small cell lung cancer: Implications for specimen sampling in predicting treatment response. **Lung Cancer**. https://doi.org/10.1016/j.lungcan.2019.06.005 📗
 
 1. Hollis, R. et al. (2019). Clinical and molecular characterization of ovarian carcinoma displaying isolated lymph node relapse. **American Journal of Obstetrics & Gynecology**. https://doi.org/10.1016/j.ajog.2019.04.035 📗
 
@@ -92,6 +94,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Nokin, M. et al. (2019). Methylglyoxal, a glycolysis metabolite, triggers metastasis through MEK/ERK/SMAD1 pathway activation in breast cancer. **Breast Cancer Research**. https://doi.org/10.1186/s13058-018-1095-7 😞
 
 1. Oh, H. J. et al. (2019). p53 expression status is associated with cancer-specific survival in stage III and high-risk stage II colorectal cancer patients treated with oxaliplatin-based adjuvant chemotherapy. **British Journal of Cancer**. https://doi.org/10.1038/s41416-019-0429-2 📗
+
+1. Onishi, A. et al. (2019). Effect of Renal Tubule-Specific Knockdown of the Na+/H+ Exchanger NHE3 in Akita Diabetic Mice. ** American Journal of Physiology: Renal Physiology**. https://doi.org/10.1152/ajprenal.00497.2018 📗
 
 1. Pénzváltó, Z. et al. (2019). A Syngeneic ErbB2 Mammary Cancer Model for Preclinical Immunotherapy Trials.   **A Syngeneic ErbB2 Mammary Cancer Model for Preclinical Immunotherapy Trials**. https://doi.org/10.1007/s10911-019-09425-3 📗
 
