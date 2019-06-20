@@ -33,6 +33,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Atif, S. M. et al. (2019). Protective role of B cells in sterile particulate-induced lung injury. **JCI Insight**. https://doi.org/10.1172/jci.insight.125494 📗
 
+1. Beeler, J. S. et al. (2019). p73 regulates epidermal wound healing and induced keratinocyte programming. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0218458 📗
+
 1. Benitz, S. et al. (2019). Ring1b-dependent epigenetic remodelling is an essential prerequisite for pancreatic carcinogenesis. **Gut**. https://doi.org/10.1136/gutjnl-2018-317208 😞
 
 1.  Binzer-Panchal, A. et al. (2019). Integrated Molecular Analysis of Undifferentiated Uterine Sarcomas Reveals Clinically Relevant Molecular Subtypes. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-18-2792 📗 
@@ -89,7 +91,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Murakawa, T. et al. (2019). A Mammalian Mitophagy Receptor, Bcl2-L-13, Recruits the ULK1 Complex to Induce Mitophagy.  **Cell Reports**. https://doi.org/10.1016/j.celrep.2018.12.050 😞
 
-1. Nguyen, T. M. et al. (2019). The proportion of alveolar type 1 cells decreases in murine hypoplastic congenital diaphragmatic hernia lungs. **PLoS ONE**. https://doi.org/10.1371/journal.pone.0214793 📗
+1. Nguyen, T. M. et al. (2019). The proportion of alveolar type 1 cells decreases in murine hypoplastic congenital diaphragmatic hernia lungs. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0214793 📗
 
 1. Nicaise, A. M. et al. (2019). Cellular senescence in progenitor cells contributes to diminished remyelination potential in progressive multiple sclerosis. **PNAS**. https://doi.org/10.1073/pnas.1818348116 📗
 
@@ -193,7 +195,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Lee, S. C. W. et al. (2018). Synthetic Lethal and Convergent Biological Effects of Cancer-Associated Spliceosomal Gene Mutations. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2018.07.003 😞
 
-1. Liu, B. at al. (2018). PD-1/PD-L1 expression in a series of intracranial germinoma and its association with Foxp3+ and CD8+ infiltrating lymphocytes. **PLoS ONE**. http://doi.org/10.1371/journal.pone.0194594 📗 
+1. Liu, B. at al. (2018). PD-1/PD-L1 expression in a series of intracranial germinoma and its association with Foxp3+ and CD8+ infiltrating lymphocytes. **PLOS ONE**. http://doi.org/10.1371/journal.pone.0194594 📗 
 
 1. Loughrey, M. B. et al. (2018). Validation of the systematic scoring of immunohistochemically-stained tumour tissue microarrays using QuPath digital image analysis. **Histopathology**. http://doi.org/10.1111/his.13516 📗 
 
