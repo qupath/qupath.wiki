@@ -31,6 +31,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Alvim, R. G. (2019). The potential risk of tumor progression after use of dehydrated human amnion/chorion membrane allograft in a positive margin resection model. **Therapeutic Advances in Urology**. https://doi.org/10.1177/1756287219837771 📗
 
+1. Alvim, R. G. (2019). Positron Emission Tomography/Computed Tomography with Gallium-68–labeled Prostate-specific Membrane Antigen Detects Relapse After Vascular-targeted Photodynamic Therapy in a Prostate Cancer Model. **European Urology Focus**. https://doi.org/10.1016/j.euf.2019.06.008 📗
+
 1. Atif, S. M. et al. (2019). Protective role of B cells in sterile particulate-induced lung injury. **JCI Insight**. https://doi.org/10.1172/jci.insight.125494 📗
 
 1. Beeler, J. S. et al. (2019). p73 regulates epidermal wound healing and induced keratinocyte programming. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0218458 📗
