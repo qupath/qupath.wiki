@@ -75,6 +75,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Jäkel, S. et al. (2019). Altered human oligodendrocyte heterogeneity in multiple sclerosis.  **Nature**. https://doi.org/10.1038/s41586-019-0903-2 📗
 
+1. Kather, J. et al. (2019). CD163+ immune cell infiltrates and presence of CD54+ microvessels are prognostic markers for patients with embryonal rhabdomyosarcoma. **Scientific Reports**. https://doi.org/10.1038/s41598-019-45551-y 📗
+
 1. Klein, S. et al. (2019). Immune-phenotyping of pleomorphic dermal sarcomas suggests this entity as a potential candidate for immunotherapy. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-019-02339-3 📗
 
 1. Lebdai, S. et al. (2019). Potentiating vascular-targeted photodynamic therapy through CSF-1R modulation of myeloid cells in a preclinical model of prostate cancer. **OncoImmunology**. https://doi.org/10.1080/2162402X.2019.1581528 😞
@@ -132,6 +134,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Welz, P-S. et al. (2019). BMAL1-Driven Tissue Clocks Respond Independently to Light to Maintain Homeostasis. **Cell**. https://doi.org/10.1016/j.cell.2019.05.009 📗
 
 1. Yao, J. et al. (2019). Metabolic characterization of human IDH mutant and wild type gliomas using simultaneous pH- and oxygen-sensitive molecular MRI. **Neuro-Oncology**. https://doi.org/10.1093/neuonc/noz078 📗
+
+1. Yoo, S-Y. et al. (2010). Clinicopathological Characterization and Prognostic Implication of SMAD4 Expression in Colorectal Carcinoma. **Journal of Pathology and Translational Medicine**. https://doi.org/10.4132/jptm.2019.06.07 📗
 
 #### 2018
 
