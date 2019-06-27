@@ -75,6 +75,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Jäkel, S. et al. (2019). Altered human oligodendrocyte heterogeneity in multiple sclerosis.  **Nature**. https://doi.org/10.1038/s41586-019-0903-2 📗
 
+1. Joyeux, L. (2019). Validation of the Fetal Lamb Model of Spina Bifida. **Scientific Reports**. https://doi.org/10.1038/s41598-019-45819-3 📗
+
 1. Kather, J. et al. (2019). CD163+ immune cell infiltrates and presence of CD54+ microvessels are prognostic markers for patients with embryonal rhabdomyosarcoma. **Scientific Reports**. https://doi.org/10.1038/s41598-019-45551-y 📗
 
 1. Klein, S. et al. (2019). Immune-phenotyping of pleomorphic dermal sarcomas suggests this entity as a potential candidate for immunotherapy. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-019-02339-3 📗
