@@ -1,4 +1,4 @@
-### How to cite QuPath
+## How to cite QuPath
 
 If you use QuPath in your work, please **cite the QuPath paper** published in _Scientific Reports_:
 
@@ -7,9 +7,8 @@ https://www.nature.com/articles/s41598-017-17204-5
 
 An earlier version of this work was also available on [bioRxiv](https://doi.org/10.1101/099796).
 
----
 
-### Publications where QuPath was used
+## Publications where QuPath was used
 
 The following publications describe _having used QuPath for analysis_.  I've omitted review articles or citations that only refer to QuPath, but don't describe actually using it.
 
@@ -25,7 +24,33 @@ The following key indicates what, if anything, was cited in the main references 
 
 > A small number of papers don't have an associated icon because the primary work was carried out at Queen's University Belfast and pre-dated QuPath's public release.
 
-#### 2019
+### Preprints
+
+1. Assali, E. A. et al. (2018). NCLX prevents cell death during adrenergic activation of the brown adipose tissue. **bioRxiv**. https://dx.doi.org/10.1101/464339. 📗
+
+1. Casado, R. B. et al. (2019). Resident memory CD8 T cells persist for years in human small intestine. **bioRxiv**. https://doi.org/10.1101/553792 📗
+
+1. Cascalho, A. et al. (2019). Inhibition of Lipin lipid phosphatase hyperactivity rescues TorsinA neurological disease. **bioRxiv**. https://doi.org/10.1101/606947 😞
+
+1. Chung, K. M. et al. (2019). Microenvironmental adaptations drive obesity-associated pancreatic cancer. **bioRxiv**. https://doi.org/10.1101/663583 😞
+
+1. Holohan, D. R. et al. (2019). Thymically-derived Foxp3+ regulatory T cells are the primary regulators of type 1 diabetes in the non-obese diabetic mouse model. **bioRxiv**. https://doi.org/10.1101/644229 📗
+
+1. Kannan, L. et al. (2019). Gibbs Process Determines Survival and Reveals Contact-Inhibition Genes in Glioblastoma Multiforme. **bioRxiv**. https://doi.org/10.1101/608414 📗
+
+1. Li, A. et al (2019). Longitudinal single cell profiling of regulatory T cells identifies IL-33 as a driver of tumor immunosuppression. **bioRxiv**. https://doi.org/10.1101/512905 📗
+
+1. Martin, J. C. et al. (2018). Single-cell analysis of Crohn’s disease lesions identifies a pathogenic cellular module associated with resistance to anti-TNF therapy. **bioRxiv**. https://doi.org/10.1101/503102 😞
+
+1. Merritt, C. R. et al. (2019). High multiplex, digital spatial profiling of proteins and RNA in fixed tissue using genomic detection methods. **bioRxiv**. https://doi.org/10.1101/559021 😞
+
+1. Moore, P. C. et al. (2019). Parallel signaling through IRE1α and PERK regulates pancreatic neuroendocrine tumor growth and survival. **bioRxiv**. https://doi.org/10.1101/522102 😞
+
+1. Noble, R. et al. (2019). Spatial structure governs the mode of tumour evolution. **bioRxiv**. https://doi.org/10.1101/586735 😞📗 _(slightly wrong reference...)_
+
+1. Wang, Z. et al. (2019). Novel syngeneic animal model of tobacco-associated oral cancer reveals the activity of _in situ_ anti-CTLA-4. **bioRxiv**. https://doi.org/10.1101/672527 📗
+
+### 2019
 
 1. Ahtiainen, M. et al. (2019). Combined prognostic value of CD274 (PD-L1)/PDCDI (PD-1) expression and immune cell infiltration in colorectal cancer as per mismatch repair status. **Modern Pathology**. https://doi.org/10.1038/s41379-019-0219-7 📗
 
@@ -139,7 +164,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Yoo, S-Y. et al. (2010). Clinicopathological Characterization and Prognostic Implication of SMAD4 Expression in Colorectal Carcinoma. **Journal of Pathology and Translational Medicine**. https://doi.org/10.4132/jptm.2019.06.07 📗
 
-#### 2018
+### 2018
 
 1. Acs, B. et al. (2018). Ki67 Reproducibility Using Digital Image Analysis : An Inter-Platform and Inter-Operator Study. **Laboratory Investigation**. https://doi.org/10.1038/s41374-018-0123-7 📗 
 
@@ -237,7 +262,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Zhang, A. W. et al. (2018). Interfaces of Malignant and Immunologic Clonal Dynamics in Ovarian Cancer. **Cell**. http://doi.org/10.1016/j.cell.2018.03.073 😞
 
-#### 2017
+### 2017
 
 1. **Bankhead, P. et al. (2017). QuPath: Open source software for digital pathology image analysis. _Scientific Reports_. http://doi.org/10.1038/s41598-017-17204-5**
 
