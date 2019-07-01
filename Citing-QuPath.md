@@ -92,6 +92,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Habats, R. A. et al. (2019). Safe targeting of T cell acute lymphoblastic leukemia by pathology-specific NOTCH inhibition. **Science Translational Medicine**. https://doi.org/10.1126/scitranslmed.aau6246 📗
 
+1. Hannen, R. et al. (2019). Comparative Transcriptomic Analysis of Temozolomide Resistant Primary GBM Stem-Like Cells and Recurrent GBM Identifies Up-Regulation of the Carbonic Anhydrase CA2 Gene as Resistance Factor. **Cancers**. https://doi.org/10.3390/cancers11070921 📗
+
 1. Hänninen, U. A. et al. (2019). Exome and immune cell score analyses reveal great variation within synchronous primary colorectal cancers. **British Journal of Cancer**. https://doi.org/10.1038/s41416-019-0427-4 📗
 
 1. Haragan, A. et al. (2019). Heterogeneity of PD-L1 expression in non-small cell lung cancer: Implications for specimen sampling in predicting treatment response. **Lung Cancer**. https://doi.org/10.1016/j.lungcan.2019.06.005 📗
