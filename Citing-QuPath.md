@@ -82,6 +82,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Ferré, E. M. N. et al. (2019). Lymphocyte-driven regional immunopathology in pneumonitis caused by impaired central immune tolerance. **Science Translational Medicine**. https://doi.org/10.1126/scitranslmed.aav5597 📗
 
+1. Giannini, L. A. A. et al. (2019). Empiric Methods to Account for Pre-analytical Variability in Digital Histopathology in Frontotemporal Lobar Degeneration. **Frontiers in Neuroscience**. https://doi.org/10.3389/fnins.2019.00682 📗
+
 1. Gorchs, L. et al. (2019). Human Pancreatic Carcinoma-Associated Fibroblasts Promote Expression of Co-inhibitory Markers on CD4+ and CD8+ T-Cells.  **Frontiers in Immunology**. https://doi.org/10.3389/fimmu.2019.00847 📗
 
 1. Gray, M. et al. (2019). Development and characterisation of acquired radioresistant breast cancer cell lines. **Radiation Oncology**. https://doi.org/10.1186/s13014-019-1268-2 📗
