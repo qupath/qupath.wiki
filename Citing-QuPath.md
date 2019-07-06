@@ -2,8 +2,8 @@
 
 If you use QuPath in your work, please **cite the QuPath paper** published in _Scientific Reports_:
 
-**Bankhead, P. et al. *QuPath: Open source software for digital pathology image analysis.* Sci. Rep. 7, 16878 (2017)**
-https://www.nature.com/articles/s41598-017-17204-5
+**Bankhead, P. et al. (2017). QuPath: Open source software for digital pathology image analysis. _Scientific Reports_.**
+https://doi.org/10.1038/s41598-017-17204-5
 
 An earlier version of this work was also available on [bioRxiv](https://doi.org/10.1101/099796).
 
@@ -37,6 +37,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Holohan, D. R. et al. (2019). Thymically-derived Foxp3+ regulatory T cells are the primary regulators of type 1 diabetes in the non-obese diabetic mouse model. **bioRxiv**. https://doi.org/10.1101/644229 📗
 
 1. Kannan, L. et al. (2019). Gibbs Process Determines Survival and Reveals Contact-Inhibition Genes in Glioblastoma Multiforme. **bioRxiv**. https://doi.org/10.1101/608414 📗
+
+1. Kather, J. N. et al. (2019). Deep learning detects virus presence in cancer histology. **bioRxiv**. https://doi.org/10.1101/690206 📗
 
 1. Li, A. et al (2019). Longitudinal single cell profiling of regulatory T cells identifies IL-33 as a driver of tumor immunosuppression. **bioRxiv**. https://doi.org/10.1101/512905 📗
 
