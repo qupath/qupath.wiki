@@ -126,6 +126,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Morra, F. et al. (2019). CCDC6 and USP7 expression levels suggest novel treatment options in high-grade urothelial bladder cancer.  **Journal of Experimental & Clinical Cancer Research**. https://doi.org/10.1186/s13046-019-1087-1 😞
 
+1. Morra, F. et al. (2019). Analysis of CCDC6 as a novel biomarker for the clinical use of PARP1 inhibitors in malignant pleural mesothelioma. **Lung Cancer**. https://doi.org/10.1016/j.lungcan.2019.07.011 📗
+
 1. Murakawa, T. et al. (2019). A Mammalian Mitophagy Receptor, Bcl2-L-13, Recruits the ULK1 Complex to Induce Mitophagy.  **Cell Reports**. https://doi.org/10.1016/j.celrep.2018.12.050 😞
 
 1. Nguyen, T. M. et al. (2019). The proportion of alveolar type 1 cells decreases in murine hypoplastic congenital diaphragmatic hernia lungs. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0214793 📗
