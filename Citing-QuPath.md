@@ -62,6 +62,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Atif, S. M. et al. (2019). Protective role of B cells in sterile particulate-induced lung injury. **JCI Insight**. https://doi.org/10.1172/jci.insight.125494 📗
 
+1. Bartolomé-Casado, R. et al. (2019). Resident memory CD8 T cells persist for years in human small intestine. **Journal of Experimental Medicine**. https://doi.org/10.1084/jem.20190414 📗
+
 1. Beeler, J. S. et al. (2019). p73 regulates epidermal wound healing and induced keratinocyte programming. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0218458 📗
 
 1. Benitz, S. et al. (2019). Ring1b-dependent epigenetic remodelling is an essential prerequisite for pancreatic carcinogenesis. **Gut**. https://doi.org/10.1136/gutjnl-2018-317208 😞
