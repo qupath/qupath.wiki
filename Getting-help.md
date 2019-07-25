@@ -5,6 +5,7 @@ Here are the main ones:
 * [This documentation](First-steps)
 * [[Video tutorials]]
 * [forum.image.sc](https://forum.image.sc/tags/qupath) - _**new user forum**, shared with other open source projects!_
+  * Fantastic post introducing QuPath from a user's perspective [here](https://forum.image.sc/t/qupath-intro-choose-your-own-analysis-adventure/27906)
 * [Issues on GitHub](https://github.com/qupath/qupath/issues) - _bug-reports, **not** general questions_
 * [Pete's blog](https://petebankhead.github.io/) - _especially useful for opinions, plans & scripting info_
 * [Twitter](https://twitter.com/QuPath)
