@@ -160,13 +160,17 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Schürch, C. M. et al. (2019). Targeting CD47 in anaplastic thyroid carcinoma enhances tumor phagocytosis by macrophages and is a promising therapeutic strategy. **Thyroid**. https://doi.org/10.1089/thy.2018.0555 😞
 
+1. Sha, L. et al. (2019). Multi-field-of-view deep learning model predicts nonsmall cell lung cancer programmed death-ligand 1 status from whole-slide hematoxylin and eosin images. **Journal of Pathology Informatics**. https://doi.org/10.4103/jpi.jpi_24_19 📗
+
 1. Stålhammar, G. et al. (2019). Expression of immune checkpoint receptors Indoleamine 2,3‐dioxygenase and T cell Ig and ITIM domain in metastatic versus nonmetastatic choroidal melanoma. **Cancer Medicine**. https://doi.org/10.1002/cam4.2167 📗
 
 1. Stålhammar, G. et al. (2019). Digital Image Analysis of BAP-1 Accurately Predicts Uveal Melanoma Metastasis. **Translational Vision Science & Technology .** https://doi.org/10.1167/tvst.8.3.11 📗
 
 1. Suarez-Carmona, M. et al. (2019). CCR5 status and metastatic progression in colorectal cancer. **OncoImmunology**. https://doi.org/10.1080/2162402X.2019.1626193 📗
 
-1. van der Merwe, J. et al. (2019). Early neuropathological and neurobehavioral consequences of preterm birth in a rabbit model. **Scientific Reports**. https://doi.org/10.1038/s41598-019-39922-8 📗
+1. Van der Merwe, J. et al. (2019). Early neuropathological and neurobehavioral consequences of preterm birth in a rabbit model. **Scientific Reports**. https://doi.org/10.1038/s41598-019-39922-8 📗
+
+1. Van der Veeken, L. et al. (2019). Maternal surgery during pregnancy has a transient adverse effect on the developing fetal rabbit brain. **American Journal of Obstetrics and Gynecology**. https://doi.org/10.1016/j.ajog.2019.07.029 ❓ 
 
 1. Vassileva, V. et al. (2019). Evaluation of apoptosis imaging biomarkers in a genetic model of cell death. **EJNMMI Research**. https://doi.org/10.1186/s13550-019-0487-8 📗
 
