@@ -70,6 +70,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1.  Binzer-Panchal, A. et al. (2019). Integrated Molecular Analysis of Undifferentiated Uterine Sarcomas Reveals Clinically Relevant Molecular Subtypes. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-18-2792 📗 
 
+1. Buschmann, J. et al. (2019). Hybrid nanocomposite as a chest wall graft with improved integration by adipose-derived stem cells. **Scientific Reports**. https://doi.org/10.1038/s41598-019-47441-9 😞
+
 1. Cai, H. et al. (2019). Cowpea Mosaic Virus Immunotherapy Combined with Cyclophosphamide Reduces Breast Cancer Tumor Burden and Inhibits Lung Metastasis. **Advanced Science**. https://doi.org/10.1002/advs.201802281 📗
 
 1. Cengiz, I. F. et al. (2019). Suturable regenerated silk fibroin scaffold reinforced with 3D-printed polycaprolactone mesh: biomechanical performance and subcutaneous implantation. **Journal of Materials Science: Materials in Medicine**. https://doi.org/10.1007/s10856-019-6265-3 📗
