@@ -24,6 +24,13 @@ The following key indicates what, if anything, was cited in the main references 
 
 > A small number of papers don't have an associated icon because the primary work was carried out at Queen's University Belfast and pre-dated QuPath's public release.
 
+### Contents
+
+* [Preprints](#preprints) (13)
+* [2019](#2019) (67)
+* [2018](#2018) (48)
+* [2017](#2017) (5)
+
 ### Preprints
 
 1. Assali, E. A. et al. (2018). NCLX prevents cell death during adrenergic activation of the brown adipose tissue. **bioRxiv**. https://dx.doi.org/10.1101/464339. 📗
@@ -83,6 +90,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. del-Pozo, J. et al. (2019). Chronic otitis media is initiated by a bulla cavitation defect in the FBXO11 mouse model.  **Disease Models & Mechanisms**. https://doi.org/10.1242/dmm.038315 📗
 
 1. del-Pozo, J. et al. (2019). Role of ectodysplasin signalling in middle ear and nasal pathology in rat and mouse models of hypohidrotic ectodermal dysplasia. **Disease Models & Mechanisms**. https://doi.org/10.1242/dmm.037804 📗
+
+1. Demontoux, L. et al. (2019). Hypotonic stress enhances colon cancer cell death induced by platinum derivatives and immunologically improves anti-tumor efficacy of intraperitoneal chemotherapy. **International Journal of Cancer**. https://doi.org/10.1002/ijc.32590 😞
 
 1. Evans, R. et al. (2019). Integrin-Mediated Macrophage Adhesion Promotes Lymphovascular Dissemination in Breast Cancer. **Cell Reports.** https://doi.org/10.1016/j.celrep.2019.04.076 😞
 
