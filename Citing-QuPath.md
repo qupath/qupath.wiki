@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (13)
-* [2019](#2019) (67)
+* [2019](#2019) (68)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -84,6 +84,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Cengiz, I. F. et al. (2019). Suturable regenerated silk fibroin scaffold reinforced with 3D-printed polycaprolactone mesh: biomechanical performance and subcutaneous implantation. **Journal of Materials Science: Materials in Medicine**. https://doi.org/10.1007/s10856-019-6265-3 📗
 
 1. Chamessian, A. et al. (2019). Is Optogenetic Activation of Vglut1-positive Aβ Low-Threshold Mechanoreceptors Sufficient to Induce Tactile Allodynia in Mice after Nerve Injury? **Journal of Neuroscience**. https://doi.org/10.1523/JNEUROSCI.2064-18.2019 📗
+
+1. Chitty, J. L. et al. (2019). The Mini‐Organo: A rapid high‐throughput 3D coculture organotypic assay for oncology screening and drug development. **Cancer Reports**. https://doi.org/10.1002/cnr2.1209 📗
 
 1. Damgaard, R. B. et al. (2019). OTULIN deficiency in ORAS causes cell type‐specific LUBAC degradation, dysregulated TNF signalling and cell death.  **EMBO Molecular Medicine**.  https://doi.org/10.15252/emmm.201809324 📗
 
