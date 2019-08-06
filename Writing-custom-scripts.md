@@ -1,5 +1,10 @@
 The previous section described how scripts can be used to automate analysis within QuPath, and apply it in a high-throughput manner across many images within a project.
 
+> #### Note on versions
+> This documentation is for [QuPath v0.1.2](https://github.com/qupath/qupath/tree/v0.1.2) (the latest stable release at the time of writing).
+> 
+> It has not yet been updated for v0.2.0 (still in development).
+
 In principle, scripts in this case aren't actually needed to get the final result - it would be possible to run all the commands for every image manually, and end up at the same place.  The benefit of scripting is that it makes the process a lot less manual, a lot faster, and a lot more reproducible - no longer undermined by a lapse in concentration leading to an errant mouse-click.
 
 However, this isn't the only purpose of scripting within QuPath.  Scripts can also be used to access far more features, and to be able to customize the analysis in far greater ways to ensure that it answers the right questions.  Often, a tiny script - just two or three lines long - can already be enormously useful in getting the results just right.
@@ -212,8 +217,8 @@ However, a natural question would be: where do these default methods come from, 
 #### Static methods in ```QP``` & ```QPEx```
 
 To answer the first part of the question, the default methods are implemented in one of two Java classes:
-* [```QP.java```](https://github.com/qupath/qupath/blob/master/qupath-core-processing/src/main/java/qupath/lib/scripting/QP.java)
-* [```QPEx.java```](https://github.com/qupath/qupath/blob/master/qupath-gui-fx/src/main/java/qupath/lib/scripting/QPEx.java)
+* [```QP.java```](https://github.com/qupath/qupath/blob/v0.1.2/qupath-core-processing/src/main/java/qupath/lib/scripting/QP.java)
+* [```QPEx.java```](https://github.com/qupath/qupath/blob/v0.1.2/qupath-gui-fx/src/main/java/qupath/lib/scripting/QPEx.java)
 
 Clicking on the links above should open the source code, allowing the methods to be seen in more detail.
 
@@ -222,6 +227,8 @@ Clicking on the links above should open the source code, allowing the methods to
 Does this distinction matter when writing a simple script?  Probably not, but it is made to try to help make most QuPath scripts still work in scenarios where the user interface may not be available.  If you don't care about this, just use ```QPEx.java```.  It *extends* from ```QP.java```, which means that it includes everything that ```QP.java``` does.
 
 > The use of static methods has some troublesome limitations in terms of maintainability (particular with regard to subclassing), so the implementation underpinning this approach may change in the future... although any changes that are made will hopefully remain backwards-compatible.
+
+> From QuPath v0.2.0-1, `QPEx` is under [`qupath.lib.gui.scripting.QPEx`](https://github.com/qupath/qupath/blob/v0.2.0-m1/qupath-gui-fx/src/main/java/qupath/lib/gui/scripting/QPEx.java). 
 
 
 #### Importing the static methods
