@@ -228,8 +228,6 @@ Does this distinction matter when writing a simple script?  Probably not, but it
 
 > The use of static methods has some troublesome limitations in terms of maintainability (particular with regard to subclassing), so the implementation underpinning this approach may change in the future... although any changes that are made will hopefully remain backwards-compatible.
 
-> From QuPath v0.2.0-1, `QPEx` is under [`qupath.lib.gui.scripting.QPEx`](https://github.com/qupath/qupath/blob/v0.2.0-m1/qupath-gui-fx/src/main/java/qupath/lib/gui/scripting/QPEx.java). 
-
 
 #### Importing the static methods
 
@@ -242,3 +240,5 @@ If you want to import ```QP``` or ```QPEx``` manually, then you need to add one 
 import qupath.lib.scripting.QP
 import qupath.lib.scripting.QPEx
 ```
+
+> From QuPath v0.2.0-1, `QPEx` is under [`qupath.lib.gui.scripting.QPEx`](https://github.com/qupath/qupath/blob/v0.2.0-m1/qupath-gui-fx/src/main/java/qupath/lib/gui/scripting/QPEx.java). 
