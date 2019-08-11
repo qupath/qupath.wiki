@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (13)
-* [2019](#2019) (68)
+* [2019](#2019) (69)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -196,6 +196,9 @@ The following key indicates what, if anything, was cited in the main references 
 1. Yao, J. et al. (2019). Metabolic characterization of human IDH mutant and wild type gliomas using simultaneous pH- and oxygen-sensitive molecular MRI. **Neuro-Oncology**. https://doi.org/10.1093/neuonc/noz078 📗
 
 1. Yoo, S-Y. et al. (2010). Clinicopathological Characterization and Prognostic Implication of SMAD4 Expression in Colorectal Carcinoma. **Journal of Pathology and Translational Medicine**. https://doi.org/10.4132/jptm.2019.06.07 📗
+
+1. Zhang, Y. et al. (2019). Mutant IDH sensitizes gliomas to endoplasmic reticulum stress and triggers
+apoptosis via microRNA183-mediated inhibition of Semaphorin 3E. **Cancer Research**. https://doi.org/10.1158/0008-5472.CAN-19-0054 📗
 
 ### 2018
 
