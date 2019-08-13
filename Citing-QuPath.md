@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [Preprints](#preprints) (13)
+* [Preprints](#preprints) (14)
 * [2019](#2019) (69)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -38,6 +38,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Casado, R. B. et al. (2019). Resident memory CD8 T cells persist for years in human small intestine. **bioRxiv**. https://doi.org/10.1101/553792 📗
 
 1. Cascalho, A. et al. (2019). Inhibition of Lipin lipid phosphatase hyperactivity rescues TorsinA neurological disease. **bioRxiv**. https://doi.org/10.1101/606947 😞
+
+1. Chen, W-T. et al. (2019). Spatial and temporal transcriptomics reveal microglia-astroglia crosstalk in the amyloid-β plaque cell niche of Alzheimer's disease. **bioRxiv**. https://doi.org/10.1101/719930 📗
 
 1. Chung, K. M. et al. (2019). Microenvironmental adaptations drive obesity-associated pancreatic cancer. **bioRxiv**. https://doi.org/10.1101/663583 😞
 
