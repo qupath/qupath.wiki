@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (14)
-* [2019](#2019) (69)
+* [2019](#2019) (70)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -135,7 +135,9 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Marchione, D. M. et al. (2019). Histone H3K27 dimethyl loss is highly specific for malignant peripheral nerve sheath tumor and distinguishes true PRC2 loss from isolated H3K27 trimethyl loss. **Modern Pathology**. https://doi.org/10.1038/s41379-019-0287-8 📗
 
-1. Marshall, A. E. (2019) RB1 deletion in RB-pathway disrupted cells results in DNA damage and cancer progression. **Molecular and Cellular Biology**. https://doi.org/10.1128/MCB.00105-19 📗
+1. Marshall, A. E. et al. (2019) RB1 deletion in RB-pathway disrupted cells results in DNA damage and cancer progression. **Molecular and Cellular Biology**. https://doi.org/10.1128/MCB.00105-19 📗
+
+1. Martinez-Morilla, A. et al. (2019). Quantitative assessment of PD-L1 as an analyte in immunohistochemistry diagnostic assays using a standardized cell line tissue microarray. **Laboratory Investigation**. https://doi.org/10.1038/s41374-019-0295-9 📗
 
 1. Michael, I. P. et al. (2019). ALK7 Signaling Manifests a Homeostatic Tissue Barrier That Is Abrogated during Tumorigenesis and Metastasis. **Developmental Cell**. https://doi.org/10.1016/j.devcel.2019.04.015 📗
 
