@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (14)
-* [2019](#2019) (70)
+* [2019](#2019) (72)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -60,6 +60,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Noble, R. et al. (2019). Spatial structure governs the mode of tumour evolution. **bioRxiv**. https://doi.org/10.1101/586735 😞📗 _(slightly wrong reference...)_
 
 1. Wang, Z. et al. (2019). Novel syngeneic animal model of tobacco-associated oral cancer reveals the activity of _in situ_ anti-CTLA-4. **bioRxiv**. https://doi.org/10.1101/672527 📗
+
+[Top](#contents)
 
 ### 2019
 
@@ -96,6 +98,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. del-Pozo, J. et al. (2019). Role of ectodysplasin signalling in middle ear and nasal pathology in rat and mouse models of hypohidrotic ectodermal dysplasia. **Disease Models & Mechanisms**. https://doi.org/10.1242/dmm.037804 📗
 
 1. Demontoux, L. et al. (2019). Hypotonic stress enhances colon cancer cell death induced by platinum derivatives and immunologically improves anti-tumor efficacy of intraperitoneal chemotherapy. **International Journal of Cancer**. https://doi.org/10.1002/ijc.32590 😞
+
+1. Dudzinski, S. O. et al. (2019). Combination immunotherapy and radiotherapy causes an abscopal treatment response in a mouse model of castration resistant prostate cancer. **Journal for ImmunoTherapy of Cancer**. https://doi.org/10.1186/s40425-019-0704-z 📗
 
 1. Evans, R. et al. (2019). Integrin-Mediated Macrophage Adhesion Promotes Lymphovascular Dissemination in Breast Cancer. **Cell Reports.** https://doi.org/10.1016/j.celrep.2019.04.076 😞
 
@@ -171,6 +175,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Prawira, A. et al. (2019). Assessment of _PARP4_ as a candidate breast cancer susceptibility gene. **Breast Cancer Research and Treatment**. https://doi.org/10.1007/s10549-019-05286-w 📗
 
+1. Sanghvi, A. B. et al. (2019). Performance of an artificial intelligence algorithm for reporting urine cytopathology. **Cancer Cytopathology**. https://doi.org/10.1002/cncy.22176 📗
+
 1. Sarr, A. et. al. (2019). Genome-scale CRISPR/Cas9 screen determines factors modulating sensitivity to ProTide NUC-1031. **Scientific Reports**. https://doi.org/10.1038/s41598-019-44089-3 📗
 
 1. Santiago, I. et al. (2019). Susceptibility perturbation MRI (SPI) maps tumor infiltration into mesorectal lymph nodes. **Cancer Research**.  https://doi.org/10.1158/0008-5472.CAN-18-3682 😞
@@ -203,6 +209,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Zhang, Y. et al. (2019). Mutant IDH sensitizes gliomas to endoplasmic reticulum stress and triggers
 apoptosis via microRNA183-mediated inhibition of Semaphorin 3E. **Cancer Research**. https://doi.org/10.1158/0008-5472.CAN-19-0054 📗
+
+[Top](#contents)
 
 ### 2018
 
@@ -302,6 +310,8 @@ apoptosis via microRNA183-mediated inhibition of Semaphorin 3E. **Cancer Researc
 
 1. Zhang, A. W. et al. (2018). Interfaces of Malignant and Immunologic Clonal Dynamics in Ovarian Cancer. **Cell**. http://doi.org/10.1016/j.cell.2018.03.073 😞
 
+[Top](#contents)
+
 ### 2017
 
 1. **Bankhead, P. et al. (2017). QuPath: Open source software for digital pathology image analysis. _Scientific Reports_. http://doi.org/10.1038/s41598-017-17204-5**
@@ -313,3 +323,5 @@ apoptosis via microRNA183-mediated inhibition of Semaphorin 3E. **Cancer Researc
 1. Gray, R. T. et al. (2017). Evaluation of PTGS2 Expression, PIK3CA Mutation, Aspirin Use and Colon Cancer Survival in a Population-Based Cohort Study. **Clinical and Translational Gastroenterology**. http://doi.org/10.1038/ctg.2017.18
 
 1. Gray, R. T. et al. (2017). Statin use, candidate mevalonate pathway biomarkers, and colon cancer survival in a population-based cohort study. **British Journal of Cancer**. http://doi.org/10.1038/bjc.2017.139
+
+[Top](#contents)
