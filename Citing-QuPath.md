@@ -165,7 +165,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Onishi, A. et al. (2019). Effect of Renal Tubule-Specific Knockdown of the Na+/H+ Exchanger NHE3 in Akita Diabetic Mice. **American Journal of Physiology: Renal Physiology**. https://doi.org/10.1152/ajprenal.00497.2018 📗
 
-1. Pénzváltó, Z. et al. (2019). A Syngeneic ErbB2 Mammary Cancer Model for Preclinical Immunotherapy Trials.   **A Syngeneic ErbB2 Mammary Cancer Model for Preclinical Immunotherapy Trials**. https://doi.org/10.1007/s10911-019-09425-3 📗
+1. Pénzváltó, Z. et al. (2019). A Syngeneic ErbB2 Mammary Cancer Model for Preclinical Immunotherapy Trials. **Journal of Mammary Gland Biology and Neoplasia**. https://doi.org/10.1007/s10911-019-09425-3 📗
 
 1. Perotti, V. et al. (2019). An actionable axis linking NFATc2 to EZH2 controls the EMT-like program of melanoma cells. **Oncogene**. https://doi.org/10.1038/s41388-019-0729-2 📗
 
