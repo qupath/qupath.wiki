@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (14)
-* [2019](#2019) (72)
+* [2019](#2019) (73)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -141,7 +141,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Marshall, A. E. et al. (2019) RB1 deletion in RB-pathway disrupted cells results in DNA damage and cancer progression. **Molecular and Cellular Biology**. https://doi.org/10.1128/MCB.00105-19 📗
 
-1. Martinez-Morilla, A. et al. (2019). Quantitative assessment of PD-L1 as an analyte in immunohistochemistry diagnostic assays using a standardized cell line tissue microarray. **Laboratory Investigation**. https://doi.org/10.1038/s41374-019-0295-9 📗
+1. Martinez-Morilla, S. et al. (2019). Quantitative assessment of PD-L1 as an analyte in immunohistochemistry diagnostic assays using a standardized cell line tissue microarray. **Laboratory Investigation**. https://doi.org/10.1038/s41374-019-0295-9 📗
 
 1. Michael, I. P. et al. (2019). ALK7 Signaling Manifests a Homeostatic Tissue Barrier That Is Abrogated during Tumorigenesis and Metastasis. **Developmental Cell**. https://doi.org/10.1016/j.devcel.2019.04.015 📗
 
@@ -198,6 +198,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Vassileva, V. et al. (2019). Evaluation of apoptosis imaging biomarkers in a genetic model of cell death. **EJNMMI Research**. https://doi.org/10.1186/s13550-019-0487-8 📗
 
 1. Vaupel, P. et al. (2019). The Warburg effect: Essential part of metabolic reprogramming and central contributor to cancer progression. **International Journal of Radiation Biology**. https://doi.org/10.1080/09553002.2019.1589653 📗
+
+1. Vennin, C. et al. (2019). CAF hierarchy driven by pancreatic cancer cell p53-status creates a pro-metastatic and chemoresistant environment via perlecan. **Nature Communications**. https://doi.org/10.1038/s41467-019-10968-6 😞
 
 1. Vesterinen, T. et al. (2019). PD-1 and PD-L1 expression in pulmonary carcinoid tumors and their association to tumor spread. **Endocrine Connections**. https://doi.org/10.1530/EC-19-0308 📗
 
