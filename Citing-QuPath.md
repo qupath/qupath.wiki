@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (14)
-* [2019](#2019) (73)
+* [2019](#2019) (74)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -204,6 +204,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Vesterinen, T. et al. (2019). PD-1 and PD-L1 expression in pulmonary carcinoid tumors and their association to tumor spread. **Endocrine Connections**. https://doi.org/10.1530/EC-19-0308 📗
 
 1. Welz, P-S. et al. (2019). BMAL1-Driven Tissue Clocks Respond Independently to Light to Maintain Homeostasis. **Cell**. https://doi.org/10.1016/j.cell.2019.05.009 📗
+
+1. Williams, L. et al. (2019). N-acetylcysteine resolves placental inflammatory-vasculopathic changes in mice consuming a high fat diet. **American Journal of Pathology**. https://doi.org/10.1016/j.ajpath.2019.07.010 😞
 
 1. Yao, J. et al. (2019). Metabolic characterization of human IDH mutant and wild type gliomas using simultaneous pH- and oxygen-sensitive molecular MRI. **Neuro-Oncology**. https://doi.org/10.1093/neuonc/noz078 📗
 
