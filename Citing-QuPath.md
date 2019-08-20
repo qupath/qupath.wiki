@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (14)
-* [2019](#2019) (75)
+* [2019](#2019) (76)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -122,6 +122,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Hänninen, U. A. et al. (2019). Exome and immune cell score analyses reveal great variation within synchronous primary colorectal cancers. **British Journal of Cancer**. https://doi.org/10.1038/s41416-019-0427-4 📗
 
 1. Haragan, A. et al. (2019). Heterogeneity of PD-L1 expression in non-small cell lung cancer: Implications for specimen sampling in predicting treatment response. **Lung Cancer**. https://doi.org/10.1016/j.lungcan.2019.06.005 📗
+
+1. Hejbøl, E. K. et al. (2019). Marker Expression of Interstitial Cells in Human Skeletal Muscle: An Immunohistochemical Study. **Journal of Histochemistry & Cytochemistry**. https://doi.org/10.1369/0022155419871033 📗
 
 1. Hollis, R. et al. (2019). Clinical and molecular characterization of ovarian carcinoma displaying isolated lymph node relapse. **American Journal of Obstetrics & Gynecology**. https://doi.org/10.1016/j.ajog.2019.04.035 📗
 
