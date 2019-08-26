@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (14)
-* [2019](#2019) (76)
+* [2019](#2019) (78)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -90,6 +90,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Chamessian, A. et al. (2019). Is Optogenetic Activation of Vglut1-positive Aβ Low-Threshold Mechanoreceptors Sufficient to Induce Tactile Allodynia in Mice after Nerve Injury? **Journal of Neuroscience**. https://doi.org/10.1523/JNEUROSCI.2064-18.2019 📗
 
 1. Chitty, J. L. et al. (2019). The Mini‐Organo: A rapid high‐throughput 3D coculture organotypic assay for oncology screening and drug development. **Cancer Reports**. https://doi.org/10.1002/cnr2.1209 📗
+
+1. Choudhury, S. R. et al. (2019). Dipeptidase-1 Is an Adhesion Receptor for Neutrophil Recruitment in Lungs and Liver. **Cell**. https://doi.org/10.1016/j.cell.2019.07.017 📗
 
 1. Damgaard, R. B. et al. (2019). OTULIN deficiency in ORAS causes cell type‐specific LUBAC degradation, dysregulated TNF signalling and cell death.  **EMBO Molecular Medicine**.  https://doi.org/10.15252/emmm.201809324 📗
 
@@ -156,6 +158,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Morra, F. et al. (2019). Analysis of CCDC6 as a novel biomarker for the clinical use of PARP1 inhibitors in malignant pleural mesothelioma. **Lung Cancer**. https://doi.org/10.1016/j.lungcan.2019.07.011 📗
 
 1. Murakawa, T. et al. (2019). A Mammalian Mitophagy Receptor, Bcl2-L-13, Recruits the ULK1 Complex to Induce Mitophagy.  **Cell Reports**. https://doi.org/10.1016/j.celrep.2018.12.050 😞
+
+1. Murray, K. et al. (2019). Functional circuitry of neuro-immune communication in the mesenteric lymph node and spleen. **Brain, Behavior, and Immunity**. https://doi.org/10.1016/j.bbi.2019.08.188 📗
 
 1. Nguyen, T. M. et al. (2019). The proportion of alveolar type 1 cells decreases in murine hypoplastic congenital diaphragmatic hernia lungs. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0214793 📗
 
