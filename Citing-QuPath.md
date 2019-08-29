@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (14)
-* [2019](#2019) (79)
+* [2019](#2019) (80)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -184,6 +184,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Prawira, A. et al. (2019). Assessment of _PARP4_ as a candidate breast cancer susceptibility gene. **Breast Cancer Research and Treatment**. https://doi.org/10.1007/s10549-019-05286-w 📗
 
 1. Rafei-Shamsabad, D. et al. (2019). Successful combination therapy of systemic checkpoint inhibitors and intralesional interleukin-2 in patients with metastatic melanoma with primary therapeutic resistance to checkpoint inhibitors alone. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-019-02377-x 📗
+
+1. Reiter, F. P. et al. (2019). Antifibrotic effects of hypocalcemic vitamin D analogs in murine and human hepatic stellate cells and in the CCl4 mouse model. **Laboratory Investigation**. https://doi.org/10.1038/s41374-019-0310-1 😞
 
 1. Sanghvi, A. B. et al. (2019). Performance of an artificial intelligence algorithm for reporting urine cytopathology. **Cancer Cytopathology**. https://doi.org/10.1002/cncy.22176 📗
 
