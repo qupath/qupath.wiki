@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (14)
-* [2019](#2019) (80)
+* [2019](#2019) (82)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -57,7 +57,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Moore, P. C. et al. (2019). Parallel signaling through IRE1α and PERK regulates pancreatic neuroendocrine tumor growth and survival. **bioRxiv**. https://doi.org/10.1101/522102 😞
 
-1. Noble, R. et al. (2019). Spatial structure governs the mode of tumour evolution. **bioRxiv**. https://doi.org/10.1101/586735 😞📗 _(slightly wrong reference...)_
+1. Noble, R. et al. (2019). Spatial structure governs the mode of tumour evolution. **bioRxiv**. https://doi.org/10.1101/586735 📗 _(albeit slightly wrong reference...)_
 
 1. Wang, Z. et al. (2019). Novel syngeneic animal model of tobacco-associated oral cancer reveals the activity of _in situ_ anti-CTLA-4. **bioRxiv**. https://doi.org/10.1101/672527 📗
 
@@ -70,6 +70,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Alvim, R. G. (2019). The potential risk of tumor progression after use of dehydrated human amnion/chorion membrane allograft in a positive margin resection model. **Therapeutic Advances in Urology**. https://doi.org/10.1177/1756287219837771 📗
 
 1. Alvim, R. G. (2019). Positron Emission Tomography/Computed Tomography with Gallium-68–labeled Prostate-specific Membrane Antigen Detects Relapse After Vascular-targeted Photodynamic Therapy in a Prostate Cancer Model. **European Urology Focus**. https://doi.org/10.1016/j.euf.2019.06.008 📗
+
+1. Amaddeo, G. et al. (2019). Intra-hepatic immune changes after hepatitis c virus eradication by direct-acting antiviral therapy. **Liver International**. https://doi.org/10.1111/liv.14226 😞
 
 1. Atif, S. M. et al. (2019). Protective role of B cells in sterile particulate-induced lung injury. **JCI Insight**. https://doi.org/10.1172/jci.insight.125494 📗
 
@@ -102,6 +104,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Demontoux, L. et al. (2019). Hypotonic stress enhances colon cancer cell death induced by platinum derivatives and immunologically improves anti-tumor efficacy of intraperitoneal chemotherapy. **International Journal of Cancer**. https://doi.org/10.1002/ijc.32590 😞
 
 1. Dudzinski, S. O. et al. (2019). Combination immunotherapy and radiotherapy causes an abscopal treatment response in a mouse model of castration resistant prostate cancer. **Journal for ImmunoTherapy of Cancer**. https://doi.org/10.1186/s40425-019-0704-z 📗
+
+1. Egelston, C. A. (2019). Resident memory CD8<sup>+</sup> T cells within cancer islands mediate survival in breast cancer patients. **JCI Insight**. https://doi.org/10.1172/jci.insight.130000 📗
 
 1. Evans, R. et al. (2019). Integrin-Mediated Macrophage Adhesion Promotes Lymphovascular Dissemination in Breast Cancer. **Cell Reports.** https://doi.org/10.1016/j.celrep.2019.04.076 😞
 
