@@ -26,8 +26,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [Preprints](#preprints) (14)
-* [2019](#2019) (82)
+* [Preprints](#preprints) (13)
+* [2019](#2019) (84)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -51,8 +51,6 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Li, A. et al (2019). Longitudinal single cell profiling of regulatory T cells identifies IL-33 as a driver of tumor immunosuppression. **bioRxiv**. https://doi.org/10.1101/512905 📗
 
-1. Martin, J. C. et al. (2018). Single-cell analysis of Crohn’s disease lesions identifies a pathogenic cellular module associated with resistance to anti-TNF therapy. **bioRxiv**. https://doi.org/10.1101/503102 😞
-
 1. Merritt, C. R. et al. (2019). High multiplex, digital spatial profiling of proteins and RNA in fixed tissue using genomic detection methods. **bioRxiv**. https://doi.org/10.1101/559021 😞
 
 1. Moore, P. C. et al. (2019). Parallel signaling through IRE1α and PERK regulates pancreatic neuroendocrine tumor growth and survival. **bioRxiv**. https://doi.org/10.1101/522102 😞
@@ -66,6 +64,8 @@ The following key indicates what, if anything, was cited in the main references 
 ### 2019
 
 1. Ahtiainen, M. et al. (2019). Combined prognostic value of CD274 (PD-L1)/PDCDI (PD-1) expression and immune cell infiltration in colorectal cancer as per mismatch repair status. **Modern Pathology**. https://doi.org/10.1038/s41379-019-0219-7 📗
+
+1. Alfazema, N. et al. (2019). _Camk2n1_ Is a Negative Regulator of Blood Pressure, Left Ventricular Mass, Insulin Sensitivity, and Promotes Adiposity. **Hypertension**. https://doi.org/10.1161/HYPERTENSIONAHA.118.12409 📗
 
 1. Alvim, R. G. (2019). The potential risk of tumor progression after use of dehydrated human amnion/chorion membrane allograft in a positive margin resection model. **Therapeutic Advances in Urology**. https://doi.org/10.1177/1756287219837771 📗
 
@@ -150,6 +150,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Marchione, D. M. et al. (2019). Histone H3K27 dimethyl loss is highly specific for malignant peripheral nerve sheath tumor and distinguishes true PRC2 loss from isolated H3K27 trimethyl loss. **Modern Pathology**. https://doi.org/10.1038/s41379-019-0287-8 📗
 
 1. Marshall, A. E. et al. (2019) RB1 deletion in RB-pathway disrupted cells results in DNA damage and cancer progression. **Molecular and Cellular Biology**. https://doi.org/10.1128/MCB.00105-19 📗
+
+1. Martin, J. C. et al. (2019). Single-cell analysis of Crohn’s disease lesions identifies a pathogenic cellular module associated with resistance to anti-TNF therapy. **Cell**. https://doi.org/10.1016/j.cell.2019.08.008 📗
 
 1. Martinez-Morilla, S. et al. (2019). Quantitative assessment of PD-L1 as an analyte in immunohistochemistry diagnostic assays using a standardized cell line tissue microarray. **Laboratory Investigation**. https://doi.org/10.1038/s41374-019-0295-9 📗
 
