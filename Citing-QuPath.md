@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (13)
-* [2019](#2019) (84)
+* [2019](#2019) (85)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -106,6 +106,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Dudzinski, S. O. et al. (2019). Combination immunotherapy and radiotherapy causes an abscopal treatment response in a mouse model of castration resistant prostate cancer. **Journal for ImmunoTherapy of Cancer**. https://doi.org/10.1186/s40425-019-0704-z 📗
 
 1. Egelston, C. A. (2019). Resident memory CD8<sup>+</sup> T cells within cancer islands mediate survival in breast cancer patients. **JCI Insight**. https://doi.org/10.1172/jci.insight.130000 📗
+
+1. Elmasry, M. (2019). RBP7 is a clinically prognostic biomarker and linked to tumor invasion and EMT in colon cancer. **Journal of Cancer**. https://doi.org/10.7150/jca.35180 📗
 
 1. Evans, R. et al. (2019). Integrin-Mediated Macrophage Adhesion Promotes Lymphovascular Dissemination in Breast Cancer. **Cell Reports.** https://doi.org/10.1016/j.celrep.2019.04.076 😞
 
