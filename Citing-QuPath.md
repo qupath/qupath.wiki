@@ -26,8 +26,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [Preprints](#preprints) (13)
-* [2019](#2019) (86)
+* [Preprints](#preprints) (15)
+* [2019](#2019) (87)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -56,6 +56,11 @@ The following key indicates what, if anything, was cited in the main references 
 1. Moore, P. C. et al. (2019). Parallel signaling through IRE1α and PERK regulates pancreatic neuroendocrine tumor growth and survival. **bioRxiv**. https://doi.org/10.1101/522102 😞
 
 1. Noble, R. et al. (2019). Spatial structure governs the mode of tumour evolution. **bioRxiv**. https://doi.org/10.1101/586735 📗 _(albeit slightly wrong reference...)_
+
+1. Ramachandran, P. et al. (2019). Resolving the fibrotic niche of human liver cirrhosis using single-cell
+transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
+
+1. Schmauch, B. et al. (2019). Transcriptomic learning for digital pathology. **bioRxiv**. https://doi.org/10.1101/760173 😞
 
 1. Wang, Z. et al. (2019). Novel syngeneic animal model of tobacco-associated oral cancer reveals the activity of _in situ_ anti-CTLA-4. **bioRxiv**. https://doi.org/10.1101/672527 📗
 
@@ -196,6 +201,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Rafei-Shamsabad, D. et al. (2019). Successful combination therapy of systemic checkpoint inhibitors and intralesional interleukin-2 in patients with metastatic melanoma with primary therapeutic resistance to checkpoint inhibitors alone. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-019-02377-x 📗
 
 1. Reiter, F. P. et al. (2019). Antifibrotic effects of hypocalcemic vitamin D analogs in murine and human hepatic stellate cells and in the CCl4 mouse model. **Laboratory Investigation**. https://doi.org/10.1038/s41374-019-0310-1 😞
+
+1. Riva, M. et al. (2019). CT-2A neurospheres-derived high-grade glioma in mice: a new model to address tumor stem cells and immunosuppression. **Biology Open**. https://doi.org/10.1242/bio.044552 📗
 
 1. Sanghvi, A. B. et al. (2019). Performance of an artificial intelligence algorithm for reporting urine cytopathology. **Cancer Cytopathology**. https://doi.org/10.1002/cncy.22176 📗
 
