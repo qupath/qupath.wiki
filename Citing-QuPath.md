@@ -176,6 +176,8 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Murray, K. et al. (2019). Functional circuitry of neuro-immune communication in the mesenteric lymph node and spleen. **Brain, Behavior, and Immunity**. https://doi.org/10.1016/j.bbi.2019.08.188 📗
 
+1. Newell, M. et al. (2019). Comparing docosahexaenoic acid (DHA) concomitant with neoadjuvant chemotherapy versus neoadjuvant chemotherapy alone in the treatment of breast cancer (DHA WIN): protocol of a double-blind, phase II, randomised controlled trial. **BMJ Open**. http://doi.org/10.1136/bmjopen-2019-030502 📗
+
 1. Nguyen, T. M. et al. (2019). The proportion of alveolar type 1 cells decreases in murine hypoplastic congenital diaphragmatic hernia lungs. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0214793 📗
 
 1. Nicaise, A. M. et al. (2019). Cellular senescence in progenitor cells contributes to diminished remyelination potential in progressive multiple sclerosis. **PNAS**. https://doi.org/10.1073/pnas.1818348116 📗
