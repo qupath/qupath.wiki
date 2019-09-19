@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (15)
-* [2019](#2019) (88)
+* [2019](#2019) (89)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -129,6 +129,8 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 1. Haas, Q. et al. (2019). Siglec-9 regulates an effector memory CD8+ T-cell subset that congregates in the melanoma tumor microenvironment. **Cancer Immunology Research**. https://doi.org/10.1158/2326-6066.CIR-18-0505 📗
 
 1. Habats, R. A. et al. (2019). Safe targeting of T cell acute lymphoblastic leukemia by pathology-specific NOTCH inhibition. **Science Translational Medicine**. https://doi.org/10.1126/scitranslmed.aau6246 📗
+
+1. Hamaidia, M. et al. (2019). Inhibition of EZH2 methyltransferase decreases immunoediting of mesothelioma cells by autologous macrophages through a PD-1–dependent mechanism. **JCI Insight**. https://doi.org/10.1172/jci.insight.128474 📗
 
 1. Hannen, R. et al. (2019). Comparative Transcriptomic Analysis of Temozolomide Resistant Primary GBM Stem-Like Cells and Recurrent GBM Identifies Up-Regulation of the Carbonic Anhydrase CA2 Gene as Resistance Factor. **Cancers**. https://doi.org/10.3390/cancers11070921 📗
 
