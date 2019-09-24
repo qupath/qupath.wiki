@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (15)
-* [2019](#2019) (90)
+* [2019](#2019) (91)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -217,6 +217,8 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 1. Santiago, I. et al. (2019). Susceptibility perturbation MRI (SPI) maps tumor infiltration into mesorectal lymph nodes. **Cancer Research**.  https://doi.org/10.1158/0008-5472.CAN-18-3682 😞
 
 1. Schürch, C. M. et al. (2019). Targeting CD47 in anaplastic thyroid carcinoma enhances tumor phagocytosis by macrophages and is a promising therapeutic strategy. **Thyroid**. https://doi.org/10.1089/thy.2018.0555 😞
+
+1. See, T. R. et al. (2019). BAP1 Immunoreactivity Correlates with Gene Expression Class in Uveal Melanoma. **Ocular Oncology and Pathology**. https://doi.org/10.1159/000502550 😞
 
 1. Sha, L. et al. (2019). Multi-field-of-view deep learning model predicts nonsmall cell lung cancer programmed death-ligand 1 status from whole-slide hematoxylin and eosin images. **Journal of Pathology Informatics**. https://doi.org/10.4103/jpi.jpi_24_19 📗
 
