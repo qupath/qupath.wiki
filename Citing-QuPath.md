@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (15)
-* [2019](#2019) (91)
+* [2019](#2019) (92)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -243,6 +243,8 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 1. Welz, P-S. et al. (2019). BMAL1-Driven Tissue Clocks Respond Independently to Light to Maintain Homeostasis. **Cell**. https://doi.org/10.1016/j.cell.2019.05.009 📗
 
 1. Williams, L. et al. (2019). N-acetylcysteine resolves placental inflammatory-vasculopathic changes in mice consuming a high fat diet. **American Journal of Pathology**. https://doi.org/10.1016/j.ajpath.2019.07.010 😞
+
+1. W, R-C. et al. (2019). Identification of the PTEN-ARID4B-PI3K pathway reveals the dependency on ARID4B by PTEN-deficient prostate cancer. **Nature Communications**. https://doi.org/10.1038/s41467-019-12184-8 📗
 
 1. Yao, J. et al. (2019). Metabolic characterization of human IDH mutant and wild type gliomas using simultaneous pH- and oxygen-sensitive molecular MRI. **Neuro-Oncology**. https://doi.org/10.1093/neuonc/noz078 📗
 
