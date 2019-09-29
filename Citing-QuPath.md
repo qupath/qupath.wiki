@@ -26,8 +26,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [Preprints](#preprints) (15)
-* [2019](#2019) (92)
+* [Preprints](#preprints) (16)
+* [2019](#2019) (93)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -44,6 +44,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Chung, K. M. et al. (2019). Microenvironmental adaptations drive obesity-associated pancreatic cancer. **bioRxiv**. https://doi.org/10.1101/663583 😞
 
 1. Holohan, D. R. et al. (2019). Thymically-derived Foxp3+ regulatory T cells are the primary regulators of type 1 diabetes in the non-obese diabetic mouse model. **bioRxiv**. https://doi.org/10.1101/644229 📗
+
+1. Jones, M. et al. (2019). Multimodal Fusion of Lipid MALDI IMS with a Transgenic Fluorophore. **chemRxiv**. http://doi.org/10.26434/chemrxiv.9853856.v1 📗
 
 1. Kannan, L. et al. (2019). Gibbs Process Determines Survival and Reveals Contact-Inhibition Genes in Glioblastoma Multiforme. **bioRxiv**. https://doi.org/10.1101/608414 📗
 
@@ -101,6 +103,8 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 1. Choudhury, S. R. et al. (2019). Dipeptidase-1 Is an Adhesion Receptor for Neutrophil Recruitment in Lungs and Liver. **Cell**. https://doi.org/10.1016/j.cell.2019.07.017 📗
 
 1. Damgaard, R. B. et al. (2019). OTULIN deficiency in ORAS causes cell type‐specific LUBAC degradation, dysregulated TNF signalling and cell death.  **EMBO Molecular Medicine**.  https://doi.org/10.15252/emmm.201809324 📗
+
+1. Dawson, H. et al. (2019). Tumour Budding/T‐cell infiltrates in Colorectal Cancer: Proposal of a Novel Combined Score. **Histopathology**. (2019). https://doi.org/10.1111/his.14006 📗
 
 1. del-Pozo, J. et al. (2019). Chronic otitis media is initiated by a bulla cavitation defect in the FBXO11 mouse model.  **Disease Models & Mechanisms**. https://doi.org/10.1242/dmm.038315 📗
 
