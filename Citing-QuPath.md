@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [Preprints](#preprints) (16)
+* [Preprints](#preprints) (17)
 * [2019](#2019) (95)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -42,6 +42,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Chen, W-T. et al. (2019). Spatial and temporal transcriptomics reveal microglia-astroglia crosstalk in the amyloid-β plaque cell niche of Alzheimer's disease. **bioRxiv**. https://doi.org/10.1101/719930 📗
 
 1. Chung, K. M. et al. (2019). Microenvironmental adaptations drive obesity-associated pancreatic cancer. **bioRxiv**. https://doi.org/10.1101/663583 😞
+
+1. Chung, K. M. et al. (2019). Endocrine-exocrine signaling drives obesity-associated pancreatic ductal adenocarcinoma. **bioRxiv**. http://dx.doi.org/10.1101/663583 😞
 
 1. Holohan, D. R. et al. (2019). Thymically-derived Foxp3+ regulatory T cells are the primary regulators of type 1 diabetes in the non-obese diabetic mouse model. **bioRxiv**. https://doi.org/10.1101/644229 📗
 
