@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (16)
-* [2019](#2019) (93)
+* [2019](#2019) (95)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -98,6 +98,8 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Chamessian, A. et al. (2019). Is Optogenetic Activation of Vglut1-positive Aβ Low-Threshold Mechanoreceptors Sufficient to Induce Tactile Allodynia in Mice after Nerve Injury? **Journal of Neuroscience**. https://doi.org/10.1523/JNEUROSCI.2064-18.2019 📗
 
+1. Chkheidze, R. et al. (2019). Distinct Expression Patterns of Carbonic Anhydrase IX in Clear Cell, Microcystic, and Angiomatous Meningiomas. **Journal of Neuropathology & Experimental Neurology** https://doi.org/10.1093/jnen/nlz091 📗
+
 1. Chitty, J. L. et al. (2019). The Mini‐Organo: A rapid high‐throughput 3D coculture organotypic assay for oncology screening and drug development. **Cancer Reports**. https://doi.org/10.1002/cnr2.1209 📗
 
 1. Choudhury, S. R. et al. (2019). Dipeptidase-1 Is an Adhesion Receptor for Neutrophil Recruitment in Lungs and Liver. **Cell**. https://doi.org/10.1016/j.cell.2019.07.017 📗
@@ -159,6 +161,8 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 1. Klein, S. et al. (2019). Immune-phenotyping of pleomorphic dermal sarcomas suggests this entity as a potential candidate for immunotherapy. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-019-02339-3 📗
 
 1. Lebdai, S. et al. (2019). Potentiating vascular-targeted photodynamic therapy through CSF-1R modulation of myeloid cells in a preclinical model of prostate cancer. **OncoImmunology**. https://doi.org/10.1080/2162402X.2019.1581528 😞
+
+1. Liu, M. et al. (2019). Discrimination of cervical cancer cells via cognition-based features. **Journal of Innovative Optical Health Sciences**. https://doi.org/10.1142/S1793545820500017 📗
 
 1. Marchione, D. M. et al. (2019). Histone H3K27 dimethyl loss is highly specific for malignant peripheral nerve sheath tumor and distinguishes true PRC2 loss from isolated H3K27 trimethyl loss. **Modern Pathology**. https://doi.org/10.1038/s41379-019-0287-8 📗
 
