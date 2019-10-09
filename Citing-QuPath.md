@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (17)
-* [2019](#2019) (95)
+* [2019](#2019) (96)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -91,6 +91,8 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 1. Benitz, S. et al. (2019). Ring1b-dependent epigenetic remodelling is an essential prerequisite for pancreatic carcinogenesis. **Gut**. https://doi.org/10.1136/gutjnl-2018-317208 😞
 
 1.  Binzer-Panchal, A. et al. (2019). Integrated Molecular Analysis of Undifferentiated Uterine Sarcomas Reveals Clinically Relevant Molecular Subtypes. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-18-2792 📗 
+
+1. Bulgarelli, J. et al. (2019). Dendritic Cell Vaccination in Metastatic Melanoma Turns "Non-T Cell Inflamed” Into “T-Cell Inflamed" Tumors. **Frontiers in Immunology**. https://doi.org/10.3389/fimmu.2019.02353 📗 
 
 1. Buschmann, J. et al. (2019). Hybrid nanocomposite as a chest wall graft with improved integration by adipose-derived stem cells. **Scientific Reports**. https://doi.org/10.1038/s41598-019-47441-9 😞
 
