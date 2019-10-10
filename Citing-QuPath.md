@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (17)
-* [2019](#2019) (96)
+* [2019](#2019) (97)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -242,7 +242,7 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Van der Merwe, J. et al. (2019). Early neuropathological and neurobehavioral consequences of preterm birth in a rabbit model. **Scientific Reports**. https://doi.org/10.1038/s41598-019-39922-8 📗
 
-1. Van der Veeken, L. et al. (2019). Maternal surgery during pregnancy has a transient adverse effect on the developing fetal rabbit brain. **American Journal of Obstetrics and Gynecology**. https://doi.org/10.1016/j.ajog.2019.07.029 ❓ 
+1. Van der Veeken, L. et al. (2019). Maternal surgery during pregnancy has a transient adverse effect on the developing fetal rabbit brain. **American Journal of Obstetrics and Gynecology**. https://doi.org/10.1016/j.ajog.2019.07.029 📗
 
 1. Vassileva, V. et al. (2019). Evaluation of apoptosis imaging biomarkers in a genetic model of cell death. **EJNMMI Research**. https://doi.org/10.1186/s13550-019-0487-8 📗
 
@@ -264,6 +264,8 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Zhang, Y. et al. (2019). Mutant IDH sensitizes gliomas to endoplasmic reticulum stress and triggers
 apoptosis via microRNA183-mediated inhibition of Semaphorin 3E. **Cancer Research**. https://doi.org/10.1158/0008-5472.CAN-19-0054 📗
+
+1. Zúñiga, W. C. et al. (2019). Raman Spectroscopy for Rapid Evaluation of Surgical Margins during Breast Cancer Lumpectomy. **Scientific Reports**. https://doi.org/10.1038/s41598-019-51112-0 😞
 
 [Top](#contents)
 
