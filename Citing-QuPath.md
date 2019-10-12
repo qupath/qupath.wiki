@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (17)
-* [2019](#2019) (97)
+* [2019](#2019) (98)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -117,6 +117,8 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 1. del-Pozo, J. et al. (2019). Role of ectodysplasin signalling in middle ear and nasal pathology in rat and mouse models of hypohidrotic ectodermal dysplasia. **Disease Models & Mechanisms**. https://doi.org/10.1242/dmm.037804 📗
 
 1. Demontoux, L. et al. (2019). Hypotonic stress enhances colon cancer cell death induced by platinum derivatives and immunologically improves anti-tumor efficacy of intraperitoneal chemotherapy. **International Journal of Cancer**. https://doi.org/10.1002/ijc.32590 😞
+
+1. DiStasio, M. et al. (2019). T‐lymphocytes and Cytotoxic Astrocyte Blebs Correlate Across Autism Brains. **Annals of Neurology**. https://doi.org/10.1002/ana.25610 📗
 
 1. Dudzinski, S. O. et al. (2019). Combination immunotherapy and radiotherapy causes an abscopal treatment response in a mouse model of castration resistant prostate cancer. **Journal for ImmunoTherapy of Cancer**. https://doi.org/10.1186/s40425-019-0704-z 📗
 
