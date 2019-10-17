@@ -45,11 +45,11 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Chung, K. M. et al. (2019). Microenvironmental adaptations drive obesity-associated pancreatic cancer. **bioRxiv**. https://doi.org/10.1101/663583 😞
 
-1. Chung, K. M. et al. (2019). Endocrine-exocrine signaling drives obesity-associated pancreatic ductal adenocarcinoma. **bioRxiv**. http://dx.doi.org/10.1101/663583 😞
+1. Chung, K. M. et al. (2019). Endocrine-exocrine signaling drives obesity-associated pancreatic ductal adenocarcinoma. **bioRxiv**. https://dx.doi.org/10.1101/663583 😞
 
 1. Holohan, D. R. et al. (2019). Thymically-derived Foxp3+ regulatory T cells are the primary regulators of type 1 diabetes in the non-obese diabetic mouse model. **bioRxiv**. https://doi.org/10.1101/644229 📗
 
-1. Jones, M. et al. (2019). Multimodal Fusion of Lipid MALDI IMS with a Transgenic Fluorophore. **chemRxiv**. http://doi.org/10.26434/chemrxiv.9853856.v1 📗
+1. Jones, M. et al. (2019). Multimodal Fusion of Lipid MALDI IMS with a Transgenic Fluorophore. **chemRxiv**. https://doi.org/10.26434/chemrxiv.9853856.v1 📗
 
 1. Kannan, L. et al. (2019). Gibbs Process Determines Survival and Reveals Contact-Inhibition Genes in Glioblastoma Multiforme. **bioRxiv**. https://doi.org/10.1101/608414 📗
 
@@ -67,7 +67,7 @@ histopathologic distinction of cortical malformations. **bioRxiv**. https://doi.
 1. Noble, R. et al. (2019). Spatial structure governs the mode of tumour evolution. **bioRxiv**. https://doi.org/10.1101/586735 📗 _(albeit slightly wrong reference...)_
 
 1. Ramachandran, P. et al. (2019). Resolving the fibrotic niche of human liver cirrhosis using single-cell
-transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
+transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 
 1. Schmauch, B. et al. (2019). Transcriptomic learning for digital pathology. **bioRxiv**. https://doi.org/10.1101/760173 😞
 
@@ -117,7 +117,7 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Damgaard, R. B. et al. (2019). OTULIN deficiency in ORAS causes cell type‐specific LUBAC degradation, dysregulated TNF signalling and cell death.  **EMBO Molecular Medicine**.  https://doi.org/10.15252/emmm.201809324 📗
 
-1. Dawson, H. et al. (2019). Tumour Budding/T‐cell infiltrates in Colorectal Cancer: Proposal of a Novel Combined Score. **Histopathology**. (2019). https://doi.org/10.1111/his.14006 📗
+1. Dawson, H. et al. (2019). Tumour Budding/T‐cell infiltrates in Colorectal Cancer: Proposal of a Novel Combined Score. **Histopathology**. https://doi.org/10.1111/his.14006 📗
 
 1. del-Pozo, J. et al. (2019). Chronic otitis media is initiated by a bulla cavitation defect in the FBXO11 mouse model.  **Disease Models & Mechanisms**. https://doi.org/10.1242/dmm.038315 📗
 
@@ -201,7 +201,7 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Murray, K. et al. (2019). Functional circuitry of neuro-immune communication in the mesenteric lymph node and spleen. **Brain, Behavior, and Immunity**. https://doi.org/10.1016/j.bbi.2019.08.188 📗
 
-1. Newell, M. et al. (2019). Comparing docosahexaenoic acid (DHA) concomitant with neoadjuvant chemotherapy versus neoadjuvant chemotherapy alone in the treatment of breast cancer (DHA WIN): protocol of a double-blind, phase II, randomised controlled trial. **BMJ Open**. http://doi.org/10.1136/bmjopen-2019-030502 📗
+1. Newell, M. et al. (2019). Comparing docosahexaenoic acid (DHA) concomitant with neoadjuvant chemotherapy versus neoadjuvant chemotherapy alone in the treatment of breast cancer (DHA WIN): protocol of a double-blind, phase II, randomised controlled trial. **BMJ Open**. https://doi.org/10.1136/bmjopen-2019-030502 📗
 
 1. Nguyen, T. M. et al. (2019). The proportion of alveolar type 1 cells decreases in murine hypoplastic congenital diaphragmatic hernia lungs. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0214793 📗
 
@@ -293,31 +293,31 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Cagnet, S. et al. (2018). Oestrogen receptor α AF-1 and AF-2 domains have cell population-specific functions in the mammary epithelium. **Nature Communications**. https://doi.org/10.1038/s41467-018-07175-0 😞
 
-1. Charni-Natan, M. et al. (2018). Various stress stimuli rewire the profile of liver secretome in a p53-dependent manner. **Cell Death & Disease**. http://doi.org/10.1038/s41419-018-0697-4 📗 
+1. Charni-Natan, M. et al. (2018). Various stress stimuli rewire the profile of liver secretome in a p53-dependent manner. **Cell Death & Disease**. https://doi.org/10.1038/s41419-018-0697-4 📗 
 
 1. Cherif-Feildel, M. et al. (2018). Morphological and molecular criteria allow the identification of putative germ stem cells in a lophotrochozoan, the Pacific oyster Crassostrea gigas. **Histochemistry and Cell Biology**. https://doi.org/10.1007/s00418-018-1740-3 📗 
 
-1. Coulson-Gilmer, C. et al. (2018). Stanniocalcin 2 expression is associated with a favourable outcome in male breast cancer. **Journal of Pathology: Clinical Research**. http://doi.org/10.1002/cjp2.106 📗 
+1. Coulson-Gilmer, C. et al. (2018). Stanniocalcin 2 expression is associated with a favourable outcome in male breast cancer. **Journal of Pathology: Clinical Research**. https://doi.org/10.1002/cjp2.106 📗 
 
-1. Cunnea, P. et al (2018). Clinical Value of Bioelectrical Properties of Cancerous Tissue in Advanced Epithelial Ovarian Cancer Patients. **Scientific Reports**. http://doi.org/10.1038/s41598-018-32720-8 📗 
+1. Cunnea, P. et al (2018). Clinical Value of Bioelectrical Properties of Cancerous Tissue in Advanced Epithelial Ovarian Cancer Patients. **Scientific Reports**. https://doi.org/10.1038/s41598-018-32720-8 📗 
 
-1. Delvaeye, T. et al. (2018). Noninvasive whole-body imaging of phosphatidylethanolamine as a cell death marker using 99m Tc-duramycin during TNF-induced SIRS. **Journal of Nuclear Medicine**. http://doi.org/10.2967/jnumed.117.205815 😞
+1. Delvaeye, T. et al. (2018). Noninvasive whole-body imaging of phosphatidylethanolamine as a cell death marker using 99m Tc-duramycin during TNF-induced SIRS. **Journal of Nuclear Medicine**. https://doi.org/10.2967/jnumed.117.205815 😞
 
-1. Dunne, P. D. et al. (2018). Bcl-xL as a poor prognostic biomarker and predictor of response to adjuvant chemotherapy specifically in BRAF-mutant stage II and III colon cancer. **Oncotarget**. http://doi.org/10.18632/oncotarget.24481 📗 
+1. Dunne, P. D. et al. (2018). Bcl-xL as a poor prognostic biomarker and predictor of response to adjuvant chemotherapy specifically in BRAF-mutant stage II and III colon cancer. **Oncotarget**. https://doi.org/10.18632/oncotarget.24481 📗 
 
 1. Fumet, J, et al. (2018). Prognostic and Predictive Role of CD8 and PD-L1 Determination in Lung Tumor Tissue of Patients under Anti-PD-1 Therapy. **British Journal of Cancer**. https://doi.org/10.1038/s41416-018-0220-9 📙 
 
 1. Garcia-Orue, I. et al. (2018). Composite nanofibrous membranes of PLGA/Aloe vera containing lipid nanoparticles for wound dressing applications. **International Journal of Pharmaceutics**. https://doi.org/10.1016/j.ijpharm.2018.12.010 😞 
 
-1. Ge, Y. et al. (2018). Alternative splice variants of DCLK1 mark cancer stem cells, promote self-renewal and drug-resistance, and can be targeted to inhibit tumorigenesis in kidney cancer. **International Journal of Cancer**. http://doi.org/10.1002/ijc.31400 📗 
+1. Ge, Y. et al. (2018). Alternative splice variants of DCLK1 mark cancer stem cells, promote self-renewal and drug-resistance, and can be targeted to inhibit tumorigenesis in kidney cancer. **International Journal of Cancer**. https://doi.org/10.1002/ijc.31400 📗 
 
-1. Gorlé, N. et al. (2018). The choroid plexus epithelium as a novel player in the stomach-brain axis during Helicobacter infection. **Brain, Behavior, and Immunity**. http://doi.org/10.1016/J.BBI.2017.12.010 😞
+1. Gorlé, N. et al. (2018). The choroid plexus epithelium as a novel player in the stomach-brain axis during Helicobacter infection. **Brain, Behavior, and Immunity**. https://doi.org/10.1016/J.BBI.2017.12.010 😞
 
 1. Graule, J. et al. (2018). CDX2 in Colorectal Cancer Is an Independent Prognostic Factor and Regulated by Promoter Methylation and Histone Deacetylation in Tumors of the Serrated Pathway. **Clinical Epigenetics**. https://doi.org/10.1186/s13148-018-0548-2 📙 
 
 1. Gray, M. E. et al. (2018). Biocompatibility of common implantable sensor materials in a tumor xenograft model. **Journal of Biomedical Materials Research Part B: Applied Biomaterials**. https://doi.org/10.1002/jbm.b.34254 😞
 
-1. Herfs, M. et al. (2018). A dualistic model of primary anal canal adenocarcinoma with distinct cellular origins, etiologies, inflammatory microenvironments and mutational signatures: implications for personalised medicine. **British Journal of Cancer**. http://doi.org/10.1038/s41416-018-0049-2 😞
+1. Herfs, M. et al. (2018). A dualistic model of primary anal canal adenocarcinoma with distinct cellular origins, etiologies, inflammatory microenvironments and mutational signatures: implications for personalised medicine. **British Journal of Cancer**. https://doi.org/10.1038/s41416-018-0049-2 😞
 
 1. Humphries, M. P. et al. (2018). Critical Appraisal of Programmed Death Ligand 1 Reflex Diagnostic Testing: Current Standards and Future Opportunities. **Journal of Thoracic Oncology**. https://doi.org/10.1016/j.jtho.2018.09.025 📗 
 
@@ -325,27 +325,27 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Isambert, N, et al. (2018). Fluorouracil and Bevacizumab plus Anakinra for Patients with Metastatic Colorectal Cancer Refractory to Standard Therapies (IRAFU): A Single-Arm Phase 2 Study. **OncoImmunology**. https://doi.org/10.1080/2162402X.2018.1474319 😞
 
-1. Kather, J. N. et al. (2018). High-throughput screening of combinatorial immunotherapies with patient-specific in silico models of metastatic colorectal cancer. **Cancer Research**. http://doi.org/10.1158/0008-5472.CAN-18-1126 📗 
+1. Kather, J. N. et al. (2018). High-throughput screening of combinatorial immunotherapies with patient-specific in silico models of metastatic colorectal cancer. **Cancer Research**. https://doi.org/10.1158/0008-5472.CAN-18-1126 📗 
 
 1. Kather, J. N. et al. (2018). Topography of cancer-associated immune cells in human solid tumors. **eLife**. https://doi.org/10.7554/eLife.36967 📗 
 
 1. Keller, A. et al. (2018). Prion pathogenesis is unaltered in a mouse strain with a permeable blood-brain barrier. **PLOS Pathogens**. https://doi.org/10.1371/journal.ppat.1007424 📗 
 
-1. Kim, K. et al. (2018). Androgen Deprivation Therapy Potentiates the Efficacy of Vascular Targeted Photodynamic Therapy of Prostate Cancer Xenografts. **Clinical Cancer Research**. http://doi.org/10.1158/1078-0432.CCR-17-3474 😞
+1. Kim, K. et al. (2018). Androgen Deprivation Therapy Potentiates the Efficacy of Vascular Targeted Photodynamic Therapy of Prostate Cancer Xenografts. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-17-3474 😞
 
-1. Kriegsmann, K. et al. (2018). Combined Immunohistochemistry after Mass Spectrometry Imaging for superior spatial information. **PROTEOMICS - Clinical Applications**. http://doi.wiley.com/10.1002/prca.201800035 📗 
+1. Kriegsmann, K. et al. (2018). Combined Immunohistochemistry after Mass Spectrometry Imaging for superior spatial information. **PROTEOMICS - Clinical Applications**. https://doi.wiley.com/10.1002/prca.201800035 📗 
 
-1. Lambrechts, D. et al. (2018). Phenotype molding of stromal cells in the lung tumor microenvironment. **Nature Medicine**. http://doi.org/10.1038/s41591-018-0096-5 😞 
+1. Lambrechts, D. et al. (2018). Phenotype molding of stromal cells in the lung tumor microenvironment. **Nature Medicine**. https://doi.org/10.1038/s41591-018-0096-5 😞 
 
 1. Ledys, F. et al. (2018). RAS status and neoadjuvant chemotherapy impact CD8 + cells and tumor HLA class I expression in liver metastatic colorectal cancer. **Journal for ImmunoTherapy of Cancer**. https://doi.org/10.1186/s40425-018-0438-3 📗 
 
 1. Lee, S. C. W. et al. (2018). Synthetic Lethal and Convergent Biological Effects of Cancer-Associated Spliceosomal Gene Mutations. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2018.07.003 😞
 
-1. Liu, B. et al. (2018). PD-1/PD-L1 expression in a series of intracranial germinoma and its association with Foxp3+ and CD8+ infiltrating lymphocytes. **PLOS ONE**. http://doi.org/10.1371/journal.pone.0194594 📗 
+1. Liu, B. et al. (2018). PD-1/PD-L1 expression in a series of intracranial germinoma and its association with Foxp3+ and CD8+ infiltrating lymphocytes. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0194594 📗 
 
-1. Loughrey, M. B. et al. (2018). Validation of the systematic scoring of immunohistochemically-stained tumour tissue microarrays using QuPath digital image analysis. **Histopathology**. http://doi.org/10.1111/his.13516 📗 
+1. Loughrey, M. B. et al. (2018). Validation of the systematic scoring of immunohistochemically-stained tumour tissue microarrays using QuPath digital image analysis. **Histopathology**. https://doi.org/10.1111/his.13516 📗 
 
-1. Manresa-Arraut, A. et al. (2018). RhoA Drives T-Cell Activation and Encephalitogenic Potential in an Animal Model of Multiple Sclerosis. **Frontiers in Immunology**. http://doi.org/10.3389/fimmu.2018.01235 📗 
+1. Manresa-Arraut, A. et al. (2018). RhoA Drives T-Cell Activation and Encephalitogenic Potential in an Animal Model of Multiple Sclerosis. **Frontiers in Immunology**. https://doi.org/10.3389/fimmu.2018.01235 📗 
 
 1. Medfai, H. et al. (2018). Human Peroxidasin 1 Promotes Angiogenesis through ERK1/2, Akt and FAK Pathways. **Cardiovascular Research** https://doi.org/10.1093/cvr/cvy179 😞
 
@@ -359,34 +359,34 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Silva B. a. et al. (2018). A cFos activation map of remote fear memory attenuation. **Psychopharmacology**. https://doi.org/10.1007/s00213-018-5000-y 📗 
 
-1. Tauriello, D. V. F. et al. (2018). TGFβ drives immune evasion in genetically reconstituted colon cancer metastasis. **Nature**. http://doi.org/10.1038/nature25492 😞
+1. Tauriello, D. V. F. et al. (2018). TGFβ drives immune evasion in genetically reconstituted colon cancer metastasis. **Nature**. https://doi.org/10.1038/nature25492 😞
 
 1. Title, A. C. et al. (2018). Genetic dissection of the miR-200–Zeb1 axis reveals its importance in tumor differentiation and invasion. **Nature Communications**. https://doi.org/10.1038/s41467-018-07130-z 📗 
 
-1. Tutturen, A. E. V et al. (2018). Characterization of the small intestinal lesion in celiac disease by label-free quantitative mass spectrometry. **The American Journal of Pathology**. http://doi.org/10.1016/j.ajpath.2018.03.017 📗 
+1. Tutturen, A. E. V et al. (2018). Characterization of the small intestinal lesion in celiac disease by label-free quantitative mass spectrometry. **The American Journal of Pathology**. https://doi.org/10.1016/j.ajpath.2018.03.017 📗 
 
-1. Vesterinen, T. et al. (2018). Clinicopathological indicators of survival among patients with pulmonary carcinoid tumor. **Acta Oncologica**. http://doi.org/10.1080/0284186X.2018.1441543 📗 
+1. Vesterinen, T. et al. (2018). Clinicopathological indicators of survival among patients with pulmonary carcinoid tumor. **Acta Oncologica**. https://doi.org/10.1080/0284186X.2018.1441543 📗 
 
-1. Wang, J. et al. (2018). Lysosomal acid lipase promotes cholesterol ester metabolism and drives clear cell renal cell carcinoma progression. **Cell Proliferation**. http://doi.org/10.1111/cpr.12452 😞
+1. Wang, J. et al. (2018). Lysosomal acid lipase promotes cholesterol ester metabolism and drives clear cell renal cell carcinoma progression. **Cell Proliferation**. https://doi.org/10.1111/cpr.12452 😞
 
-1. Warren, S. C. et al. (2018). Removing physiological motion from intravital and clinical functional imaging data. **eLife**. http://doi.org/10.7554/eLife.35800 📗 
+1. Warren, S. C. et al. (2018). Removing physiological motion from intravital and clinical functional imaging data. **eLife**. https://doi.org/10.7554/eLife.35800 📗 
 
 1. Zarella, M., & Feldscher, A. (2018). Laboratory computer performance in a digital pathology environment: Outcomes from a single institution. **Journal of Pathology Informatics**. https://doi.org/10.4103/jpi.jpi_47_18 📗 
 
-1. Zhang, A. W. et al. (2018). Interfaces of Malignant and Immunologic Clonal Dynamics in Ovarian Cancer. **Cell**. http://doi.org/10.1016/j.cell.2018.03.073 😞
+1. Zhang, A. W. et al. (2018). Interfaces of Malignant and Immunologic Clonal Dynamics in Ovarian Cancer. **Cell**. https://doi.org/10.1016/j.cell.2018.03.073 😞
 
 [Top](#contents)
 
 ### 2017
 
-1. __Bankhead, P. et al. (2017). QuPath: Open source software for digital pathology image analysis. *Scientific Reports*. http://doi.org/10.1038/s41598-017-17204-5__
+1. __Bankhead, P. et al. (2017). QuPath: Open source software for digital pathology image analysis. *Scientific Reports*. https://doi.org/10.1038/s41598-017-17204-5__
 
-1. del Barco Barrantes, I. et al. (2017). Regulation of Mammary Luminal Cell Fate and Tumorigenesis by p38α. **Stem Cell Reports**. http://doi.org/10.1016/j.stemcr.2017.11.021 😞
+1. del Barco Barrantes, I. et al. (2017). Regulation of Mammary Luminal Cell Fate and Tumorigenesis by p38α. **Stem Cell Reports**. https://doi.org/10.1016/j.stemcr.2017.11.021 😞
 
-1. Gharun, K. et al. (2017). Mycobacteria exploit nitric oxide-induced transformation of macrophages into permissive giant cells. **EMBO Reports**. http://doi.org/10.15252/embr.201744121 📙 
+1. Gharun, K. et al. (2017). Mycobacteria exploit nitric oxide-induced transformation of macrophages into permissive giant cells. **EMBO Reports**. https://doi.org/10.15252/embr.201744121 📙 
 
-1. Gray, R. T. et al. (2017). Evaluation of PTGS2 Expression, PIK3CA Mutation, Aspirin Use and Colon Cancer Survival in a Population-Based Cohort Study. **Clinical and Translational Gastroenterology**. http://doi.org/10.1038/ctg.2017.18
+1. Gray, R. T. et al. (2017). Evaluation of PTGS2 Expression, PIK3CA Mutation, Aspirin Use and Colon Cancer Survival in a Population-Based Cohort Study. **Clinical and Translational Gastroenterology**. https://doi.org/10.1038/ctg.2017.18
 
-1. Gray, R. T. et al. (2017). Statin use, candidate mevalonate pathway biomarkers, and colon cancer survival in a population-based cohort study. **British Journal of Cancer**. http://doi.org/10.1038/bjc.2017.139
+1. Gray, R. T. et al. (2017). Statin use, candidate mevalonate pathway biomarkers, and colon cancer survival in a population-based cohort study. **British Journal of Cancer**. https://doi.org/10.1038/bjc.2017.139
 
 [Top](#contents)
