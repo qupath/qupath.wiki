@@ -271,8 +271,7 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Yoo, S-Y. et al. (2010). Clinicopathological Characterization and Prognostic Implication of SMAD4 Expression in Colorectal Carcinoma. **Journal of Pathology and Translational Medicine**. https://doi.org/10.4132/jptm.2019.06.07 📗
 
-1. Zhang, Y. et al. (2019). Mutant IDH sensitizes gliomas to endoplasmic reticulum stress and triggers
-apoptosis via microRNA183-mediated inhibition of Semaphorin 3E. **Cancer Research**. https://doi.org/10.1158/0008-5472.CAN-19-0054 📗
+1. Zhang, Y. et al. (2019). Mutant IDH sensitizes gliomas to endoplasmic reticulum stress and triggers apoptosis via microRNA183-mediated inhibition of Semaphorin 3E. **Cancer Research**. https://doi.org/10.1158/0008-5472.CAN-19-0054 📗
 
 1. Zúñiga, W. C. et al. (2019). Raman Spectroscopy for Rapid Evaluation of Surgical Margins during Breast Cancer Lumpectomy. **Scientific Reports**. https://doi.org/10.1038/s41598-019-51112-0 😞
 
@@ -314,7 +313,7 @@ apoptosis via microRNA183-mediated inhibition of Semaphorin 3E. **Cancer Researc
 
 1. Gorlé, N. et al. (2018). The choroid plexus epithelium as a novel player in the stomach-brain axis during Helicobacter infection. **Brain, Behavior, and Immunity**. http://doi.org/10.1016/J.BBI.2017.12.010 😞
 
-1. Graule, J. et al. (2018). CDX2 in Colorectal Cancer Is an Independent Prognostic Factor and Regulated by Promoter Methylation and Histone Deacetylation in Tumors of the Serrated Pathway. **Clinical Epigenetics**, https://doi.org/10.1186/s13148-018-0548-2 📙 
+1. Graule, J. et al. (2018). CDX2 in Colorectal Cancer Is an Independent Prognostic Factor and Regulated by Promoter Methylation and Histone Deacetylation in Tumors of the Serrated Pathway. **Clinical Epigenetics**. https://doi.org/10.1186/s13148-018-0548-2 📙 
 
 1. Gray, M. E. et al. (2018). Biocompatibility of common implantable sensor materials in a tumor xenograft model. **Journal of Biomedical Materials Research Part B: Applied Biomaterials**. https://doi.org/10.1002/jbm.b.34254 😞
 
@@ -380,7 +379,7 @@ apoptosis via microRNA183-mediated inhibition of Semaphorin 3E. **Cancer Researc
 
 ### 2017
 
-1. **Bankhead, P. et al. (2017). QuPath: Open source software for digital pathology image analysis. _Scientific Reports_. http://doi.org/10.1038/s41598-017-17204-5**
+1. __Bankhead, P. et al. (2017). QuPath: Open source software for digital pathology image analysis. _Scientific Reports_. http://doi.org/10.1038/s41598-017-17204-5__
 
 1. del Barco Barrantes, I. et al. (2017). Regulation of Mammary Luminal Cell Fate and Tumorigenesis by p38α. **Stem Cell Reports**. http://doi.org/10.1016/j.stemcr.2017.11.021 😞
 
