@@ -379,7 +379,7 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 ### 2017
 
-1. __Bankhead, P. et al. (2017). QuPath: Open source software for digital pathology image analysis. _Scientific Reports_. http://doi.org/10.1038/s41598-017-17204-5__
+1. __Bankhead, P. et al. (2017). QuPath: Open source software for digital pathology image analysis. *Scientific Reports*. http://doi.org/10.1038/s41598-017-17204-5__
 
 1. del Barco Barrantes, I. et al. (2017). Regulation of Mammary Luminal Cell Fate and Tumorigenesis by p38α. **Stem Cell Reports**. http://doi.org/10.1016/j.stemcr.2017.11.021 😞
 
