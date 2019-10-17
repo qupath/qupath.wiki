@@ -79,8 +79,6 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 
 1. Ahtiainen, M. et al. (2019). Combined prognostic value of CD274 (PD-L1)/PDCDI (PD-1) expression and immune cell infiltration in colorectal cancer as per mismatch repair status. **Modern Pathology**. https://doi.org/10.1038/s41379-019-0219-7 📗
 
-1. Alfazema, N. et al. (2019). _Camk2n1_ Is a Negative Regulator of Blood Pressure, Left Ventricular Mass, Insulin Sensitivity, and Promotes Adiposity. **Hypertension**. https://doi.org/10.1161/HYPERTENSIONAHA.118.12409 📗
-
 1. Alvim, R. G. et al. (2019). The potential risk of tumor progression after use of dehydrated human amnion/chorion membrane allograft in a positive margin resection model. **Therapeutic Advances in Urology**. https://doi.org/10.1177/1756287219837771 📗
 
 1. Alvim, R. G. et al. (2019). Positron Emission Tomography/Computed Tomography with Gallium-68–labeled Prostate-specific Membrane Antigen Detects Relapse After Vascular-targeted Photodynamic Therapy in a Prostate Cancer Model. **European Urology Focus**. https://doi.org/10.1016/j.euf.2019.06.008 📗
@@ -196,6 +194,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 1. Morra, F. et al. (2019). CCDC6 and USP7 expression levels suggest novel treatment options in high-grade urothelial bladder cancer.  **Journal of Experimental & Clinical Cancer Research**. https://doi.org/10.1186/s13046-019-1087-1 😞
 
 1. Morra, F. et al. (2019). Analysis of CCDC6 as a novel biomarker for the clinical use of PARP1 inhibitors in malignant pleural mesothelioma. **Lung Cancer**. https://doi.org/10.1016/j.lungcan.2019.07.011 📗
+
+1. Morra, F. et al. (2019). CAF-1 Subunits Levels Suggest Combined Treatments with PARP-Inhibitors and Ionizing Radiation in Advanced HNSCC. **Cancers**. https://doi.org/10.3390/cancers11101582 📗
 
 1. Murakawa, T. et al. (2019). A Mammalian Mitophagy Receptor, Bcl2-L-13, Recruits the ULK1 Complex to Induce Mitophagy.  **Cell Reports**. https://doi.org/10.1016/j.celrep.2018.12.050 😞
 
