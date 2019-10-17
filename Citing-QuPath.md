@@ -10,7 +10,7 @@ An earlier version of this work was also available on [bioRxiv](https://doi.org/
 
 ## Publications where QuPath was used
 
-The following publications describe _having used QuPath for analysis_.  I've omitted review articles or citations that only refer to QuPath, but don't describe actually using it.
+The following publications describe _having used_ QuPath.  I've omitted review articles or citations that only refer to QuPath, but don't describe actually using it.
 
 **IMPORTANT!  Please remember to cite the *Scientific Reports* paper if you use QuPath!**  
 
@@ -26,12 +26,14 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [Preprints](#preprints) (17)
-* [2019](#2019) (98)
+* [Preprints](#preprints) (19)
+* [2019](#2019) (99)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
 ### Preprints
+
+1. Al-Dalahmah, O. et al. (2019). Single-nucleus RNA-seq identifies Huntington disease astrocyte states. **bioRxiv**. https://doi.org/10.1101/799973 📗
 
 1. Assali, E. A. et al. (2018). NCLX prevents cell death during adrenergic activation of the brown adipose tissue. **bioRxiv**. https://dx.doi.org/10.1101/464339. 📗
 
@@ -52,6 +54,9 @@ The following key indicates what, if anything, was cited in the main references 
 1. Kannan, L. et al. (2019). Gibbs Process Determines Survival and Reveals Contact-Inhibition Genes in Glioblastoma Multiforme. **bioRxiv**. https://doi.org/10.1101/608414 📗
 
 1. Kather, J. N. et al. (2019). Deep learning detects virus presence in cancer histology. **bioRxiv**. https://doi.org/10.1101/690206 📗
+
+1. Kubach, J. et al. (2019). Same same but different: a web-based deep learning application for the
+histopathologic distinction of cortical malformations. **bioRxiv**. https://doi.org/10.1101/804682 📗
 
 1. Li, A. et al (2019). Longitudinal single cell profiling of regulatory T cells identifies IL-33 as a driver of tumor immunosuppression. **bioRxiv**. https://doi.org/10.1101/512905 📗
 
@@ -91,6 +96,8 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 1. Benitz, S. et al. (2019). Ring1b-dependent epigenetic remodelling is an essential prerequisite for pancreatic carcinogenesis. **Gut**. https://doi.org/10.1136/gutjnl-2018-317208 😞
 
 1.  Binzer-Panchal, A. et al. (2019). Integrated Molecular Analysis of Undifferentiated Uterine Sarcomas Reveals Clinically Relevant Molecular Subtypes. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-18-2792 📗 
+
+1. Bolli, E. et al. (2019). Stromal-targeting radioimmunotherapy mitigates the progression of therapy-resistant tumors. **Journal of Controlled Release**. https://doi.org/10.1016/j.jconrel.2019.10.024 📗 
 
 1. Bulgarelli, J. et al. (2019). Dendritic Cell Vaccination in Metastatic Melanoma Turns "Non-T Cell Inflamed” Into “T-Cell Inflamed" Tumors. **Frontiers in Immunology**. https://doi.org/10.3389/fimmu.2019.02353 📗 
 
