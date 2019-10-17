@@ -81,9 +81,9 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Alfazema, N. et al. (2019). _Camk2n1_ Is a Negative Regulator of Blood Pressure, Left Ventricular Mass, Insulin Sensitivity, and Promotes Adiposity. **Hypertension**. https://doi.org/10.1161/HYPERTENSIONAHA.118.12409 📗
 
-1. Alvim, R. G. (2019). The potential risk of tumor progression after use of dehydrated human amnion/chorion membrane allograft in a positive margin resection model. **Therapeutic Advances in Urology**. https://doi.org/10.1177/1756287219837771 📗
+1. Alvim, R. G. et al. (2019). The potential risk of tumor progression after use of dehydrated human amnion/chorion membrane allograft in a positive margin resection model. **Therapeutic Advances in Urology**. https://doi.org/10.1177/1756287219837771 📗
 
-1. Alvim, R. G. (2019). Positron Emission Tomography/Computed Tomography with Gallium-68–labeled Prostate-specific Membrane Antigen Detects Relapse After Vascular-targeted Photodynamic Therapy in a Prostate Cancer Model. **European Urology Focus**. https://doi.org/10.1016/j.euf.2019.06.008 📗
+1. Alvim, R. G. et al. (2019). Positron Emission Tomography/Computed Tomography with Gallium-68–labeled Prostate-specific Membrane Antigen Detects Relapse After Vascular-targeted Photodynamic Therapy in a Prostate Cancer Model. **European Urology Focus**. https://doi.org/10.1016/j.euf.2019.06.008 📗
 
 1. Amaddeo, G. et al. (2019). Intra-hepatic immune changes after hepatitis c virus eradication by direct-acting antiviral therapy. **Liver International**. https://doi.org/10.1111/liv.14226 😞
 
@@ -129,9 +129,9 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Dudzinski, S. O. et al. (2019). Combination immunotherapy and radiotherapy causes an abscopal treatment response in a mouse model of castration resistant prostate cancer. **Journal for ImmunoTherapy of Cancer**. https://doi.org/10.1186/s40425-019-0704-z 📗
 
-1. Egelston, C. A. (2019). Resident memory CD8<sup>+</sup> T cells within cancer islands mediate survival in breast cancer patients. **JCI Insight**. https://doi.org/10.1172/jci.insight.130000 📗
+1. Egelston, C. A. et al. (2019). Resident memory CD8<sup>+</sup> T cells within cancer islands mediate survival in breast cancer patients. **JCI Insight**. https://doi.org/10.1172/jci.insight.130000 📗
 
-1. Elmasry, M. (2019). RBP7 is a clinically prognostic biomarker and linked to tumor invasion and EMT in colon cancer. **Journal of Cancer**. https://doi.org/10.7150/jca.35180 📗
+1. Elmasry, M. et al. (2019). RBP7 is a clinically prognostic biomarker and linked to tumor invasion and EMT in colon cancer. **Journal of Cancer**. https://doi.org/10.7150/jca.35180 📗
 
 1. Evans, R. et al. (2019). Integrin-Mediated Macrophage Adhesion Promotes Lymphovascular Dissemination in Breast Cancer. **Cell Reports.** https://doi.org/10.1016/j.celrep.2019.04.076 😞
 
@@ -161,13 +161,13 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Hollis, R. et al. (2019). Clinical and molecular characterization of ovarian carcinoma displaying isolated lymph node relapse. **American Journal of Obstetrics & Gynecology**. https://doi.org/10.1016/j.ajog.2019.04.035 📗
 
-1. Ibrahim, A. G. E. (2019). Augmenting canonical Wnt signalling in therapeutically inert cells converts them into therapeutically potent exosome factories. **Nature Biomedical Engineering**. https://doi.org/10.1038/s41551-019-0448-6 😞
+1. Ibrahim, A. G. E. et al. (2019). Augmenting canonical Wnt signalling in therapeutically inert cells converts them into therapeutically potent exosome factories. **Nature Biomedical Engineering**. https://doi.org/10.1038/s41551-019-0448-6 😞
 
 1. Jäkel, S. et al. (2019). Altered human oligodendrocyte heterogeneity in multiple sclerosis.  **Nature**. https://doi.org/10.1038/s41586-019-0903-2 📗
 
-1. Joyeux, L. (2019). Validation of the Fetal Lamb Model of Spina Bifida. **Scientific Reports**. https://doi.org/10.1038/s41598-019-45819-3 📗
+1. Joyeux, L. et al. (2019). Validation of the Fetal Lamb Model of Spina Bifida. **Scientific Reports**. https://doi.org/10.1038/s41598-019-45819-3 📗
 
-1. Jyotsana1, N. (2019). Minimal dosing of leukocyte targeting TRAIL decreases triple-negative breast cancer metastasis following tumor resection. **Science Advances**. https://doi.org/10.1126/sciadv.aaw4197 😞
+1. Jyotsana, N. (2019). Minimal dosing of leukocyte targeting TRAIL decreases triple-negative breast cancer metastasis following tumor resection. **Science Advances**. https://doi.org/10.1126/sciadv.aaw4197 😞
 
 1. Kather, J. et al. (2019). CD163+ immune cell infiltrates and presence of CD54+ microvessels are prognostic markers for patients with embryonal rhabdomyosarcoma. **Scientific Reports**. https://doi.org/10.1038/s41598-019-45551-y 📗
 
@@ -233,7 +233,7 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Sanghvi, A. B. et al. (2019). Performance of an artificial intelligence algorithm for reporting urine cytopathology. **Cancer Cytopathology**. https://doi.org/10.1002/cncy.22176 📗
 
-1. Sarr, A. et. al. (2019). Genome-scale CRISPR/Cas9 screen determines factors modulating sensitivity to ProTide NUC-1031. **Scientific Reports**. https://doi.org/10.1038/s41598-019-44089-3 📗
+1. Sarr, A. et al. (2019). Genome-scale CRISPR/Cas9 screen determines factors modulating sensitivity to ProTide NUC-1031. **Scientific Reports**. https://doi.org/10.1038/s41598-019-44089-3 📗
 
 1. Santiago, I. et al. (2019). Susceptibility perturbation MRI (SPI) maps tumor infiltration into mesorectal lymph nodes. **Cancer Research**.  https://doi.org/10.1158/0008-5472.CAN-18-3682 😞
 
@@ -341,7 +341,7 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Lee, S. C. W. et al. (2018). Synthetic Lethal and Convergent Biological Effects of Cancer-Associated Spliceosomal Gene Mutations. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2018.07.003 😞
 
-1. Liu, B. at al. (2018). PD-1/PD-L1 expression in a series of intracranial germinoma and its association with Foxp3+ and CD8+ infiltrating lymphocytes. **PLOS ONE**. http://doi.org/10.1371/journal.pone.0194594 📗 
+1. Liu, B. et al. (2018). PD-1/PD-L1 expression in a series of intracranial germinoma and its association with Foxp3+ and CD8+ infiltrating lymphocytes. **PLOS ONE**. http://doi.org/10.1371/journal.pone.0194594 📗 
 
 1. Loughrey, M. B. et al. (2018). Validation of the systematic scoring of immunohistochemically-stained tumour tissue microarrays using QuPath digital image analysis. **Histopathology**. http://doi.org/10.1111/his.13516 📗 
 
@@ -349,11 +349,11 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Medfai, H. et al. (2018). Human Peroxidasin 1 Promotes Angiogenesis through ERK1/2, Akt and FAK Pathways. **Cardiovascular Research** https://doi.org/10.1093/cvr/cvy179 😞
 
-1. Momcilovic, M. at al. (2018). The GSK3 Signaling Axis Regulates Adaptive Glutamine Metabolism in Lung Squamous Cell Carcinoma. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2018.04.002 📗 
+1. Momcilovic, M. et al. (2018). The GSK3 Signaling Axis Regulates Adaptive Glutamine Metabolism in Lung Squamous Cell Carcinoma. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2018.04.002 📗 
 
 1. Näpänkangas, J. et al. (2018). Increased mesenchymal podoplanin expression is associated with calcification in aortic valves. **Cardiovascular Pathology**. https://doi.org/10.1016/j.carpath.2018.11.006 📙 
 
-1. Prall, F., & Hühns, M. (2018). Quantitative evaluation of TP53 immunohistochemistry to predict gene mutations: lessons learnt from a series of colorectal carcinomas. **Human Pathology**. https://doi.org/10.1016/j.humpath.2018.10.012 📗 
+1. Prall, F. & Hühns, M. (2018). Quantitative evaluation of TP53 immunohistochemistry to predict gene mutations: lessons learnt from a series of colorectal carcinomas. **Human Pathology**. https://doi.org/10.1016/j.humpath.2018.10.012 📗 
 
 1. Seyed Jafari, S. M. et al. (2018). Correlation of Vascular Endothelial Growth Factor subtypes and their receptors with melanoma progression: A next-generation Tissue Microarray (ngTMA) automated analysis. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0207019 😞
 
@@ -367,9 +367,9 @@ transcriptomics. **bioRxiv**. http://dx.doi.org/10.1101/766113 📗
 
 1. Vesterinen, T. et al. (2018). Clinicopathological indicators of survival among patients with pulmonary carcinoid tumor. **Acta Oncologica**. http://doi.org/10.1080/0284186X.2018.1441543 📗 
 
-1. Wang, J. at al. (2018). Lysosomal acid lipase promotes cholesterol ester metabolism and drives clear cell renal cell carcinoma progression. **Cell Proliferation**. http://doi.org/10.1111/cpr.12452 😞
+1. Wang, J. et al. (2018). Lysosomal acid lipase promotes cholesterol ester metabolism and drives clear cell renal cell carcinoma progression. **Cell Proliferation**. http://doi.org/10.1111/cpr.12452 😞
 
-1. Warren, S. C. (2018). Removing physiological motion from intravital and clinical functional imaging data. **eLife**. http://doi.org/10.7554/eLife.35800 📗 
+1. Warren, S. C. et al. (2018). Removing physiological motion from intravital and clinical functional imaging data. **eLife**. http://doi.org/10.7554/eLife.35800 📗 
 
 1. Zarella, M., & Feldscher, A. (2018). Laboratory computer performance in a digital pathology environment: Outcomes from a single institution. **Journal of Pathology Informatics**. https://doi.org/10.4103/jpi.jpi_47_18 📗 
 
