@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [Preprints](#preprints) (21)
+* [Preprints](#preprints) (22)
 * [2019](#2019) (104)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -50,6 +50,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Chung, K. M. et al. (2019). Endocrine-exocrine signaling drives obesity-associated pancreatic ductal adenocarcinoma. **bioRxiv**. https://dx.doi.org/10.1101/663583 😞
 
 1. Dunbar, K. et al. (2019> Aspirin-mediated DKK-1 increase rescues Wnt-driven stem-like phenotype in human intestinal organoids. **bioRxiv.** https://doi.org/10.1101/809517 📗
+
+1. Herrspiegel, C. et al. (2019). Digital nuclear morphometry correlates to BAP-1 expression, gene expression class and metastasis-free survival in uveal melanoma. **medRxiv**. https://doi.org/10.1101/19010215 📗
 
 1. Holohan, D. R. et al. (2019). Thymically-derived Foxp3+ regulatory T cells are the primary regulators of type 1 diabetes in the non-obese diabetic mouse model. **bioRxiv**. https://doi.org/10.1101/644229 📗
 
