@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (22)
-* [2019](#2019) (104)
+* [2019](#2019) (105)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -280,6 +280,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 1. Welz, P-S. et al. (2019). BMAL1-Driven Tissue Clocks Respond Independently to Light to Maintain Homeostasis. **Cell**. https://doi.org/10.1016/j.cell.2019.05.009 📗
 
 1. Williams, L. et al. (2019). N-acetylcysteine resolves placental inflammatory-vasculopathic changes in mice consuming a high fat diet. **American Journal of Pathology**. https://doi.org/10.1016/j.ajpath.2019.07.010 😞
+
+1. Wu, E. K. et al. (2019). TNF-Induced Interstitial Lung Disease in a Murine Arthritis Model: Accumulation of Activated Monocytes, Conventional Dendritic Cells, and CD21+/CD23− B Cell Follicles Is Prevented with Anti-TNF Therapy. **Journal of Immunology**. https://doi.org/10.4049/jimmunol.1900473 😞
 
 1. Wu, R-C. et al. (2019). Identification of the PTEN-ARID4B-PI3K pathway reveals the dependency on ARID4B by PTEN-deficient prostate cancer. **Nature Communications**. https://doi.org/10.1038/s41467-019-12184-8 📗
 
