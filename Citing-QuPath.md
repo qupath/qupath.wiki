@@ -26,12 +26,14 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [Preprints](#preprints) (19)
-* [2019](#2019) (99)
+* [Preprints](#preprints) (21)
+* [2019](#2019) (104)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
 ### Preprints
+
+1. Alame, M. et al. (2019). The molecular landscape and microenvironment of salivary duct carcinoma reveal new therapeutic opportunities. **bioRxiv**. https://doi.org/10.1101/810028 📗
 
 1. Al-Dalahmah, O. et al. (2019). Single-nucleus RNA-seq identifies Huntington disease astrocyte states. **bioRxiv**. https://doi.org/10.1101/799973 📗
 
@@ -46,6 +48,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Chung, K. M. et al. (2019). Microenvironmental adaptations drive obesity-associated pancreatic cancer. **bioRxiv**. https://doi.org/10.1101/663583 😞
 
 1. Chung, K. M. et al. (2019). Endocrine-exocrine signaling drives obesity-associated pancreatic ductal adenocarcinoma. **bioRxiv**. https://dx.doi.org/10.1101/663583 😞
+
+1. Dunbar, K. et al. (2019> Aspirin-mediated DKK-1 increase rescues Wnt-driven stem-like phenotype in human intestinal organoids. **bioRxiv.** https://doi.org/10.1101/809517 📗
 
 1. Holohan, D. R. et al. (2019). Thymically-derived Foxp3+ regulatory T cells are the primary regulators of type 1 diabetes in the non-obese diabetic mouse model. **bioRxiv**. https://doi.org/10.1101/644229 📗
 
@@ -86,6 +90,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 1. Amaddeo, G. et al. (2019). Intra-hepatic immune changes after hepatitis c virus eradication by direct-acting antiviral therapy. **Liver International**. https://doi.org/10.1111/liv.14226 😞
 
 1. Atif, S. M. et al. (2019). Protective role of B cells in sterile particulate-induced lung injury. **JCI Insight**. https://doi.org/10.1172/jci.insight.125494 📗
+
+1. Balli, M. et al. (2019). Autologous micrograft accelerates endogenous wound healing response through ERK-induced cell migration. **Cell Death & Differentiation**. https://doi.org/10.1038/s41418-019-0433-3 📗
 
 1. Bartolomé-Casado, R. et al. (2019). Resident memory CD8 T cells persist for years in human small intestine. **Journal of Experimental Medicine**. https://doi.org/10.1084/jem.20190414 📗
 
@@ -163,6 +169,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 
 1. Jäkel, S. et al. (2019). Altered human oligodendrocyte heterogeneity in multiple sclerosis.  **Nature**. https://doi.org/10.1038/s41586-019-0903-2 📗
 
+1. Jung, M. et al. (2019). Prognostic Implication of pAMPK Immunohistochemical Staining by Subcellular Location and Its Association with SMAD Protein Expression in Clear Cell Renal Cell Carcinoma. **Cancers**. https://doi.org/10.3390/cancers11101602 📗
+
 1. Joyeux, L. et al. (2019). Validation of the Fetal Lamb Model of Spina Bifida. **Scientific Reports**. https://doi.org/10.1038/s41598-019-45819-3 📗
 
 1. Jyotsana, N. (2019). Minimal dosing of leukocyte targeting TRAIL decreases triple-negative breast cancer metastasis following tumor resection. **Science Advances**. https://doi.org/10.1126/sciadv.aaw4197 😞
@@ -170,6 +178,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 1. Kather, J. et al. (2019). CD163+ immune cell infiltrates and presence of CD54+ microvessels are prognostic markers for patients with embryonal rhabdomyosarcoma. **Scientific Reports**. https://doi.org/10.1038/s41598-019-45551-y 📗
 
 1. Klein, S. et al. (2019). Immune-phenotyping of pleomorphic dermal sarcomas suggests this entity as a potential candidate for immunotherapy. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-019-02339-3 📗
+
+1. Kulkarni, P. M. et al. (2019). Deep learning based on standard H&E images of primary melanoma tumors identifies patients at risk for visceral recurrence and death. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-19-1495 📗
 
 1. Lebdai, S. et al. (2019). Potentiating vascular-targeted photodynamic therapy through CSF-1R modulation of myeloid cells in a preclinical model of prostate cancer. **OncoImmunology**. https://doi.org/10.1080/2162402X.2019.1581528 😞
 
@@ -190,6 +200,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 1. Milan, M. et al. (2019). FOXA2 controls the cis‐regulatory networks of pancreatic cancer cells in a differentiation grade‐specific manner. **The EMBO Journal**. https://doi.org/10.15252/embj.2019102161 😞
 
 1. Misra, S. et al. (2019). Ex vivo organotypic culture system of precision-cut slices of human pancreatic ductal adenocarcinoma.  **Scientific Reports**. https://doi.org/10.1038/s41598-019-38603-w 📗
+
+1. Momcilovic, M. et al. (2019). In vivo imaging of mitochondrial membrane potential in non-small-cell lung cancer. **Nature**. https://doi.org/10.1038/s41586-019-1715-0 😞
 
 1. Morra, F. et al. (2019). CCDC6 and USP7 expression levels suggest novel treatment options in high-grade urothelial bladder cancer.  **Journal of Experimental & Clinical Cancer Research**. https://doi.org/10.1186/s13046-019-1087-1 😞
 
@@ -240,6 +252,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 1. Schürch, C. M. et al. (2019). Targeting CD47 in anaplastic thyroid carcinoma enhances tumor phagocytosis by macrophages and is a promising therapeutic strategy. **Thyroid**. https://doi.org/10.1089/thy.2018.0555 😞
 
 1. See, T. R. et al. (2019). BAP1 Immunoreactivity Correlates with Gene Expression Class in Uveal Melanoma. **Ocular Oncology and Pathology**. https://doi.org/10.1159/000502550 😞
+
+1. Sellmyer, M. A. et al. (2019). Imaging CAR T Cell Trafficking with eDFHR as a PET Reporter Gene. **Molecular Therapy**. https://doi.org/10.1016/j.ymthe.2019.10.007 😞
 
 1. Sha, L. et al. (2019). Multi-field-of-view deep learning model predicts nonsmall cell lung cancer programmed death-ligand 1 status from whole-slide hematoxylin and eosin images. **Journal of Pathology Informatics**. https://doi.org/10.4103/jpi.jpi_24_19 📗
 
