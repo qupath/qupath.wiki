@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (24)
-* [2019](#2019) (120)
+* [2019](#2019) (122)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -150,6 +150,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 1. Evans, R. et al. (2019). Integrin-Mediated Macrophage Adhesion Promotes Lymphovascular Dissemination in Breast Cancer. **Cell Reports.** https://doi.org/10.1016/j.celrep.2019.04.076 😞
 
 1. Ferré, E. M. N. et al. (2019). Lymphocyte-driven regional immunopathology in pneumonitis caused by impaired central immune tolerance. **Science Translational Medicine**. https://doi.org/10.1126/scitranslmed.aav5597 📗
+
+1. Germann, M. et al. (2019). Neutrophils suppress tumor‐infiltrating T cells in colon cancer via matrix metalloproteinase‐mediated activation of TGFβ. **EMBO Molecular Medicine**. https://doi.org/10.15252/emmm.201910681 📗
 
 1. Giannini, L. A. A. et al. (2019). Empiric Methods to Account for Pre-analytical Variability in Digital Histopathology in Frontotemporal Lobar Degeneration. **Frontiers in Neuroscience**. https://doi.org/10.3389/fnins.2019.00682 📗
 
@@ -288,6 +290,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 1. Suarez-Carmona, M. et al. (2019). CCR5 status and metastatic progression in colorectal cancer. **OncoImmunology**. https://doi.org/10.1080/2162402X.2019.1626193 📗
 
 1. Sudoyo, A. W. et al. (2019). Increased CD8 Tumor Infiltrating Lymphocytes in Colorectal Cancer Microenvironment Supports an Adaptive Immune Resistance Mechanism of PD-L1 Expression. **Asian Pacific Journal of Cancer Prevention**. 10.31557/APJCP.2019.20.11.3421 📗
+
+1. Tam, O. H. et al. (2019). Postmortem Cortex Samples Identify Distinct Molecular Subtypes of ALS: Retrotransposon Activation, Oxidative Stress, and Activated Glia. **Cell Reports**. https://doi.org/10.1016/j.celrep.2019.09.066 📗
 
 1. Van der Merwe, J. et al. (2019). Early neuropathological and neurobehavioral consequences of preterm birth in a rabbit model. **Scientific Reports**. https://doi.org/10.1038/s41598-019-39922-8 📗
 
