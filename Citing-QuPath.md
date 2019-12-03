@@ -26,8 +26,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [Preprints](#preprints) (22)
-* [2019](#2019) (113)
+* [Preprints](#preprints) (24)
+* [2019](#2019) (120)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -57,9 +57,13 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Jones, M. et al. (2019). Multimodal Fusion of Lipid MALDI IMS with a Transgenic Fluorophore. **chemRxiv**. https://doi.org/10.26434/chemrxiv.9853856.v1 📗
 
+1. Kandru, R. et al. (2019). The Pipeline for Digital Analysis of IHC Images from NSCLC Xenograft Tissues. **bioRxiv**. https://doi.org/10.1101/826545 😞
+
 1. Kannan, L. et al. (2019). Gibbs Process Determines Survival and Reveals Contact-Inhibition Genes in Glioblastoma Multiforme. **bioRxiv**. https://doi.org/10.1101/608414 📗
 
 1. Kather, J. N. et al. (2019). Deep learning detects virus presence in cancer histology. **bioRxiv**. https://doi.org/10.1101/690206 📗
+
+1. Kather, J. N. et al. (2019). Pan-cancer image-based detection of clinically actionable genetic alterations. **bioRxiv**. https://doi.org/10.1101/833756 📗
 
 1. Kubach, J. et al. (2019). Same same but different: a web-based deep learning application for the
 histopathologic distinction of cortical malformations. **bioRxiv**. https://doi.org/10.1101/804682 📗
@@ -131,6 +135,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 
 1. del-Pozo, J. et al. (2019). Role of ectodysplasin signalling in middle ear and nasal pathology in rat and mouse models of hypohidrotic ectodermal dysplasia. **Disease Models & Mechanisms**. https://doi.org/10.1242/dmm.037804 📗
 
+1. Delvaeye, T. et al. (2019). Blocking connexin43 hemichannels protects mice against tumour necrosis factor-induced inflammatory shock. **Scientific Reports**. https://doi.org/10.1038/s41598-019-52900-4 😞
+
 1. Demontoux, L. et al. (2019). Hypotonic stress enhances colon cancer cell death induced by platinum derivatives and immunologically improves anti-tumor efficacy of intraperitoneal chemotherapy. **International Journal of Cancer**. https://doi.org/10.1002/ijc.32590 😞
 
 1. DiStasio, M. et al. (2019). T‐lymphocytes and Cytotoxic Astrocyte Blebs Correlate Across Autism Brains. **Annals of Neurology**. https://doi.org/10.1002/ana.25610 📗
@@ -159,11 +165,15 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 
 1. Hamaidia, M. et al. (2019). Inhibition of EZH2 methyltransferase decreases immunoediting of mesothelioma cells by autologous macrophages through a PD-1–dependent mechanism. **JCI Insight**. https://doi.org/10.1172/jci.insight.128474 📗
 
+1. Hamy, A-S. et al. (2019). Comedications influence immune infiltration and pathological response to neoadjuvant chemotherapy in breast cancer. **OncoImmunology**. https://doi.org/10.1080/2162402X.2019.1677427 📗
+
 1. Hannen, R. et al. (2019). Comparative Transcriptomic Analysis of Temozolomide Resistant Primary GBM Stem-Like Cells and Recurrent GBM Identifies Up-Regulation of the Carbonic Anhydrase CA2 Gene as Resistance Factor. **Cancers**. https://doi.org/10.3390/cancers11070921 📗
 
 1. Hänninen, U. A. et al. (2019). Exome and immune cell score analyses reveal great variation within synchronous primary colorectal cancers. **British Journal of Cancer**. https://doi.org/10.1038/s41416-019-0427-4 📗
 
 1. Haragan, A. et al. (2019). Heterogeneity of PD-L1 expression in non-small cell lung cancer: Implications for specimen sampling in predicting treatment response. **Lung Cancer**. https://doi.org/10.1016/j.lungcan.2019.06.005 📗
+
+1. Heichler, C. et al. (2019). STAT3 activation through IL-6/IL-11 in cancer-associated fibroblasts promotes colorectal tumour development and correlates with poor prognosis. **Gut**. http://dx.doi.org/10.1136/gutjnl-2019-319200 😞
 
 1. Hejbøl, E. K. et al. (2019). Marker Expression of Interstitial Cells in Human Skeletal Muscle: An Immunohistochemical Study. **Journal of Histochemistry & Cytochemistry**. https://doi.org/10.1369/0022155419871033 📗
 
@@ -182,6 +192,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 1. Kather, J. et al. (2019). CD163+ immune cell infiltrates and presence of CD54+ microvessels are prognostic markers for patients with embryonal rhabdomyosarcoma. **Scientific Reports**. https://doi.org/10.1038/s41598-019-45551-y 📗
 
 1. Kiechle, M. et al. (2019). In Vivo Protein Complementation Demonstrates Presynaptic α-Synuclein Oligomerization and Age-Dependent Accumulation of 8–16-mer Oligomer Species. **Cell Reports**. https://doi.org/10.1016/j.celrep.2019.10.089 📗
+
+1. Kim, Y. et al. (2019). Combination of L1 methylation and tumor-infiltrating lymphocytes as prognostic marker in advanced gastric cancer. **Gastric Cancer**. https://doi.org/10.1007/s10120-019-01025-8 📗
 
 1. Klein, S. et al. (2019). Immune-phenotyping of pleomorphic dermal sarcomas suggests this entity as a potential candidate for immunotherapy. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-019-02339-3 📗
 
@@ -275,6 +287,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 
 1. Suarez-Carmona, M. et al. (2019). CCR5 status and metastatic progression in colorectal cancer. **OncoImmunology**. https://doi.org/10.1080/2162402X.2019.1626193 📗
 
+1. Sudoyo, A. W. et al. (2019). Increased CD8 Tumor Infiltrating Lymphocytes in Colorectal Cancer Microenvironment Supports an Adaptive Immune Resistance Mechanism of PD-L1 Expression. **Asian Pacific Journal of Cancer Prevention**. 10.31557/APJCP.2019.20.11.3421 📗
+
 1. Van der Merwe, J. et al. (2019). Early neuropathological and neurobehavioral consequences of preterm birth in a rabbit model. **Scientific Reports**. https://doi.org/10.1038/s41598-019-39922-8 📗
 
 1. Van der Veeken, L. et al. (2019). Maternal surgery during pregnancy has a transient adverse effect on the developing fetal rabbit brain. **American Journal of Obstetrics and Gynecology**. https://doi.org/10.1016/j.ajog.2019.07.029 📗
@@ -288,6 +302,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 1. Vennin, C. et al. (2019). CAF hierarchy driven by pancreatic cancer cell p53-status creates a pro-metastatic and chemoresistant environment via perlecan. **Nature Communications**. https://doi.org/10.1038/s41467-019-10968-6 😞
 
 1. Vesterinen, T. et al. (2019). PD-1 and PD-L1 expression in pulmonary carcinoid tumors and their association to tumor spread. **Endocrine Connections**. https://doi.org/10.1530/EC-19-0308 📗
+
+1. Vuono, R. et al. (2019). Association Between Toll‐Like Receptor 4 (TLR4) and Triggering Receptor Expressed on Myeloid Cells 2 (TREM2) Genetic Variants and Clinical Progression of Huntington's Disease. **Movement Disorders**. https://doi.org/10.1002/mds.27911 📗
 
 1. Welz, P-S. et al. (2019). BMAL1-Driven Tissue Clocks Respond Independently to Light to Maintain Homeostasis. **Cell**. https://doi.org/10.1016/j.cell.2019.05.009 📗
 
@@ -304,6 +320,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 1. Yoo, S-Y. et al. (2019). Clinicopathological Characterization and Prognostic Implication of SMAD4 Expression in Colorectal Carcinoma. **Journal of Pathology and Translational Medicine**. https://doi.org/10.4132/jptm.2019.06.07 📗
 
 1. Yoo, S-Y. et al. (2019). Whole-slide image analysis reveals quantitative landscape of tumor-immune microenvironment in colorectal cancers. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-19-1159 📗
+
+1. Zhang, X-J. et al. (2019). Angiocrine Hgf signaling controls physiologic organ and body size and dynamic hepatocyte proliferation to prevent liver damage during regeneration. **The American Journal of Pathology**. https://doi.org/10.1016/j.ajpath.2019.10.009 📗
 
 1. Zhang, Y. et al. (2019). Mutant IDH sensitizes gliomas to endoplasmic reticulum stress and triggers apoptosis via microRNA183-mediated inhibition of Semaphorin 3E. **Cancer Research**. https://doi.org/10.1158/0008-5472.CAN-19-0054 📗
 
