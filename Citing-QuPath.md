@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (22)
-* [2019](#2019) (105)
+* [2019](#2019) (113)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -82,6 +82,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 [Top](#contents)
 
 ### 2019
+
+1. Acs, B. et al. (2019). An open source automated tumor infiltrating lymphocyte algorithm for prognosis in melanoma. **Nature Communications**. https://10.1038/s41467-019-13043-2 📗
 
 1. Ahtiainen, M. et al. (2019). Combined prognostic value of CD274 (PD-L1)/PDCDI (PD-1) expression and immune cell infiltration in colorectal cancer as per mismatch repair status. **Modern Pathology**. https://doi.org/10.1038/s41379-019-0219-7 📗
 
@@ -179,6 +181,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 
 1. Kather, J. et al. (2019). CD163+ immune cell infiltrates and presence of CD54+ microvessels are prognostic markers for patients with embryonal rhabdomyosarcoma. **Scientific Reports**. https://doi.org/10.1038/s41598-019-45551-y 📗
 
+1. Kiechle, M. et al. (2019). In Vivo Protein Complementation Demonstrates Presynaptic α-Synuclein Oligomerization and Age-Dependent Accumulation of 8–16-mer Oligomer Species. **Cell Reports**. https://doi.org/10.1016/j.celrep.2019.10.089 📗
+
 1. Klein, S. et al. (2019). Immune-phenotyping of pleomorphic dermal sarcomas suggests this entity as a potential candidate for immunotherapy. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-019-02339-3 📗
 
 1. Kulkarni, P. M. et al. (2019). Deep learning based on standard H&E images of primary melanoma tumors identifies patients at risk for visceral recurrence and death. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-19-1495 📗
@@ -241,9 +245,13 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 
 1. Rafei-Shamsabad, D. et al. (2019). Successful combination therapy of systemic checkpoint inhibitors and intralesional interleukin-2 in patients with metastatic melanoma with primary therapeutic resistance to checkpoint inhibitors alone. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-019-02377-x 📗
 
+1. Reichling, C. et al. (2019). Artificial intelligence-guided tissue analysis combined with immune infiltrate assessment predicts stage III colon cancer outcomes in PETACC08 study. **Gut**. https://dx.doi.org/10.1136/gutjnl-2019-319292 📗
+
 1. Reiter, F. P. et al. (2019). Antifibrotic effects of hypocalcemic vitamin D analogs in murine and human hepatic stellate cells and in the CCl4 mouse model. **Laboratory Investigation**. https://doi.org/10.1038/s41374-019-0310-1 😞
 
 1. Riva, M. et al. (2019). CT-2A neurospheres-derived high-grade glioma in mice: a new model to address tumor stem cells and immunosuppression. **Biology Open**. https://doi.org/10.1242/bio.044552 📗
+
+1. Rowe, C. W. et al. (2019). The Precursor for Nerve Growth Factor (proNGF) in Thyroid Cancer Lymph Node Metastases: Correlation with Primary Tumour and Pathological Variables. **International Journal of Molecular Sciences**. https://doi.org/10.3390/ijms20235924 📗
 
 1. Sanghvi, A. B. et al. (2019). Performance of an artificial intelligence algorithm for reporting urine cytopathology. **Cancer Cytopathology**. https://doi.org/10.1002/cncy.22176 📗
 
@@ -263,11 +271,15 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 
 1. Stålhammar, G. et al. (2019). Digital Image Analysis of BAP-1 Accurately Predicts Uveal Melanoma Metastasis. **Translational Vision Science & Technology .** https://doi.org/10.1167/tvst.8.3.11 📗
 
+1. Steinmann, S. et al. (2019). DAPK1 loss triggers tumor invasion in colorectal tumor cells. **Cell Death & Disease**. https://doi.org/10.1038/s41419-019-2122-z 😞
+
 1. Suarez-Carmona, M. et al. (2019). CCR5 status and metastatic progression in colorectal cancer. **OncoImmunology**. https://doi.org/10.1080/2162402X.2019.1626193 📗
 
 1. Van der Merwe, J. et al. (2019). Early neuropathological and neurobehavioral consequences of preterm birth in a rabbit model. **Scientific Reports**. https://doi.org/10.1038/s41598-019-39922-8 📗
 
 1. Van der Veeken, L. et al. (2019). Maternal surgery during pregnancy has a transient adverse effect on the developing fetal rabbit brain. **American Journal of Obstetrics and Gynecology**. https://doi.org/10.1016/j.ajog.2019.07.029 📗
+
+1. Varricchio, C. et al. (2019). The ying and yang of idebenone: Not too little, not too much – cell death in NQO1 deficient cells and the mouse retina. **Free Radical Biology and Medicine**. https://doi.org/10.1016/j.freeradbiomed.2019.11.030 📗
 
 1. Vassileva, V. et al. (2019). Evaluation of apoptosis imaging biomarkers in a genetic model of cell death. **EJNMMI Research**. https://doi.org/10.1186/s13550-019-0487-8 📗
 
@@ -285,9 +297,13 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 
 1. Wu, R-C. et al. (2019). Identification of the PTEN-ARID4B-PI3K pathway reveals the dependency on ARID4B by PTEN-deficient prostate cancer. **Nature Communications**. https://doi.org/10.1038/s41467-019-12184-8 📗
 
+1. Xia, R. et al. (2019). Diagnosis of Liver Neoplasms by Computational and Statistical Image Analysis. **Gastroenterology Research**. https://doi.org/10.14740/gr1210 📗
+
 1. Yao, J. et al. (2019). Metabolic characterization of human IDH mutant and wild type gliomas using simultaneous pH- and oxygen-sensitive molecular MRI. **Neuro-Oncology**. https://doi.org/10.1093/neuonc/noz078 📗
 
-1. Yoo, S-Y. et al. (2010). Clinicopathological Characterization and Prognostic Implication of SMAD4 Expression in Colorectal Carcinoma. **Journal of Pathology and Translational Medicine**. https://doi.org/10.4132/jptm.2019.06.07 📗
+1. Yoo, S-Y. et al. (2019). Clinicopathological Characterization and Prognostic Implication of SMAD4 Expression in Colorectal Carcinoma. **Journal of Pathology and Translational Medicine**. https://doi.org/10.4132/jptm.2019.06.07 📗
+
+1. Yoo, S-Y. et al. (2019). Whole-slide image analysis reveals quantitative landscape of tumor-immune microenvironment in colorectal cancers. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-19-1159 📗
 
 1. Zhang, Y. et al. (2019). Mutant IDH sensitizes gliomas to endoplasmic reticulum stress and triggers apoptosis via microRNA183-mediated inhibition of Semaphorin 3E. **Cancer Research**. https://doi.org/10.1158/0008-5472.CAN-19-0054 📗
 
