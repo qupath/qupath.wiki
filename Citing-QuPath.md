@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (24)
-* [2019](#2019) (122)
+* [2019](#2019) (123)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -202,6 +202,9 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 1. Kulkarni, P. M. et al. (2019). Deep learning based on standard H&E images of primary melanoma tumors identifies patients at risk for visceral recurrence and death. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-19-1495 📗
 
 1. Lebdai, S. et al. (2019). Potentiating vascular-targeted photodynamic therapy through CSF-1R modulation of myeloid cells in a preclinical model of prostate cancer. **OncoImmunology**. https://doi.org/10.1080/2162402X.2019.1581528 😞
+
+1. Li, A. et al. (2019). IL-33 Signaling Alters Regulatory T Cell Diversity in
+Support of Tumor Development. **Cell Reports**. https://doi.org/10.1016/j.celrep.2019.10.120 📗
 
 1. Liu, M. et al. (2019). Discrimination of cervical cancer cells via cognition-based features. **Journal of Innovative Optical Health Sciences**. https://doi.org/10.1142/S1793545820500017 📗
 
