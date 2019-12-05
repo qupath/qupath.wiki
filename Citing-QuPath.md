@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (24)
-* [2019](#2019) (123)
+* [2019](#2019) (126)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -107,6 +107,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 
 1. Benitz, S. et al. (2019). Ring1b-dependent epigenetic remodelling is an essential prerequisite for pancreatic carcinogenesis. **Gut**. https://doi.org/10.1136/gutjnl-2018-317208 😞
 
+1. Bhumika, S. et al. (2019). A Late Critical Period for Frequency Modulated Sweeps in the Mouse Auditory System. **Cerebral Cortex**. https://doi.org/10.1093/cercor/bhz262 😞
+
 1.  Binzer-Panchal, A. et al. (2019). Integrated Molecular Analysis of Undifferentiated Uterine Sarcomas Reveals Clinically Relevant Molecular Subtypes. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-18-2792 📗 
 
 1. Bolli, E. et al. (2019). Stromal-targeting radioimmunotherapy mitigates the progression of therapy-resistant tumors. **Journal of Controlled Release**. https://doi.org/10.1016/j.jconrel.2019.10.024 📗 
@@ -116,6 +118,8 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 1. Buschmann, J. et al. (2019). Hybrid nanocomposite as a chest wall graft with improved integration by adipose-derived stem cells. **Scientific Reports**. https://doi.org/10.1038/s41598-019-47441-9 😞
 
 1. Cai, H. et al. (2019). Cowpea Mosaic Virus Immunotherapy Combined with Cyclophosphamide Reduces Breast Cancer Tumor Burden and Inhibits Lung Metastasis. **Advanced Science**. https://doi.org/10.1002/advs.201802281 📗
+
+1. Carter, R. et al. (2019). Exploring the potential of BH3 mimetic therapy in squamous cell carcinoma of the head and neck. **Cell Death & Disease**. https://doi.org/10.1038/s41419-019-2150-8 📗
 
 1. Cengiz, I. F. et al. (2019). Suturable regenerated silk fibroin scaffold reinforced with 3D-printed polycaprolactone mesh: biomechanical performance and subcutaneous implantation. **Journal of Materials Science: Materials in Medicine**. https://doi.org/10.1007/s10856-019-6265-3 📗
 
@@ -175,7 +179,7 @@ transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
 
 1. Haragan, A. et al. (2019). Heterogeneity of PD-L1 expression in non-small cell lung cancer: Implications for specimen sampling in predicting treatment response. **Lung Cancer**. https://doi.org/10.1016/j.lungcan.2019.06.005 📗
 
-1. Heichler, C. et al. (2019). STAT3 activation through IL-6/IL-11 in cancer-associated fibroblasts promotes colorectal tumour development and correlates with poor prognosis. **Gut**. http://dx.doi.org/10.1136/gutjnl-2019-319200 😞
+1. Heichler, C. et al. (2019). STAT3 activation through IL-6/IL-11 in cancer-associated fibroblasts promotes colorectal tumour development and correlates with poor prognosis. **Gut**. https://dx.doi.org/10.1136/gutjnl-2019-319200 😞
 
 1. Hejbøl, E. K. et al. (2019). Marker Expression of Interstitial Cells in Human Skeletal Muscle: An Immunohistochemical Study. **Journal of Histochemistry & Cytochemistry**. https://doi.org/10.1369/0022155419871033 📗
 
@@ -261,6 +265,8 @@ Support of Tumor Development. **Cell Reports**. https://doi.org/10.1016/j.celrep
 1. Prawira, A. et al. (2019). Assessment of _PARP4_ as a candidate breast cancer susceptibility gene. **Breast Cancer Research and Treatment**. https://doi.org/10.1007/s10549-019-05286-w 📗
 
 1. Rafei-Shamsabad, D. et al. (2019). Successful combination therapy of systemic checkpoint inhibitors and intralesional interleukin-2 in patients with metastatic melanoma with primary therapeutic resistance to checkpoint inhibitors alone. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-019-02377-x 📗
+
+1. Rajendran, S. et al. (2019). IL-6 is present in beta and alpha cells in human pancreatic islets: Expression is reduced in subjects with type 1 diabetes. **Clinical Immunology**. https://doi.org/10.1016/j.clim.2019.108320 📗
 
 1. Reichling, C. et al. (2019). Artificial intelligence-guided tissue analysis combined with immune infiltrate assessment predicts stage III colon cancer outcomes in PETACC08 study. **Gut**. https://dx.doi.org/10.1136/gutjnl-2019-319292 📗
 
