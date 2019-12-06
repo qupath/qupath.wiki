@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (24)
-* [2019](#2019) (126)
+* [2019](#2019) (129)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -302,6 +302,8 @@ Support of Tumor Development. **Cell Reports**. https://doi.org/10.1016/j.celrep
 
 1. Tam, O. H. et al. (2019). Postmortem Cortex Samples Identify Distinct Molecular Subtypes of ALS: Retrotransposon Activation, Oxidative Stress, and Activated Glia. **Cell Reports**. https://doi.org/10.1016/j.celrep.2019.09.066 📗
 
+1. Tsakiroglou, A. M. et al. (2019). Spatial proximity between T and PD-L1 expressing cells as a prognostic biomarker for oropharyngeal squamous cell carcinoma. **British Journal of Cancer**. https://doi.org/10.1038/s41416-019-0634-z 📗
+
 1. Van der Merwe, J. et al. (2019). Early neuropathological and neurobehavioral consequences of preterm birth in a rabbit model. **Scientific Reports**. https://doi.org/10.1038/s41598-019-39922-8 📗
 
 1. Van der Veeken, L. et al. (2019). Maternal surgery during pregnancy has a transient adverse effect on the developing fetal rabbit brain. **American Journal of Obstetrics and Gynecology**. https://doi.org/10.1016/j.ajog.2019.07.029 📗
@@ -318,9 +320,13 @@ Support of Tumor Development. **Cell Reports**. https://doi.org/10.1016/j.celrep
 
 1. Vuono, R. et al. (2019). Association Between Toll‐Like Receptor 4 (TLR4) and Triggering Receptor Expressed on Myeloid Cells 2 (TREM2) Genetic Variants and Clinical Progression of Huntington's Disease. **Movement Disorders**. https://doi.org/10.1002/mds.27911 📗
 
+1. Wang, Z. et al. (2019). Syngeneic animal models of tobacco-associated oral cancer reveal the activity of in situ anti-CTLA-4. **Nature Communications**. https://doi.org/10.1038/s41467-019-13471-0 📗
+
 1. Welz, P-S. et al. (2019). BMAL1-Driven Tissue Clocks Respond Independently to Light to Maintain Homeostasis. **Cell**. https://doi.org/10.1016/j.cell.2019.05.009 📗
 
 1. Williams, L. et al. (2019). N-acetylcysteine resolves placental inflammatory-vasculopathic changes in mice consuming a high fat diet. **American Journal of Pathology**. https://doi.org/10.1016/j.ajpath.2019.07.010 😞
+
+1. Wu, C. et al. (2019). Prognostic Immune Cell Profiling of Malignant Pleural Effusion Patients by Computerized Immunohistochemical and Transcriptional Analysis. **Cancers**. https://doi.org/10.3390/cancers11121953 📗
 
 1. Wu, E. K. et al. (2019). TNF-Induced Interstitial Lung Disease in a Murine Arthritis Model: Accumulation of Activated Monocytes, Conventional Dendritic Cells, and CD21+/CD23− B Cell Follicles Is Prevented with Anti-TNF Therapy. **Journal of Immunology**. https://doi.org/10.4049/jimmunol.1900473 😞
 
