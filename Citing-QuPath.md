@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [Preprints](#preprints) (24)
-* [2019](#2019) (129)
+* [2019](#2019) (130)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -307,6 +307,8 @@ Support of Tumor Development. **Cell Reports**. https://doi.org/10.1016/j.celrep
 1. Van der Merwe, J. et al. (2019). Early neuropathological and neurobehavioral consequences of preterm birth in a rabbit model. **Scientific Reports**. https://doi.org/10.1038/s41598-019-39922-8 📗
 
 1. Van der Veeken, L. et al. (2019). Maternal surgery during pregnancy has a transient adverse effect on the developing fetal rabbit brain. **American Journal of Obstetrics and Gynecology**. https://doi.org/10.1016/j.ajog.2019.07.029 📗
+
+1. Van der Veeken, L. et al. (2019). Long-term neurological effects of neonatal caffeine treatment in a rabbit model of preterm birth. **Pediatric Research**. https://doi.org/10.1038/s41390-019-0718-8 📗
 
 1. Varricchio, C. et al. (2019). The ying and yang of idebenone: Not too little, not too much – cell death in NQO1 deficient cells and the mouse retina. **Free Radical Biology and Medicine**. https://doi.org/10.1016/j.freeradbiomed.2019.11.030 📗
 
