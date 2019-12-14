@@ -26,64 +26,9 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [Preprints](#preprints) (24)
-* [2019](#2019) (130)
+* [2019](#2019) (132)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
-
-### Preprints
-
-1. Alame, M. et al. (2019). The molecular landscape and microenvironment of salivary duct carcinoma reveal new therapeutic opportunities. **bioRxiv**. https://doi.org/10.1101/810028 📗
-
-1. Al-Dalahmah, O. et al. (2019). Single-nucleus RNA-seq identifies Huntington disease astrocyte states. **bioRxiv**. https://doi.org/10.1101/799973 📗
-
-1. Assali, E. A. et al. (2018). NCLX prevents cell death during adrenergic activation of the brown adipose tissue. **bioRxiv**. https://dx.doi.org/10.1101/464339. 📗
-
-1. Casado, R. B. et al. (2019). Resident memory CD8 T cells persist for years in human small intestine. **bioRxiv**. https://doi.org/10.1101/553792 📗
-
-1. Cascalho, A. et al. (2019). Inhibition of Lipin lipid phosphatase hyperactivity rescues TorsinA neurological disease. **bioRxiv**. https://doi.org/10.1101/606947 😞
-
-1. Chen, W-T. et al. (2019). Spatial and temporal transcriptomics reveal microglia-astroglia crosstalk in the amyloid-β plaque cell niche of Alzheimer's disease. **bioRxiv**. https://doi.org/10.1101/719930 📗
-
-1. Chung, K. M. et al. (2019). Microenvironmental adaptations drive obesity-associated pancreatic cancer. **bioRxiv**. https://doi.org/10.1101/663583 😞
-
-1. Chung, K. M. et al. (2019). Endocrine-exocrine signaling drives obesity-associated pancreatic ductal adenocarcinoma. **bioRxiv**. https://dx.doi.org/10.1101/663583 😞
-
-1. Dunbar, K. et al. (2019> Aspirin-mediated DKK-1 increase rescues Wnt-driven stem-like phenotype in human intestinal organoids. **bioRxiv.** https://doi.org/10.1101/809517 📗
-
-1. Herrspiegel, C. et al. (2019). Digital nuclear morphometry correlates to BAP-1 expression, gene expression class and metastasis-free survival in uveal melanoma. **medRxiv**. https://doi.org/10.1101/19010215 📗
-
-1. Holohan, D. R. et al. (2019). Thymically-derived Foxp3+ regulatory T cells are the primary regulators of type 1 diabetes in the non-obese diabetic mouse model. **bioRxiv**. https://doi.org/10.1101/644229 📗
-
-1. Jones, M. et al. (2019). Multimodal Fusion of Lipid MALDI IMS with a Transgenic Fluorophore. **chemRxiv**. https://doi.org/10.26434/chemrxiv.9853856.v1 📗
-
-1. Kandru, R. et al. (2019). The Pipeline for Digital Analysis of IHC Images from NSCLC Xenograft Tissues. **bioRxiv**. https://doi.org/10.1101/826545 😞
-
-1. Kannan, L. et al. (2019). Gibbs Process Determines Survival and Reveals Contact-Inhibition Genes in Glioblastoma Multiforme. **bioRxiv**. https://doi.org/10.1101/608414 📗
-
-1. Kather, J. N. et al. (2019). Deep learning detects virus presence in cancer histology. **bioRxiv**. https://doi.org/10.1101/690206 📗
-
-1. Kather, J. N. et al. (2019). Pan-cancer image-based detection of clinically actionable genetic alterations. **bioRxiv**. https://doi.org/10.1101/833756 📗
-
-1. Kubach, J. et al. (2019). Same same but different: a web-based deep learning application for the
-histopathologic distinction of cortical malformations. **bioRxiv**. https://doi.org/10.1101/804682 📗
-
-1. Li, A. et al (2019). Longitudinal single cell profiling of regulatory T cells identifies IL-33 as a driver of tumor immunosuppression. **bioRxiv**. https://doi.org/10.1101/512905 📗
-
-1. Merritt, C. R. et al. (2019). High multiplex, digital spatial profiling of proteins and RNA in fixed tissue using genomic detection methods. **bioRxiv**. https://doi.org/10.1101/559021 😞
-
-1. Moore, P. C. et al. (2019). Parallel signaling through IRE1α and PERK regulates pancreatic neuroendocrine tumor growth and survival. **bioRxiv**. https://doi.org/10.1101/522102 😞
-
-1. Noble, R. et al. (2019). Spatial structure governs the mode of tumour evolution. **bioRxiv**. https://doi.org/10.1101/586735 📗 _(albeit slightly wrong reference...)_
-
-1. Ramachandran, P. et al. (2019). Resolving the fibrotic niche of human liver cirrhosis using single-cell
-transcriptomics. **bioRxiv**. https://dx.doi.org/10.1101/766113 📗
-
-1. Schmauch, B. et al. (2019). Transcriptomic learning for digital pathology. **bioRxiv**. https://doi.org/10.1101/760173 😞
-
-1. Wang, Z. et al. (2019). Novel syngeneic animal model of tobacco-associated oral cancer reveals the activity of _in situ_ anti-CTLA-4. **bioRxiv**. https://doi.org/10.1101/672527 📗
-
-[Top](#contents)
 
 ### 2019
 
@@ -230,6 +175,8 @@ Support of Tumor Development. **Cell Reports**. https://doi.org/10.1016/j.celrep
 
 1. Momcilovic, M. et al. (2019). In vivo imaging of mitochondrial membrane potential in non-small-cell lung cancer. **Nature**. https://doi.org/10.1038/s41586-019-1715-0 😞
 
+1. Moore, P. C. et al. (2019). Parallel Signaling through IRE1α and PERK Regulates Pancreatic Neuroendocrine Tumor Growth and Survival. **Cancer Research**. https://doi.org/10.1158/0008-5472.CAN-19-1116 😞
+
 1. Morra, F. et al. (2019). CCDC6 and USP7 expression levels suggest novel treatment options in high-grade urothelial bladder cancer.  **Journal of Experimental & Clinical Cancer Research**. https://doi.org/10.1186/s13046-019-1087-1 😞
 
 1. Morra, F. et al. (2019). Analysis of CCDC6 as a novel biomarker for the clinical use of PARP1 inhibitors in malignant pleural mesothelioma. **Lung Cancer**. https://doi.org/10.1016/j.lungcan.2019.07.011 📗
@@ -259,6 +206,8 @@ Support of Tumor Development. **Cell Reports**. https://doi.org/10.1016/j.celrep
 1. Perotti, V. et al. (2019). An actionable axis linking NFATc2 to EZH2 controls the EMT-like program of melanoma cells. **Oncogene**. https://doi.org/10.1038/s41388-019-0729-2 📗
 
 1. Persson, E. K. et al. (2019). Protein crystallization promotes type 2 immunity and is reversible by antibody treatment. **Science**. https://doi.org/10.1126/science.aaw4295 📗
+
+1. Piipponen, M. et al. (2019). p53-regulated long non-coding RNA PRECSIT promotes progression of cutaneous squamous cell carcinoma via STAT3 signaling. **American Journal of Pathology**. https://doi.org/10.1016/j.ajpath.2019.10.019 📗
 
 1. Prasad, B. et al. (2019). Quantitative Estimation of the Equivalent Radiation Dose Escalation using Radiofrequency Hyperthermia in Mouse Xenograft Models of Human Lung Cancer. **Scientific Reports**. https://doi.org/10.1038/s41598-019-40595-6 📗
 
