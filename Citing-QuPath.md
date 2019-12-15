@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2019](#2019) (133)
+* [2019](#2019) (134)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -210,6 +210,8 @@ Support of Tumor Development. **Cell Reports**. https://doi.org/10.1016/j.celrep
 1. Persson, E. K. et al. (2019). Protein crystallization promotes type 2 immunity and is reversible by antibody treatment. **Science**. https://doi.org/10.1126/science.aaw4295 📗
 
 1. Piipponen, M. et al. (2019). p53-regulated long non-coding RNA PRECSIT promotes progression of cutaneous squamous cell carcinoma via STAT3 signaling. **American Journal of Pathology**. https://doi.org/10.1016/j.ajpath.2019.10.019 📗
+
+1. Piontek, A. et al. (2019). Targeting claudin‐overexpressing thyroid and lung cancer by modified Clostridium perfringens enterotoxin. **Molecular Oncology**. https://doi.org/10.1002/1878-0261.12615 📗
 
 1. Prasad, B. et al. (2019). Quantitative Estimation of the Equivalent Radiation Dose Escalation using Radiofrequency Hyperthermia in Mouse Xenograft Models of Human Lung Cancer. **Scientific Reports**. https://doi.org/10.1038/s41598-019-40595-6 📗
 
