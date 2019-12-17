@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2019](#2019) (134)
+* [2019](#2019) (135)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -294,6 +294,8 @@ Support of Tumor Development. **Cell Reports**. https://doi.org/10.1016/j.celrep
 1. Yoo, S-Y. et al. (2019). Clinicopathological Characterization and Prognostic Implication of SMAD4 Expression in Colorectal Carcinoma. **Journal of Pathology and Translational Medicine**. https://doi.org/10.4132/jptm.2019.06.07 📗
 
 1. Yoo, S-Y. et al. (2019). Whole-slide image analysis reveals quantitative landscape of tumor-immune microenvironment in colorectal cancers. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-19-1159 📗
+
+1. Zhand, S. et al. (2019). A digital pathology-based shotgun-proteomics approach to biomarker discovery in colorectal cancer. **Journal of Pathology Informatics**. https://doi.org/10.4103/jpi.jpi_65_18 📗
 
 1. Zhang, X-J. et al. (2019). Angiocrine Hgf signaling controls physiologic organ and body size and dynamic hepatocyte proliferation to prevent liver damage during regeneration. **The American Journal of Pathology**. https://doi.org/10.1016/j.ajpath.2019.10.009 📗
 
