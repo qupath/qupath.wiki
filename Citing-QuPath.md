@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2019](#2019) (135)
+* [2019](#2019) (137)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -130,6 +130,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Hejbøl, E. K. et al. (2019). Marker Expression of Interstitial Cells in Human Skeletal Muscle: An Immunohistochemical Study. **Journal of Histochemistry & Cytochemistry**. https://doi.org/10.1369/0022155419871033 📗
 
+1. Ianuş, A. et al. (2019). Higher‐order diffusion MRI characterization of mesorectal lymph nodes in rectal cancer. **Magnetic Resonance in Medicine**. https://doi.org/10.1002/mrm.28102 😞
+
 1. Hollis, R. et al. (2019). Clinical and molecular characterization of ovarian carcinoma displaying isolated lymph node relapse. **American Journal of Obstetrics & Gynecology**. https://doi.org/10.1016/j.ajog.2019.04.035 📗
 
 1. Ibrahim, A. G. E. et al. (2019). Augmenting canonical Wnt signalling in therapeutically inert cells converts them into therapeutically potent exosome factories. **Nature Biomedical Engineering**. https://doi.org/10.1038/s41551-019-0448-6 😞
@@ -220,6 +222,8 @@ Support of Tumor Development. **Cell Reports**. https://doi.org/10.1016/j.celrep
 1. Rafei-Shamsabad, D. et al. (2019). Successful combination therapy of systemic checkpoint inhibitors and intralesional interleukin-2 in patients with metastatic melanoma with primary therapeutic resistance to checkpoint inhibitors alone. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-019-02377-x 📗
 
 1. Rajendran, S. et al. (2019). IL-6 is present in beta and alpha cells in human pancreatic islets: Expression is reduced in subjects with type 1 diabetes. **Clinical Immunology**. https://doi.org/10.1016/j.clim.2019.108320 📗
+
+1. Reed, M. D. et al. (2019). IL-17a promotes sociability in mouse models of neurodevelopmental disorders. **Nature**. https://doi.org/10.1038/s41586-019-1843-6 📗
 
 1. Reichling, C. et al. (2019). Artificial intelligence-guided tissue analysis combined with immune infiltrate assessment predicts stage III colon cancer outcomes in PETACC08 study. **Gut**. https://dx.doi.org/10.1136/gutjnl-2019-319292 📗
 
