@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2019](#2019) (137)
+* [2019](#2019) (138)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -129,6 +129,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Heichler, C. et al. (2019). STAT3 activation through IL-6/IL-11 in cancer-associated fibroblasts promotes colorectal tumour development and correlates with poor prognosis. **Gut**. https://dx.doi.org/10.1136/gutjnl-2019-319200 😞
 
 1. Hejbøl, E. K. et al. (2019). Marker Expression of Interstitial Cells in Human Skeletal Muscle: An Immunohistochemical Study. **Journal of Histochemistry & Cytochemistry**. https://doi.org/10.1369/0022155419871033 📗
+
+1. Hühns, M. et al. (2019). High mutational burden in colorectal carcinomas with monoallelic POLE mutations: absence of allelic loss and gene promoter methylation. **Modern Pathology**. https://doi.org/10.1038/s41379-019-0430-6 📗
 
 1. Ianuş, A. et al. (2019). Higher‐order diffusion MRI characterization of mesorectal lymph nodes in rectal cancer. **Magnetic Resonance in Medicine**. https://doi.org/10.1002/mrm.28102 😞
 
