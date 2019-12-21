@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2019](#2019) (138)
+* [2019](#2019) (139)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -162,6 +162,8 @@ The following key indicates what, if anything, was cited in the main references 
 Support of Tumor Development. **Cell Reports**. https://doi.org/10.1016/j.celrep.2019.10.120 📗
 
 1. Liu, M. et al. (2019). Discrimination of cervical cancer cells via cognition-based features. **Journal of Innovative Optical Health Sciences**. https://doi.org/10.1142/S1793545820500017 📗
+
+1. Liu, K. et al. (2019). Deep learning pathological microscopic features in endemic nasopharyngeal cancer: Prognostic value and protentional role for individual induction chemotherapy. **Cancer Medicine**. https://doi.org/10.1002/cam4.2802 📗
 
 1. Marchione, D. M. et al. (2019). Histone H3K27 dimethyl loss is highly specific for malignant peripheral nerve sheath tumor and distinguishes true PRC2 loss from isolated H3K27 trimethyl loss. **Modern Pathology**. https://doi.org/10.1038/s41379-019-0287-8 📗
 
