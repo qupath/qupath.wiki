@@ -8,7 +8,7 @@ https://doi.org/10.1038/s41598-017-17204-5
 An earlier version of this work was also available on [bioRxiv](https://doi.org/10.1101/099796).
 
 
-## Publications where QuPath was used
+## Publications using QuPath
 
 The following publications describe _having used_ QuPath.  I've omitted review articles or citations that only refer to QuPath, but don't describe actually using it.
 
@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2019](#2019) (139)
+* [2019](#2019) (141)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -45,6 +45,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Atif, S. M. et al. (2019). Protective role of B cells in sterile particulate-induced lung injury. **JCI Insight**. https://doi.org/10.1172/jci.insight.125494 📗
 
 1. Balli, M. et al. (2019). Autologous micrograft accelerates endogenous wound healing response through ERK-induced cell migration. **Cell Death & Differentiation**. https://doi.org/10.1038/s41418-019-0433-3 📗
+
+1. Barceló, C. et al. (2019). T-Type calcium channels as potential therapeutic targets in vemurafenib-resistant BRAF<sup>V600E</sup> melanoma: TTCCs are therapy target in BRAF<sup>V600E</sup> melanoma. **Journal of Investigative Dermatology**. https://doi.org/10.1016/j.jid.2019.11.014 📗
 
 1. Bartolomé-Casado, R. et al. (2019). Resident memory CD8 T cells persist for years in human small intestine. **Journal of Experimental Medicine**. https://doi.org/10.1084/jem.20190414 📗
 
@@ -196,6 +198,8 @@ Support of Tumor Development. **Cell Reports**. https://doi.org/10.1016/j.celrep
 1. Murray, K. et al. (2019). Functional circuitry of neuro-immune communication in the mesenteric lymph node and spleen. **Brain, Behavior, and Immunity**. https://doi.org/10.1016/j.bbi.2019.08.188 📗
 
 1. Newell, M. et al. (2019). Comparing docosahexaenoic acid (DHA) concomitant with neoadjuvant chemotherapy versus neoadjuvant chemotherapy alone in the treatment of breast cancer (DHA WIN): protocol of a double-blind, phase II, randomised controlled trial. **BMJ Open**. https://doi.org/10.1136/bmjopen-2019-030502 📗
+
+1. Ng, S. R. et al. (2019). CRISPR-mediated modeling and functional validation of candidate tumor suppressor genes in small cell lung cancer. **PNAS**. https://doi.org/10.1073/pnas.1821893117 📗
 
 1. Nguyen, T. M. et al. (2019). The proportion of alveolar type 1 cells decreases in murine hypoplastic congenital diaphragmatic hernia lungs. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0214793 📗
 
