@@ -32,7 +32,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### 2019
 
-1. Acs, B. et al. (2019). An open source automated tumor infiltrating lymphocyte algorithm for prognosis in melanoma. **Nature Communications**. https://10.1038/s41467-019-13043-2 📗
+1. Acs, B. et al. (2019). An open source automated tumor infiltrating lymphocyte algorithm for prognosis in melanoma. **Nature Communications**. https://doi.org/10.1038/s41467-019-13043-2 📗
 
 1. Ahtiainen, M. et al. (2019). Combined prognostic value of CD274 (PD-L1)/PDCDI (PD-1) expression and immune cell infiltration in colorectal cancer as per mismatch repair status. **Modern Pathology**. https://doi.org/10.1038/s41379-019-0219-7 📗
 
