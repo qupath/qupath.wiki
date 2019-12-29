@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2019](#2019) (142)
+* [2019](#2019) (143)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -101,6 +101,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Elmasry, M. et al. (2019). RBP7 is a clinically prognostic biomarker and linked to tumor invasion and EMT in colon cancer. **Journal of Cancer**. https://doi.org/10.7150/jca.35180 📗
 
 1. Evans, R. et al. (2019). Integrin-Mediated Macrophage Adhesion Promotes Lymphovascular Dissemination in Breast Cancer. **Cell Reports.** https://doi.org/10.1016/j.celrep.2019.04.076 😞
+
+1. Evrova, O. et al. (2019). Elastic and surgeon friendly electrospun tubes delivering PDGF-BB positively impact tendon rupture healing in a rabbit Achilles tendon model. **Biomaterials**. https://doi.org/10.1016/j.biomaterials.2019.119722 😞
 
 1. Ferré, E. M. N. et al. (2019). Lymphocyte-driven regional immunopathology in pneumonitis caused by impaired central immune tolerance. **Science Translational Medicine**. https://doi.org/10.1126/scitranslmed.aav5597 📗
 
