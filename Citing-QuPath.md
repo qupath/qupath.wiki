@@ -27,7 +27,7 @@ The following key indicates what, if anything, was cited in the main references 
 ### Contents
 
 * [2020](#2020) (1)
-* [2019](#2019) (143)
+* [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
@@ -247,6 +247,8 @@ Support of Tumor Development. **Cell Reports**. https://doi.org/10.1016/j.celrep
 1. Reichling, C. et al. (2019). Artificial intelligence-guided tissue analysis combined with immune infiltrate assessment predicts stage III colon cancer outcomes in PETACC08 study. **Gut**. https://dx.doi.org/10.1136/gutjnl-2019-319292 📗
 
 1. Reiter, F. P. et al. (2019). Antifibrotic effects of hypocalcemic vitamin D analogs in murine and human hepatic stellate cells and in the CCl4 mouse model. **Laboratory Investigation**. https://doi.org/10.1038/s41374-019-0310-1 😞
+
+1. Restrepo, P. et al. (2019). Tumoral and immune heterogeneity in an anti-PD-1 responsive glioblastoma: a case study. **Cold Spring Harbor Molecular Case Studies**. https://doi.org/10.1101/mcs.a004762 📗
 
 1. Riva, M. et al. (2019). CT-2A neurospheres-derived high-grade glioma in mice: a new model to address tumor stem cells and immunosuppression. **Biology Open**. https://doi.org/10.1242/bio.044552 📗
 
