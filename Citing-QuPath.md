@@ -26,9 +26,16 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
+* [2020](#2020) (1)
 * [2019](#2019) (143)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
+
+### 2020
+
+1. Śledzińska, A. et al. (2019). Regulatory T Cells Restrain Interleukin-2- and Blimp-1-Dependent Acquisition of Cytotoxic Function by CD4+ T Cells.  **Immunity**. https://doi.org/10.1016/j.immuni.2019.12.007 😞
+
+[Top](#contents)
 
 ### 2019
 
