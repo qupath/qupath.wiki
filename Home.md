@@ -47,7 +47,7 @@ Large image regions are split into tiles where necessary, and these tiles analyz
 
 ![Object classification](wiki/images/features/qupath_classification.jpg)
 
-Apply object classification with the default ‘out-of-the-box’ random forest classifier (from [OpenCV](www.opencv.org)), or create highly-customized algorithms by tuning the choice of classifier, parameters and features used
+Apply object classification with the default ‘out-of-the-box’ random forest classifier (from [OpenCV](http://opencv.org)), or create highly-customized algorithms by tuning the choice of classifier, parameters and features used
 
 ### Interactive tools
 
