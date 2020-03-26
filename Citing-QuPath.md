@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (39)
+* [2020](#2020) (41)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -54,7 +54,9 @@ Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep
 
 1. Cummings, M. et al. (2020). Decreasing formalin concentration improves quality of DNA extracted from formalin-fixed paraffin-embedded tissue specimens without compromising tissue morphology or immunohistochemical staining. **Journal of Clinical Pathology**. https://dx.doi.org/10.1136/jclinpath-2019-206368 📗
 
-1. Elsherbini D. M. et al. (2020).   Effect of meloxicam (cyclooygenase-2 inhibitor) versus vitamin D3 (cholecalciferol) as ameliorating agents of progressive doxorubicin-induced nephrotoxicity in rats. **Anatomy & Cell Biology**. https://doi.org/10.5115/acb.19.231 📗
+1. Elsherbini D. M. et al. (2020). Effect of meloxicam (cyclooygenase-2 inhibitor) versus vitamin D3 (cholecalciferol) as ameliorating agents of progressive doxorubicin-induced nephrotoxicity in rats. **Anatomy & Cell Biology**. https://doi.org/10.5115/acb.19.231 📗
+
+1. Eshed-Eisenbach, Y. et al. (2020). Precise Spatiotemporal Control of Nodal Na+ Channel Clustering by Bone Morphogenetic Protein-1/Tolloid-like Proteinases. **Neuron**. https://doi.org/10.1016/j.neuron.2020.03.001 📗
 
 1. Eskiocak, U. et al. (2020). Differentiated agonistic antibody targeting CD137 eradicates large tumors without hepatotoxicity. **JCI Insight**. https://doi.org/10.1172/jci.insight.133647 😞
 
@@ -89,6 +91,8 @@ Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep
 1. Moyano‐Galceran, L. et al. (2020). Adaptive RSK‐EphA2‐GPRC5A signaling switch triggers chemotherapy resistance in ovarian cancer. **EMBO Molecular Medicine**. https://doi.org/10.15252/emmm.201911177 📗
 
 1. Morriss, N. J. et al. (2020). Automated quantification of immunohistochemical staining of large animal brain tissue using QuPath software. **Neuroscience**. https://doi.org/10.1016/j.neuroscience.2020.01.006 📗
+
+1. Muthalagu, N. et al. (2020). Repression of the Type I Interferon pathway underlies MYC & KRAS-dependent evasion of NK & B cells in Pancreatic Ductal Adenocarcinoma. **Cancer Discovery**. http://doi.org/10.1158/2159-8290.CD-19-0620 😞
 
 1. Mysona, B. A. et al. (2020). QuPath Automated Analysis of Optic Nerve Degeneration in Brown Norway Rats. **Translational Vision Science & Technology**. https://doi.org/10.1167/tvst.9.3.22 📗
 
