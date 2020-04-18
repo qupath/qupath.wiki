@@ -26,14 +26,16 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (52)
+* [2020](#2020) (53)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
 ### 2020
 
-1. Ansermet, C. et al. (2020). Renal tubular Arginase‐2 participates in the formation of the corticomedullary urea gradient and attenuates kidney damage in ischemia‐reperfusion injury in mice. **Acta Physiologica**. 😞
+1. Ansermet, C. et al. (2020). Renal tubular Arginase‐2 participates in the formation of the corticomedullary urea gradient and attenuates kidney damage in ischemia‐reperfusion injury in mice. **Acta Physiologica**. https://doi.org/10.1111/apha.13457 😞
+
+1. April-Monn, S. L. et al. (2020). 3D Primary Cell Culture: A Novel Preclinical Model For Pancreatic Neuroendocrine Tumors (PanNETs). **Neuroendocrinology**. https://doi.org/10.1159/000507669 📗
 
 1. Arafah, K. et al. (2020). Microproteomics and Immunohistochemistry Reveal Differences in Aldo‐Keto Reductase Family 1 Member C3 (AKR1C3) in Tissue Specimens of Ulcerative Colitis and Crohn's Disease. **Proteomics: Clinical Applications**. https://doi.org/10.1002/prca.201900110 📗
 
