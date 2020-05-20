@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (73)
+* [2020](#2020) (77)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -38,6 +38,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. April-Monn, S. L. et al. (2020). 3D Primary Cell Culture: A Novel Preclinical Model For Pancreatic Neuroendocrine Tumors (PanNETs). **Neuroendocrinology**. https://doi.org/10.1159/000507669 📗
 
 1. Arafah, K. et al. (2020). Microproteomics and Immunohistochemistry Reveal Differences in Aldo‐Keto Reductase Family 1 Member C3 (AKR1C3) in Tissue Specimens of Ulcerative Colitis and Crohn's Disease. **Proteomics: Clinical Applications**. https://doi.org/10.1002/prca.201900110 📗
+
+1. Ardali, R. et al. (2020). Pathophysiological role of Atg5 in human ulcerative colitis. **Intestinal Research**. https://doi.org/10.5217/ir.2019.00120 😞
 
 1. Ataca, D. et al. (2020). The secreted protease Adamts18 links hormone action to activation of the mammary stem cell niche. **Nature Communications**. https://doi.org/10.1038/s41467-020-15357-y 😞
 
@@ -91,6 +93,9 @@ Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep
 1. Gualandi, M. et al. (2020). Oncogenic ALK<sup>F1174L</sup> drives tumorigenesis in cutaneous squamous cell carcinoma. **Life Science Alliance**. https://dx.doi.org/10.26508/lsa.201900601 📗
 
 1. Gupta, S. et al. (2020). Digital quantitative assessment of PD-L1 using digital spatial profiling. **Laboratory Investigation**. https://doi.org/10.1038/s41374-020-0424-5 📗
+
+1. He, Z. et al. (2020). Loss of the proprotein convertase _Furin_ in T cells represses mammary tumorigenesis in oncogene-driven triple negative breast cancer. **Cancer Letters**. 
+https://doi.org/10.1016/j.canlet.2020.05.001 😞
 
 1. Herrspiegel, C. et al. (2020). Digital morphometry of tumor nuclei correlates to BAP-1 status, monosomy 3, gene expression class and survival in uveal melanoma. **Experimental Eye Research**. https://doi.org/10.1016/j.exer.2020.107987 📗
 
@@ -151,6 +156,8 @@ Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep
 
 1. Peluso, M. O. et al. (2020). The Fully human anti-CD47 antibody SRF231 exerts dual-mechanism antitumor activity via engagement of the activating receptor CD32a. **Journal for Immunotherapy of Cancer**. https://doi.org/10.1136/jitc-2019-000413 📗
 
+1. Pilot, T. et al. (2020). Heat shock and HSP70 regulate 5-FU-mediated caspase-1 activation in myeloid-derived suppressor cells and tumor growth in mice. **Journal for ImmunoTherapy of Cancer**. http://dx.doi.org/10.1136/jitc-2019-000478 😞
+
 1. Prieto‐Garcia, C. et al. (2020). Maintaining protein stability of ∆Np63 via USP28 is required by squamous cancer cells. **EMBO Molecular Medicine**. https://doi.org/10.15252/emmm.201911101 📗
 
 1. Rasmussen, J. H. et al. (2020). Does multiparametric imaging with 18F-FDG-PET/MRI capture spatial variation in immunohistochemical cancer biomarkers in head and neck squamous cell carcinoma? **British Journal of Cancer**. https://doi.org/10.1038/s41416-020-0876-9 📗
@@ -174,6 +181,8 @@ Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep
 1. Tiwari, L. et al. (2020). Clinico‐pathological correlation of optical fluorescence imaging in oral mucosal lesions. **Oral Diseases**. https://doi.org/10.1111/odi.13334 📗
 
 1. Tsunoda, Y. et al. (2020). Expression level of long noncoding RNA H19 of normotensive placentas in late pregnancy relates to the fetal growth restriction. **Journal of Obstetrics and Gynaecology Research**. https://doi.org/10.1111/jog.14260 📗
+
+1. Van Looveren, K. et al. (2020). Glucocorticoids limit lipopolysaccharide‐induced lethal inflammation by a double control system. **EMBO Reports**. https://doi.org/10.15252/embr.201949762 😞
 
 1. Wood, A-C. et al. (2020). Deep Learning Predicts Molecular Subtype of Muscle-invasive Bladder Cancer from Conventional Histopathological Slides. **European Urology**. https://doi.org/10.1016/j.eururo.2020.04.023 📗
 
