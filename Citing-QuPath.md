@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (104)
+* [2020](#2020) (112)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -44,6 +44,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Ataca, D. et al. (2020). The secreted protease Adamts18 links hormone action to activation of the mammary stem cell niche. **Nature Communications**. https://doi.org/10.1038/s41467-020-15357-y 😞
 
 1. Balancin, M. L. et al. (2020). An integrative histopathologic clustering model based on immuno‐matrix elements to predict the risk of death in malignant mesothelioma. **Cancer Medicine**. https://doi.org/10.1002/cam4.3111 📗
+
+1. Bartolomé-Casado, R. et al. (2020). CD4+ T cells persist for years in the human small intestine and display a TH1 cytokine profile. **Mucosal Immunology**. https://doi.org/10.1038/s41385-020-0315-5 📗
 
 1. Beck, O. et al. (2020). Safety and Activity of the Combination of Ceritinib and Dasatinib in Osteosarcoma. **Cancers**. https://doi.org/10.3390/cancers12040793 📗
 
@@ -72,6 +74,8 @@ Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep
 
 1. Clé, M. et al. (2020). Study of Usutu virus neuropathogenicity in mice and human cellular models. **PLOS Neglected Tropical Diseases**. https://doi.org/10.1371/journal.pntd.0008223 😞
 
+1. Concat, C. et al. (2020). Combined deletion of Glut1 and Glut3 impairs lung adenocarcinoma growth. **eLife**. https://doi.org/10.7554/eLife.53618 📗
+
 1. Crawford, L. J. et al. (2020). The E3 ligase HUWE1 inhibition as a therapeutic strategy to target MYC in multiple myeloma. **Oncogene**. https://doi.org/10.1038/s41388-020-1345-x 📗
 
 1. Cummings, M. et al. (2020). Decreasing formalin concentration improves quality of DNA extracted from formalin-fixed paraffin-embedded tissue specimens without compromising tissue morphology or immunohistochemical staining. **Journal of Clinical Pathology**. https://dx.doi.org/10.1136/jclinpath-2019-206368 📗
@@ -98,6 +102,8 @@ Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep
 
 1. Gitto, S. B. et al. (2020). Identification of a novel IL-5 signaling pathway in chronic pancreatitis and crosstalk with pancreatic tumor cells. **Cell Communication and Signaling**. https://doi.org/10.1186/s12964-020-00594-x 📗
 
+1. Glaeser, J. D. et al. (2020). Optimization of a rat lumbar IVD degeneration model for low back pain. **JOR Spine**. https://doi.org/10.1002/jsp2.1092 😞
+
 1. Gonzalez, D. et al. (2020). Feasibility of a Deep Learning Algorithm to Distinguish Large Cell Neuroendocrine from Small Cell Lung Carcinoma in Cytology Specimens. **Cytopathology**. https://doi.org/10.1111/cyt.12829 😞
 
 1. Goto, Y. et al. (2020). Muscarinic receptors promote castration-resistant growth of prostate cancer through a FAK–YAP signaling axis. **Oncogene**. https://doi.org/10.1038/s41388-020-1272-x 📗
@@ -107,6 +113,8 @@ Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep
 1. Gullo, I. et al. (2020). The Dysfunctional Immune System in Common Variable Immunodeficiency Increases the Susceptibility to Gastric Cancer. **Cells**. https://doi.org/10.3390/cells9061498 📗
 
 1. Gupta, S. et al. (2020). Digital quantitative assessment of PD-L1 using digital spatial profiling. **Laboratory Investigation**. https://doi.org/10.1038/s41374-020-0424-5 📗
+
+1. Haasnoot, K. J. C. et al. (2020). Associations of non-pedunculated T1 colorectal adenocarcinoma outcome with consensus molecular subtypes, immunoscore, and microsatellite status: a multicenter case-cohort study. **Modern Pathology**. https://doi.org/10.1038/s41379-020-0598-9 📗
 
 1. He, Z. et al. (2020). Loss of the proprotein convertase _Furin_ in T cells represses mammary tumorigenesis in oncogene-driven triple negative breast cancer. **Cancer Letters**. 
 https://doi.org/10.1016/j.canlet.2020.05.001 😞
@@ -198,6 +206,9 @@ effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. h
 
 1. Prieto‐Garcia, C. et al. (2020). Maintaining protein stability of ∆Np63 via USP28 is required by squamous cancer cells. **EMBO Molecular Medicine**. https://doi.org/10.15252/emmm.201911101 📗
 
+1. Raposo, T. P. et al. (2020). Tensin4 (TNS4) is upregulated by Wnt signalling in adenomas in
+multiple intestinal neoplasia (Min) mice. **International Journal of Experimental Pathology**. https://doi.org/10.1111/iep.12352 😞
+
 1. Rasmussen, J. H. et al. (2020). Does multiparametric imaging with 18F-FDG-PET/MRI capture spatial variation in immunohistochemical cancer biomarkers in head and neck squamous cell carcinoma? **British Journal of Cancer**. https://doi.org/10.1038/s41416-020-0876-9 📗
 
 1. Roberti, M. P. et al. (2020). Chemotherapy-induced ileal crypt apoptosis and the ileal microbiome shape immunosurveillance and prognosis of proximal colon cancer. **Nature Medicine**. https://doi.org/10.1038/s41591-020-0882-8 📗
@@ -220,9 +231,13 @@ effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. h
 
 1. Shawer, H. et al. (2020). A missense mutation of ErbB2 produces a novel mouse model of stillbirth associated with a cardiac abnormality but lacking abnormalities of placental structure. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0233007 📗
 
+1. Shochet, G. E. et al. (2020). Integrin alpha-5 silencing leads to myofibroblastic differentiation in IPF-derived human lung fibroblasts. **Therapeutic Advances in Chronic Disease**. https://doi.org/10.1177/2040622320936023 📗
+
 1. Sirotkina, M. A. et al. (2020). In vivo assessment of functional and morphological alterations in tumors under treatment using OCT-angiography combined with OCT-elastography. **Biomedical Optics Express**. https://doi.org/10.1364/BOE.386419 😞
 
 1. Śledzińska, A. et al. (2020). Regulatory T Cells Restrain Interleukin-2- and Blimp-1-Dependent Acquisition of Cytotoxic Function by CD4+ T Cells.  **Immunity**. https://doi.org/10.1016/j.immuni.2019.12.007 😞
+
+1. Sparkenbaugh, E. M. et al. (2020). High molecular weight kininogen contributes to early mortality and kidney dysfunction in a mouse model of sickle cell disease. **Journal of Thrombosis and Haemostasis**. https://doi.org/10.1111/jth.14972 😞
 
 1. Stranahan, L. W. et al. (2020). Evaluation of the Efficacy of the _Brucella canis_ RM6/66 ΔvjbR Vaccine Candidate for Protection against B. _canis_ Infection in Mice. **mSphere**. https://doi.org/10.1128/mSphere.00172-20 📗
 
@@ -241,6 +256,8 @@ effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. h
 1. Wood, A-C. et al. (2020). Deep Learning Predicts Molecular Subtype of Muscle-invasive Bladder Cancer from Conventional Histopathological Slides. **European Urology**. https://doi.org/10.1016/j.eururo.2020.04.023 📗
 
 1. Xie, C. et al. (2020). Immune checkpoint blockade in combination with stereotactic body radiotherapy in patients with metastatic pancreatic ductal adenocarcinoma. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-19-3624 😞
+
+1. Zhang, G. et al. (2020). Based on Histogram Analysis: ADC<sub>aqp</sub> Derived from Ultra-high b-Value DWI could be a Non-invasive Specific Biomarker for Rectal Cancer Prognosis. **Scientific Reports**. https://doi.org/10.1038/s41598-020-67263-4 📗
 
 1. Zhu, L. et al. (2020). Focused ultrasound for safe and effective release of brain tumor biomarkers into the peripheral circulation. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0234182 📗
 
