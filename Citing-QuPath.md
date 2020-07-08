@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (115)
+* [2020](#2020) (118)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -75,6 +75,8 @@ Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep
 1. Chung, K. M. et al. (2020). Endocrine-Exocrine Signaling Drives Obesity-Associated Pancreatic Ductal Adenocarcinoma. **Cell**. https://doi.org/10.1016/j.cell.2020.03.062 😞
 
 1. Clé, M. et al. (2020). Study of Usutu virus neuropathogenicity in mice and human cellular models. **PLOS Neglected Tropical Diseases**. https://doi.org/10.1371/journal.pntd.0008223 😞
+
+1. Coelho, R. et al. (2020). Regulation of invasion and peritoneal dissemination of ovarian cancer by mesothelin manipulation. **Oncogenesis**. https://doi.org/10.1038/s41389-020-00246-2 😞
 
 1. Concat, C. et al. (2020). Combined deletion of Glut1 and Glut3 impairs lung adenocarcinoma growth. **eLife**. https://doi.org/10.7554/eLife.53618 📗
 
@@ -169,6 +171,8 @@ cortex reveals critical period triggers and brakes. **PNAS**. https://doi.org/10
 1. Lucchesi, D. et al. (2020). Impaired IL‐27 Mediated Control of CD4+ T Cell Function Impacts on Ectopic Lymphoid Structure Formation in Patients with Sjögren's Syndrome. **Arthritis & Rheumatology**. https://doi.org/10.1002/art.41289 📗
 1. Marcelis, L. et al. (2020). In-depth characterization of the tumor microenvironment in central nervous system lymphoma reveals implications for immune-checkpoint therapy. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-020-02575-y 📗
 
+1. Mandal, R. K. et al. (2020). Temporospatial shifts within commercial laboratory mouse gut microbiota impact experimental reproducibility. **BMC Biology**. https://doi.org/10.1186/s12915-020-00810-7 📗
+
 1. Mannix, R. et al. (2020). Internal jugular vein compression collar mitigates histopathological alterations after closed head rotational head impact in swine: A pilot study. **Neuroscience**. https://doi.org/10.1016/j.neuroscience.2020.04.009 😞 
 
 1. Marotte, L. et al. (2020). Increased antitumor efficacy of PD-1-deficient melanoma-specific human lymphocytes. **Journal for ImmunoTherapy of Cancer**. http://dx.doi.org/10.1136/jitc-2019-000311 📗
@@ -197,6 +201,8 @@ effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. h
 1. Nair-Menon, J. et al. (2020). Predominant Distribution of the RNAi Machinery at Apical Adherens Junctions in Colonic Epithelia Is Disrupted in Cancer. **International Journal of Molecular Sciences**. https://doi.org/10.3390/ijms21072559 📗
 
 1. Nejman, D. et al. (2020). The human tumor microbiome is composed of tumor type–specific intracellular bacteria. **Science**. https://doi.org/10.1126/science.aay9189 📗
+
+1. Nolan, M. et al. (2020). Quantitative patterns of motor cortex proteinopathy across ALS genotypes. **Acta Neuropathologica Communications**. https://doi.org/10.1186/s40478-020-00961-2 📗
 
 1. Norberg, K. J. et al. (2020). A novel pancreatic tumour and stellate cell 3D co-culture spheroid model. **BMC Cancer**. https://doi.org/10.1186/s12885-020-06867-5 📗
 
