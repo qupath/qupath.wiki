@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (128)
+* [2020](#2020) (131)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -62,6 +62,8 @@ Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep
 
 1. Brial, F. et al. (2020). The Natural Metabolite 4-Cresol Improves Glucose Homeostasis and Enhances β-Cell Function. **Cell Reports**. https://doi.org/10.1016/j.celrep.2020.01.066 😞
 
+1. Bruyere, D. et al. (2020). Treatment algorithm and prognostic factors for patients with stage I–III carcinoma of the anal canal: a 20-year multicenter study. **Modern Pathology**. https://doi.org/10.1038/s41379-020-0637-6 📗
+
 1. Bulle, A. et al. (2020). Gemcitabine Recruits M2-Type Tumor-Associated Macrophages into the Stroma of Pancreatic Cancer. **Translational Oncology**. https://doi.org/10.1016/j.tranon.2020.01.004 📗
 
 1. Cascalho, A. et al. (2020). Excess Lipin enzyme activity contributes to TOR1A recessive disease and DYT-TOR1A dystonia. **Brain**. https://doi.org/10.1093/brain/awaa139 😞
@@ -87,6 +89,8 @@ Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep
 1. Crawford, L. J. et al. (2020). The E3 ligase HUWE1 inhibition as a therapeutic strategy to target MYC in multiple myeloma. **Oncogene**. https://doi.org/10.1038/s41388-020-1345-x 📗
 
 1. Cummings, M. et al. (2020). Decreasing formalin concentration improves quality of DNA extracted from formalin-fixed paraffin-embedded tissue specimens without compromising tissue morphology or immunohistochemical staining. **Journal of Clinical Pathology**. https://dx.doi.org/10.1136/jclinpath-2019-206368 📗
+
+1. D'Anna, F. et al. (2020). DNA methylation repels binding of hypoxia-inducible transcription factors to maintain tumor immunotolerance. **Genome Biology**. https://doi.org/10.1186/s13059-020-02087-z 😞
 
 1. Dheilly, E. et al. (2020). Cathepsin S Regulates Antigen Processing and T Cell Activity in Non-Hodgkin Lymphoma. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2020.03.016 😞
 
@@ -151,6 +155,8 @@ cortex reveals critical period triggers and brakes. **PNAS**. https://doi.org/10
 1. Kerby, A. et al. (2020). Placental Morphology and Cellular Characteristics in Stillbirths in Women With Diabetes and Unexplained Stillbirths. **Archives of Pathology & Laboratory Medicine**. https://doi.org/10.5858/arpa.2019-0524-OA 📗
 
 1. Kelly, L. et al. (2020). Increased Hypothalamic Projections to the Lateral Hypothalamus and Responses to Leptin in Rat Neonates From High Fat Fed Mothers. **Frontiers in Neuroscience**. https://doi.org/10.3389/fnins.2019.01454 📗
+
+1. Kesar, N. et al. (2020). Prognostic impact of CD8-positive tumour-infiltrating lymphocytes and PD-L1 expression in salivary gland cancer. **Oral Oncology**. https://doi.org/10.1016/j.oraloncology.2020.104931 📗
 
 1. Kim, J. H. et al. (2020). Multi-Spheroid-Loaded Human Acellular Dermal Matrix Carrier Preserves Its Spheroid Shape and Improves In Vivo Adipose-Derived Stem Cell Delivery and Engraftment. **Tissue Engineering and Regenerative Medicine**. https://doi.org/10.1007/s13770-020-00252-w 📗
 
