@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (131)
+* [2020](#2020) (134)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -50,6 +50,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Bartolomé-Casado, R. et al. (2020). CD4+ T cells persist for years in the human small intestine and display a TH1 cytokine profile. **Mucosal Immunology**. https://doi.org/10.1038/s41385-020-0315-5 📗
 
 1. Beck, O. et al. (2020). Safety and Activity of the Combination of Ceritinib and Dasatinib in Osteosarcoma. **Cancers**. https://doi.org/10.3390/cancers12040793 📗
+
+1. Bell, A. M. et al. (2020). Expression of green fluorescent protein defines a specific population of lamina II excitatory interneurons in the GRP::eGFP mouse. **Scientific Reports**. https://doi.org/10.1038/s41598-020-69711-7 😞
 
 1. Berben, L. et al. (2020). Computerized scoring protocol for identification and quantification of different immune cell populations in breast tumor regions using QuPath software. **Histopathology**. https://doi.org/10.1111/his.14108 📗
 
@@ -136,6 +138,8 @@ https://doi.org/10.1016/j.canlet.2020.05.001 😞
 1. Herrspiegel, C. et al. (2020). Digital morphometry of tumor nuclei correlates to BAP-1 status, monosomy 3, gene expression class and survival in uveal melanoma. **Experimental Eye Research**. https://doi.org/10.1016/j.exer.2020.107987 📗
 
 1. Huang, A. Y-S. et al. (2020). Region-Specific Transcriptional Control of Astrocyte Function Oversees Local Circuit Activities. **Neuron**. https://doi.org/10.1016/j.neuron.2020.03.025 📗
+
+1. Hodgson, A. et al. (2020). Suppression of ovarian hormones in adolescent rats has no effect on anxiety‐like behaviour or c‐fos activation in the amygdala. **Journal of Endocrinology**. https://doi.org/10.1111/jne.12897 📗
 
 1. Hudeček, J. et al. (2020). Application of a risk-management framework for integration of stromal tumor-infiltrating lymphocytes in clinical trials. **npj Breast Cancer**. https://doi.org/10.1038/s41523-020-0155-1 📗
 
@@ -260,6 +264,8 @@ multiple intestinal neoplasia (Min) mice. **International Journal of Experimenta
 1. Safari, R. et al. (2020). Ablation of non-coding RNAs affects bovine leukemia virus B lymphocyte proliferation and abrogates oncogenesis. **PLoS Pathogens**. https://doi.org/10.1371/journal.ppat.1008502 😞
 
 1. Schottlaender, L. V. et al. (2020). Bi-allelic JAM2 Variants Lead to Early-Onset Recessive Primary Familial Brain Calcification. **AJHG**. https://doi.org/10.1016/j.ajhg.2020.02.007 😞
+
+1. Schmauch, B. et al. (2020). A deep learning model to predict RNA-Seq expression of tumours from whole slide images. **Nature Communications**. https://doi.org/10.1038/s41467-020-17678-4 📗
 
 1. Sharps, M. C. et al. (2020). Increased Placental Macrophages and a Pro‐inflammatory Profile in Placentas and Maternal Serum in Infants with a Decreased Growth Rate in the Third Trimester of Pregnancy. **American Journal of Reproductive Immunology**. https://doi.org/10.1111/aji.13267 😞
 
