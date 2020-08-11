@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (139)
+* [2020](#2020) (140)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -251,6 +251,8 @@ effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. h
 1. Prieto‐Garcia, C. et al. (2020). Maintaining protein stability of ∆Np63 via USP28 is required by squamous cancer cells. **EMBO Molecular Medicine**. https://doi.org/10.15252/emmm.201911101 📗
 
 1. Pulsawatdi, A. V. et al. (2020). A robust multiplex immunofluorescence and digital pathology workflow for the characterisation of the tumour immune microenvironment. **Molecular Oncology**. https://doi.org/10.1002/1878-0261.12764 📗
+
+1. Ramos, C. V. et al. (2020). Cell Competition, the Kinetics of Thymopoiesis, and Thymus Cellularity Are Regulated by DoubleNegative 2 to 3 Early Thymocytes. **Cell Reports**. https://doi.org/10.1016/j.celrep.2020.107910 📗
 
 1. Raposo, T. P. et al. (2020). Tensin4 (TNS4) is upregulated by Wnt signalling in adenomas in
 multiple intestinal neoplasia (Min) mice. **International Journal of Experimental Pathology**. https://doi.org/10.1111/iep.12352 😞
