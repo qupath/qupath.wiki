@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (145)
+* [2020](#2020) (148)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -60,6 +60,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Berben, L. et al. (2020). Computerized scoring protocol for identification and quantification of different immune cell populations in breast tumor regions using QuPath software. **Histopathology**. https://doi.org/10.1111/his.14108 📗
 
 1. Berger, S. et al. (2020). Severe hydroxymethylbilane synthase deficiency causes depression-like behavior and mitochondrial dysfunction in a mouse model of homozygous dominant acute intermittent porphyria. **Acta Neuropathologica Communications**. https://doi.org/10.1186/s40478-020-00910-z 📗
+
+1. Bezemer, R. E. et al. (2020). Altered Levels of Decidual Immune Cell Subsets in Fetal Growth Restriction, Stillbirth, and Placental Pathology. **Frontiers in Immunology**. https://doi.org/10.3389/fimmu.2020.01898 📗
 
 1. Blagih, J. et al. (2020). Cancer-Specific Loss of p53 Leads to a Modulation of
 Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep.2019.12.028 📗
@@ -229,11 +231,13 @@ https://doi.org/10.1016/j.tranon.2020.100844 📗
 1. Milne, E. et al. (2020). Cytological and microbiological characteristics of middle ear
 effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. https://doi.org/10.1111/jvim.15792 📗
 
+1. Mohanty, A. et al. (2020). A Non-genetic Mechanism Involving the Integrin β4/Paxillin Axis Contributes to Chemoresistance in Lung Cancer. **iScience**. https://doi.org/10.1016/j.isci.2020.101496 📗
+
 1. Morral, C. et al. (2020). Zonation of Ribosomal DNA Transcription Defines a Stem Cell Hierarchy in Colorectal Cancer. **Cell Stem Cell**. https://doi.org/10.1016/j.stem.2020.04.012 😞
 
-1. Moyano‐Galceran, L. et al. (2020). Adaptive RSK‐EphA2‐GPRC5A signaling switch triggers chemotherapy resistance in ovarian cancer. **EMBO Molecular Medicine**. https://doi.org/10.15252/emmm.201911177 📗
-
 1. Morriss, N. J. et al. (2020). Automated quantification of immunohistochemical staining of large animal brain tissue using QuPath software. **Neuroscience**. https://doi.org/10.1016/j.neuroscience.2020.01.006 📗
+
+1. Moyano‐Galceran, L. et al. (2020). Adaptive RSK‐EphA2‐GPRC5A signaling switch triggers chemotherapy resistance in ovarian cancer. **EMBO Molecular Medicine**. https://doi.org/10.15252/emmm.201911177 📗
 
 1. Mulvaney, E. et al. (2020). NTP42, a novel antagonist of the thromboxane receptor, attenuates experimentally induced pulmonary arterial hypertension. **BMC Pulmonary Medicine**. https://dx.doi.org/10.21203/rs.2.18445/v4 📗
 
@@ -260,6 +264,8 @@ effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. h
 1. Pilot, T. et al. (2020). Heat shock and HSP70 regulate 5-FU-mediated caspase-1 activation in myeloid-derived suppressor cells and tumor growth in mice. **Journal for ImmunoTherapy of Cancer**. http://dx.doi.org/10.1136/jitc-2019-000478 😞
 
 1. Plekhanov, A. A. et al. (2020). Histological validation of in vivo assessment of cancer tissue inhomogeneity and automated morphological segmentation enabled by Optical Coherence Elastography. **Scientific Reports**. https://doi.org/10.1038/s41598-020-68631-w 📗
+
+1. Portman, N. et al. (2020). MDM2 inhibition in combination with endocrine therapy and CDK4/6 inhibition for the treatment of ER-positive breast cancer. **Breast Cancer Research**. https://doi.org/10.1186/s13058-020-01318-2 😞
 
 1. Prieto‐Garcia, C. et al. (2020). Maintaining protein stability of ∆Np63 via USP28 is required by squamous cancer cells. **EMBO Molecular Medicine**. https://doi.org/10.15252/emmm.201911101 📗
 
