@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (148)
+* [2020](#2020) (149)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -309,6 +309,8 @@ multiple intestinal neoplasia (Min) mice. **International Journal of Experimenta
 1. Sirotkina, M. A. et al. (2020). In vivo assessment of functional and morphological alterations in tumors under treatment using OCT-angiography combined with OCT-elastography. **Biomedical Optics Express**. https://doi.org/10.1364/BOE.386419 😞
 
 1. Śledzińska, A. et al. (2020). Regulatory T Cells Restrain Interleukin-2- and Blimp-1-Dependent Acquisition of Cytotoxic Function by CD4+ T Cells.  **Immunity**. https://doi.org/10.1016/j.immuni.2019.12.007 😞
+
+1. Song, K. Y. et al. (2020). Correlation of MET and PD-L1 Expression in Malignant Melanoma. **Cancers**. https://doi.org/10.3390/cancers12071847 📗
 
 1. Sparkenbaugh, E. M. et al. (2020). High molecular weight kininogen contributes to early mortality and kidney dysfunction in a mouse model of sickle cell disease. **Journal of Thrombosis and Haemostasis**. https://doi.org/10.1111/jth.14972 😞
 
