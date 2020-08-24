@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (140)
+* [2020](#2020) (144)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -54,6 +54,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Beck, O. et al. (2020). Safety and Activity of the Combination of Ceritinib and Dasatinib in Osteosarcoma. **Cancers**. https://doi.org/10.3390/cancers12040793 📗
 
 1. Bell, A. M. et al. (2020). Expression of green fluorescent protein defines a specific population of lamina II excitatory interneurons in the GRP::eGFP mouse. **Scientific Reports**. https://doi.org/10.1038/s41598-020-69711-7 😞
+
+1. Belluco, S. et al. (2020). FOXP3, CD208, and CD206 Expression in Canine Cutaneous Histiocytoma. **Veterinary Pathology**. https://doi.org/10.1177/0300985820941818 📗
 
 1. Berben, L. et al. (2020). Computerized scoring protocol for identification and quantification of different immune cell populations in breast tumor regions using QuPath software. **Histopathology**. https://doi.org/10.1111/his.14108 📗
 
@@ -109,6 +111,9 @@ Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep
 1. Eshed-Eisenbach, Y. et al. (2020). Precise Spatiotemporal Control of Nodal Na+ Channel Clustering by Bone Morphogenetic Protein-1/Tolloid-like Proteinases. **Neuron**. https://doi.org/10.1016/j.neuron.2020.03.001 📗
 
 1. Eskiocak, U. et al. (2020). Differentiated agonistic antibody targeting CD137 eradicates large tumors without hepatotoxicity. **JCI Insight**. https://doi.org/10.1172/jci.insight.133647 😞
+
+1. Fagerland, S-M. T. et al. (2020). Ultrasound-Mediated Delivery of Chemotherapy into the Transgenic Adenocarcinoma of the Mouse Prostate Model. **Ultrasound in Medicine & Biology**. 
+https://doi.org/10.1016/j.ultrasmedbio.2020.07.004 📗
 
 1. Friedman, G. et al. (2020). Cancer-associated fibroblast compositions change with breast cancer progression linking the ratio of S100A4+ and PDPN+ CAFs to clinical outcome. **Nature Cancer**. https://doi.org/10.1038/s43018-020-0082-y 📗
 
@@ -178,6 +183,9 @@ cortex reveals critical period triggers and brakes. **PNAS**. https://doi.org/10
 
 1. Kim, Y. et al. (2020). Protein Expression in Metastatic Melanoma and the Link to Disease Presentation in a Range of Tumor Phenotypes. **Cancers**. https://doi.org/10.3390/cancers12030767 📗
 
+1. Klümper, N. et al. (2020). Downstream neighbor of SON (DONSON) is associated with unfavorable survival across diverse cancers with oncogenic properties in clear cell renal cell carcinoma. **Translational Oncology**. 
+https://doi.org/10.1016/j.tranon.2020.100844 📗
+
 1. Kriegsmann, M. et al. (2020). Deep Learning for the Classification of Small-Cell and Non-Small-Cell Lung Cancer. **Cancers**. https://doi.org/10.3390/cancers12061604 😞
 
 1. Kubach, J. et al. (2020). Same same but different: A Web‐based deep learning application revealed classifying features for the histopathologic distinction of cortical malformations. **Epilepsia**. https://doi.org/10.1111/epi.16447 📗
@@ -198,7 +206,10 @@ cortex reveals critical period triggers and brakes. **PNAS**. https://doi.org/10
 
 1. Liu, Y. et al. (2020). TSP1‐CD47‐SIRPα signaling facilitates the development of endometriosis by mediating the survival of ectopic endometrium. **American Journal of Reproductive Immunology**. https://doi.org/10.1111/aji.13236 📗
 
+1. Loughrey, M. et al. (2020). Identifying mismatch repair deficient colon cancer: near perfect concordance between immunohistochemistry and microsatellite instability testing in a large, population-based series. **Histopathology**. https://doi.org/10.1111/his.14233 📗
+
 1. Lucchesi, D. et al. (2020). Impaired IL‐27 Mediated Control of CD4+ T Cell Function Impacts on Ectopic Lymphoid Structure Formation in Patients with Sjögren's Syndrome. **Arthritis & Rheumatology**. https://doi.org/10.1002/art.41289 📗
+
 1. Marcelis, L. et al. (2020). In-depth characterization of the tumor microenvironment in central nervous system lymphoma reveals implications for immune-checkpoint therapy. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-020-02575-y 📗
 
 1. Mandal, R. K. et al. (2020). Temporospatial shifts within commercial laboratory mouse gut microbiota impact experimental reproducibility. **BMC Biology**. https://doi.org/10.1186/s12915-020-00810-7 📗
