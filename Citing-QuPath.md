@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (158)
+* [2020](#2020) (161)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -232,6 +232,8 @@ https://doi.org/10.1016/j.tranon.2020.100844 📗
 
 1. McLeod, R. et al. (2020). First-in-human study of AT13148, a dual ROCK-AKT inhibitor in patients with solid tumors. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-20-0700 📗
 
+1. Meran, L. et al. (2020). Engineering transplantable jejunal mucosal grafts using patient-derived organoids from children with intestinal failure. **Nature Medicine**. https://doi.org/10.1038/s41591-020-1024-z 📗
+
 1. Merritt, C. R. et al. (2020). Multiplex digital spatial profiling of proteins and RNA in fixed tissue. **Nature Biotechnology**. https://doi.org/10.1038/s41587-020-0472-9 😞
 
 1. Milne, E. et al. (2020). Cytological and microbiological characteristics of middle ear
@@ -287,6 +289,8 @@ effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. h
 multiple intestinal neoplasia (Min) mice. **International Journal of Experimental Pathology**. https://doi.org/10.1111/iep.12352 😞
 
 1. Rasmussen, J. H. et al. (2020). Does multiparametric imaging with 18F-FDG-PET/MRI capture spatial variation in immunohistochemical cancer biomarkers in head and neck squamous cell carcinoma? **British Journal of Cancer**. https://doi.org/10.1038/s41416-020-0876-9 📗
+
+1. Remmerie, A. et al. (2020). Osteopontin Expression Identifies a Subset of Recruited Macrophages Distinct from Kupffer Cells in the Fatty Liver. **Immunity**. https://doi.org/10.1016/j.immuni.2020.08.004 📗
 
 1. Roberti, M. P. et al. (2020). Chemotherapy-induced ileal crypt apoptosis and the ileal microbiome shape immunosurveillance and prognosis of proximal colon cancer. **Nature Medicine**. https://doi.org/10.1038/s41591-020-0882-8 📗
 
@@ -351,6 +355,8 @@ multiple intestinal neoplasia (Min) mice. **International Journal of Experimenta
 1. Wood, A-C. et al. (2020). Deep Learning Predicts Molecular Subtype of Muscle-invasive Bladder Cancer from Conventional Histopathological Slides. **European Urology**. https://doi.org/10.1016/j.eururo.2020.04.023 📗
 
 1. Xie, C. et al. (2020). Immune checkpoint blockade in combination with stereotactic body radiotherapy in patients with metastatic pancreatic ductal adenocarcinoma. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-19-3624 😞
+
+1. Yang, T. et al. (2020). Small-molecule modulation of the p75 neurotrophin receptor inhibits a wide range of tau molecular pathologies and their sequelae in P301S tauopathy mice. **Acta Neuropathologica Communications**. https://doi.org/10.1186/s40478-020-01034-0 😞
 
 1. Zhang, G. et al. (2020). Based on Histogram Analysis: ADC<sub>aqp</sub> Derived from Ultra-high b-Value DWI could be a Non-invasive Specific Biomarker for Rectal Cancer Prognosis. **Scientific Reports**. https://doi.org/10.1038/s41598-020-67263-4 📗
 
