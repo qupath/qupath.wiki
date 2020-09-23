@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (167)
+* [2020](#2020) (169)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -104,6 +104,8 @@ Locally Advanced Rectal Cancer. **Cells**. https://doi.org/10.3390/cells9092071 
 1. D'Anna, F. et al. (2020). DNA methylation repels binding of hypoxia-inducible transcription factors to maintain tumor immunotolerance. **Genome Biology**. https://doi.org/10.1186/s13059-020-02087-z 😞
 
 1. de Jong, I. E. M. et al. (2020). Evidence for Recipient-Derived Cells in Peribiliary Glands and Biliary Epithelium of the Large Donor Bile Ducts After Liver Transplantation. **Frontiers in Cell and Developmental Biology**. https://doi.org/10.3389/fcell.2020.00693 📗
+
+1. Deman, F. et al. (2020). Assessment of stromal tumor infiltrating lymphocytes and immunohistochemical features in invasive micropapillary breast carcinoma with long-term outcomes. **Breast Cancer Research and Treatment**. https://doi.org/10.1007/s10549-020-05913-x 📗
 
 1. Dheilly, E. et al. (2020). Cathepsin S Regulates Antigen Processing and T Cell Activity in Non-Hodgkin Lymphoma. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2020.03.016 😞
 
@@ -372,6 +374,8 @@ multiple intestinal neoplasia (Min) mice. **International Journal of Experimenta
 1. Yu, M. et al. (2020). Islet transplantation in the subcutaneous space achieves long-term euglycaemia in preclinical models of type 1 diabetes. **Nature Metabolism**. https://doi.org/10.1038/s42255-020-0269-7 📗
 
 1. Zhang, G. et al. (2020). Based on Histogram Analysis: ADC<sub>aqp</sub> Derived from Ultra-high b-Value DWI could be a Non-invasive Specific Biomarker for Rectal Cancer Prognosis. **Scientific Reports**. https://doi.org/10.1038/s41598-020-67263-4 📗
+
+1. Zhou, S. et al. (2020). Deep learning assistance for the histopathologic diagnosis of _Helicobacter pylori_. **Intelligence-Based Medicine**. https://doi.org/10.1016/j.ibmed.2020.100004 📗
 
 1. Zhu, L. et al. (2020). Focused ultrasound for safe and effective release of brain tumor biomarkers into the peripheral circulation. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0234182 📗
 
