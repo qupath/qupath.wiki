@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (164)
+* [2020](#2020) (167)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -67,6 +67,9 @@ The following key indicates what, if anything, was cited in the main references 
 Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep.2019.12.028 📗
 
 1. Bolm, L. et al. (2020). Alignment of stroma fibers, microvessel density and immune cell populations determine overall survival in pancreatic cancer—An analysis of stromal morphology. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0234568 📗
+
+1. Boustani, J. et al. (2020). Radiotherapy Scheme Effect on PD-L1 Expression for
+Locally Advanced Rectal Cancer. **Cells**. https://doi.org/10.3390/cells9092071 📗
 
 1. Brial, F. et al. (2020). The Natural Metabolite 4-Cresol Improves Glucose Homeostasis and Enhances β-Cell Function. **Cell Reports**. https://doi.org/10.1016/j.celrep.2020.01.066 😞
 
@@ -191,6 +194,8 @@ cortex reveals critical period triggers and brakes. **PNAS**. https://doi.org/10
 
 1. Klümper, N. et al. (2020). Downstream neighbor of SON (DONSON) is associated with unfavorable survival across diverse cancers with oncogenic properties in clear cell renal cell carcinoma. **Translational Oncology**. 
 https://doi.org/10.1016/j.tranon.2020.100844 📗
+
+1. Kretschmer, T. et al. (2020). Maternal high fat diet-induced obesity affects trophoblast differentiation and placental function in mice. **Biology of Reproduction**. https://doi.org/10.1093/biolre/ioaa166 😞
 
 1. Kriegsmann, M. et al. (2020). Deep Learning for the Classification of Small-Cell and Non-Small-Cell Lung Cancer. **Cancers**. https://doi.org/10.3390/cancers12061604 😞
 
@@ -335,6 +340,8 @@ multiple intestinal neoplasia (Min) mice. **International Journal of Experimenta
 1. Song, K. Y. et al. (2020). Correlation of MET and PD-L1 Expression in Malignant Melanoma. **Cancers**. https://doi.org/10.3390/cancers12071847 📗
 
 1. Sparkenbaugh, E. M. et al. (2020). High molecular weight kininogen contributes to early mortality and kidney dysfunction in a mouse model of sickle cell disease. **Journal of Thrombosis and Haemostasis**. https://doi.org/10.1111/jth.14972 😞
+
+1. Starkl, P. et al. (2020). IgE Effector Mechanisms, in Concert with Mast Cells, Contribute to Acquired Host Defense against _Staphylococcus aureus_. **Immunity**. https://doi.org/10.1016/j.immuni.2020.08.002 📗
 
 1. Stranahan, L. W. et al. (2020). Evaluation of the Efficacy of the _Brucella canis_ RM6/66 ΔvjbR Vaccine Candidate for Protection against B. _canis_ Infection in Mice. **mSphere**. https://doi.org/10.1128/mSphere.00172-20 📗
 
