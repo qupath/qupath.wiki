@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (169)
+* [2020](#2020) (174)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -175,6 +175,8 @@ https://doi.org/10.1016/j.canlet.2020.05.001 😞
 
 1. Jung, S. et al. (2020). Seizure-induced neuronal apoptosis is related to dysregulation of the RNA-edited GluR2 subunit in the developing mouse brain. **Brain Research**. https://doi.org/10.1016/j.brainres.2020.146760 😞
 
+1. Junttila, A. et al. (2020). Immunophenotype based on inflammatory cells, PD-1/PD-L1 signalling pathway and M2 macrophages predicts survival in gastric cancer. **British Journal of Cancer**. https://doi.org/10.1038/s41416-020-01053-7 😞
+
 1. Kaalund, S. S. et al. (2020). Locus coeruleus pathology in progressive supranuclear palsy, and its relation to disease severity. **Acta Neuropathologica Communications**. https://doi.org/10.1186/s40478-020-0886-0 😞
 
 1. Kalish, B. T. et al. (2020). Single-nucleus RNA sequencing of mouse auditory
@@ -266,6 +268,8 @@ effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. h
 
 1. Ng, S. S. et al. (2020). The NK cell granule protein NKG7 regulates cytotoxic granule exocytosis and inflammation. **Nature Immunology**. https://doi.org/10.1038/s41590-020-0758-6 😞
 
+1. Nikitin, P. V. et al. (2020). Identification of different cell clusters in the endothelium of atherosclerotic vessels and determination of inter-cluster gradient of proliferative and inflammatory activity as new diagnostic markers. **Biotechnic & Histochemistry**. https://doi.org/10.1080/10520295.2020.1823016 📗
+
 1. Nolan, M. et al. (2020). Quantitative patterns of motor cortex proteinopathy across ALS genotypes. **Acta Neuropathologica Communications**. https://doi.org/10.1186/s40478-020-00961-2 📗
 
 1. Norberg, K. J. et al. (2020). A novel pancreatic tumour and stellate cell 3D co-culture spheroid model. **BMC Cancer**. https://doi.org/10.1186/s12885-020-06867-5 📗
@@ -294,6 +298,8 @@ effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. h
 
 1. Pulsawatdi, A. V. et al. (2020). A robust multiplex immunofluorescence and digital pathology workflow for the characterisation of the tumour immune microenvironment. **Molecular Oncology**. https://doi.org/10.1002/1878-0261.12764 📗
 
+1. Rajakumar, S. A. et al. (2020). B cell acute lymphoblastic leukemia cells mediate RANK-RANKL–dependent bone destruction. **Science Translational Medicine**. https://doi.org/10.1126/scitranslmed.aba5942 📗
+
 1. Ramos, C. V. et al. (2020). Cell Competition, the Kinetics of Thymopoiesis, and Thymus Cellularity Are Regulated by DoubleNegative 2 to 3 Early Thymocytes. **Cell Reports**. https://doi.org/10.1016/j.celrep.2020.107910 📗
 
 1. Raposo, T. P. et al. (2020). Tensin4 (TNS4) is upregulated by Wnt signalling in adenomas in
@@ -318,6 +324,8 @@ multiple intestinal neoplasia (Min) mice. **International Journal of Experimenta
 1. Rubey, M. et al. (2020). DLL1- and DLL4-Mediated Notch Signaling is Essential for Adult Pancreatic Islet Homeostasis. **Diabetes**. https://doi.org/10.2337/db19-0795 📗
 
 1. Safari, R. et al. (2020). Ablation of non-coding RNAs affects bovine leukemia virus B lymphocyte proliferation and abrogates oncogenesis. **PLoS Pathogens**. https://doi.org/10.1371/journal.ppat.1008502 😞
+
+1. Saleh, R. et al. (2020). Differential gene expression of tumor-infiltrating CD8+ T cells in advanced versus early-stage colorectal cancer and identification of a gene signature of poor prognosis. **Journal for ImmunoTherapy of Cancer**. http://dx.doi.org/10.1136/jitc-2020-001294 📗
 
 1. Samueli, B. et al. (2020). Remote pathology education during the COVID-19 era: Crisis converted to opportunity. **Annals of Diagnostic Pathology**. https://doi.org/10.1016/j.anndiagpath.2020.151612 😞
 
@@ -374,6 +382,8 @@ multiple intestinal neoplasia (Min) mice. **International Journal of Experimenta
 1. Yu, M. et al. (2020). Islet transplantation in the subcutaneous space achieves long-term euglycaemia in preclinical models of type 1 diabetes. **Nature Metabolism**. https://doi.org/10.1038/s42255-020-0269-7 📗
 
 1. Zhang, G. et al. (2020). Based on Histogram Analysis: ADC<sub>aqp</sub> Derived from Ultra-high b-Value DWI could be a Non-invasive Specific Biomarker for Rectal Cancer Prognosis. **Scientific Reports**. https://doi.org/10.1038/s41598-020-67263-4 📗
+
+1. Zheng, H. et al. Overexpression of Long Noncoding RNA _HOTAIR_ Is a Unique Epigenetic Characteristic of Myxopapillary Ependymoma. **Journal of Neuropathology & Experimental Neurology**. https://doi.org/10.1093/jnen/nlaa103 📗
 
 1. Zhou, S. et al. (2020). Deep learning assistance for the histopathologic diagnosis of _Helicobacter pylori_. **Intelligence-Based Medicine**. https://doi.org/10.1016/j.ibmed.2020.100004 📗
 
