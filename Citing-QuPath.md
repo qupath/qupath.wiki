@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (174)
+* [2020](#2020) (182)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -66,6 +66,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Blagih, J. et al. (2020). Cancer-Specific Loss of p53 Leads to a Modulation of
 Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep.2019.12.028 📗
 
+1. Blajan, I. et al. (2020). Comprehensive Analysis of the ATP-binding Cassette Subfamily B Across Renal Cancers Identifies ABCB8 Overexpression in Phenotypically Aggressive Clear Cell Renal Cell Carcinoma. **European Urology Focus**. https://doi.org/10.1016/j.euf.2020.09.007 📗
+
 1. Bolm, L. et al. (2020). Alignment of stroma fibers, microvessel density and immune cell populations determine overall survival in pancreatic cancer—An analysis of stromal morphology. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0234568 📗
 
 1. Boustani, J. et al. (2020). Radiotherapy Scheme Effect on PD-L1 Expression for
@@ -85,9 +87,13 @@ Locally Advanced Rectal Cancer. **Cells**. https://doi.org/10.3390/cells9092071 
 
 1. Challoner, B. R. et al. (2020). Computational image analysis of T-cell infiltrates in resectable gastric cancer: association with survival and molecular subtypes. **Journal of the National Cancer Institute**. https://doi.org/10.1093/jnci/djaa051 📗
 
+1. Chatzopoulos, K. et al. (2020). Transcriptomic and Immunophenotypic Characterization of Tumor Immune Microenvironment in Squamous Cell Carcinoma of the Oral Tongue. **Head and Neck Pathology**. 📗
+
 1. Chaursiya, S. et al. (2020). Oncolytic poxvirus CF33-hNIS-ΔF14.5 favorably modulates tumor immune microenvironment and works synergistically with anti-PD-L1 antibody in a triple-negative breast cancer model. **OncoImmunology**. https://doi.org/10.1080/2162402X.2020.1729300 😞
 
 1. Chen, W-T. et al. (2020). Spatial Transcriptomics and In Situ Sequencing to Study Alzheimer’s Disease. **Cell**. https://doi.org/10.1016/j.cell.2020.06.038 📗
+
+1. Chou, M. et al. (2020). Optimization of an automated tumor-infiltrating lymphocyte algorithm for improved prognostication in primary melanoma. **Modern Pathology**. https://doi.org/10.1038/s41379-020-00686-6 📗
 
 1. Chung, K. M. et al. (2020). Endocrine-Exocrine Signaling Drives Obesity-Associated Pancreatic Ductal Adenocarcinoma. **Cell**. https://doi.org/10.1016/j.cell.2020.03.062 😞
 
@@ -151,6 +157,8 @@ https://doi.org/10.1016/j.ultrasmedbio.2020.07.004 📗
 1. Haasnoot, K. J. C. et al. (2020). Associations of non-pedunculated T1 colorectal adenocarcinoma outcome with consensus molecular subtypes, immunoscore, and microsatellite status: a multicenter case-cohort study. **Modern Pathology**. https://doi.org/10.1038/s41379-020-0598-9 📗
 
 1. Hameed, Z. et al. (2020). Breast Cancer Histopathology Image Classification Using an Ensemble of Deep Learning Models. **Sensors**. https://doi.org/10.3390/s20164373 📗
+
+1. Hases, L. et al. (2020). High-fat diet and estrogen impacts the colon and its transcriptome in a sex-dependent manner. **Scientific Reports**. https://doi.org/10.1038/s41598-020-73166-1 😞
 
 1. He, Z. et al. (2020). Loss of the proprotein convertase _Furin_ in T cells represses mammary tumorigenesis in oncogene-driven triple negative breast cancer. **Cancer Letters**. 
 https://doi.org/10.1016/j.canlet.2020.05.001 😞
@@ -245,6 +253,8 @@ https://doi.org/10.1016/j.tranon.2020.100844 📗
 
 1. Merritt, C. R. et al. (2020). Multiplex digital spatial profiling of proteins and RNA in fixed tissue. **Nature Biotechnology**. https://doi.org/10.1038/s41587-020-0472-9 😞
 
+1. Milan, M. et al. (2020). Pancreatic Cancer Cells Require the Transcription Factor MYRF to Maintain ER Homeostasis. **Developmental Cell**. https://doi.org/10.1016/j.devcel.2020.09.011 📗
+
 1. Milne, E. et al. (2020). Cytological and microbiological characteristics of middle ear
 effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. https://doi.org/10.1111/jvim.15792 📗
 
@@ -273,6 +283,8 @@ effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. h
 1. Nolan, M. et al. (2020). Quantitative patterns of motor cortex proteinopathy across ALS genotypes. **Acta Neuropathologica Communications**. https://doi.org/10.1186/s40478-020-00961-2 📗
 
 1. Norberg, K. J. et al. (2020). A novel pancreatic tumour and stellate cell 3D co-culture spheroid model. **BMC Cancer**. https://doi.org/10.1186/s12885-020-06867-5 📗
+
+1. Oberbeck, S. et al. (2020). Non-canonical effector functions of the T-memory-like T-PLL cell are shaped by cooperative TCL1A and TCR signaling. **Blood**. https://doi.org/10.1182/blood.2019003348 📗
 
 1. Ohm, D. T. et al. (2020). Degeneration of the locus coeruleus is a common feature of tauopathies and distinct from TDP-43 proteinopathies in the frontotemporal lobar degeneration spectrum. **Acta Neuropathologica**. https://doi.org/10.1007/s00401-020-02210-1 😞
 
@@ -343,6 +355,8 @@ multiple intestinal neoplasia (Min) mice. **International Journal of Experimenta
 
 1. Siersbaek, R. et al. (2020). IL6/STAT3 Signaling Hijacks Estrogen Receptor α Enhancers to Drive Breast Cancer Metastasis. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2020.06.007 📗
 
+1. Sieviläinen, M. et al. (2020). Evaluation Challenges in the Validation of B7-H3 as Oral Tongue Cancer Prognosticator. **Head and Neck Pathology**. https://doi.org/10.1007/s12105-020-01222-3 📗
+
 1. Sirotkina, M. A. et al. (2020). In vivo assessment of functional and morphological alterations in tumors under treatment using OCT-angiography combined with OCT-elastography. **Biomedical Optics Express**. https://doi.org/10.1364/BOE.386419 😞
 
 1. Śledzińska, A. et al. (2020). Regulatory T Cells Restrain Interleukin-2- and Blimp-1-Dependent Acquisition of Cytotoxic Function by CD4+ T Cells.  **Immunity**. https://doi.org/10.1016/j.immuni.2019.12.007 😞
@@ -383,7 +397,9 @@ multiple intestinal neoplasia (Min) mice. **International Journal of Experimenta
 
 1. Zhang, G. et al. (2020). Based on Histogram Analysis: ADC<sub>aqp</sub> Derived from Ultra-high b-Value DWI could be a Non-invasive Specific Biomarker for Rectal Cancer Prognosis. **Scientific Reports**. https://doi.org/10.1038/s41598-020-67263-4 📗
 
-1. Zheng, H. et al. Overexpression of Long Noncoding RNA _HOTAIR_ Is a Unique Epigenetic Characteristic of Myxopapillary Ependymoma. **Journal of Neuropathology & Experimental Neurology**. https://doi.org/10.1093/jnen/nlaa103 📗
+1. Zhang, Y. et al. (2020). Mutant IDH Sensitizes Gliomas to Endoplasmic Reticulum Stress and Triggers Apoptosis via miR-183-Mediated Inhibition of Semaphorin 3E. **Cancer Research**. https://doi.org/10.1158/0008-5472.CAN-19-0054 📗
+
+1. Zheng, H. et al. (2020) Overexpression of Long Noncoding RNA _HOTAIR_ Is a Unique Epigenetic Characteristic of Myxopapillary Ependymoma. **Journal of Neuropathology & Experimental Neurology**. https://doi.org/10.1093/jnen/nlaa103 📗
 
 1. Zhou, S. et al. (2020). Deep learning assistance for the histopathologic diagnosis of _Helicobacter pylori_. **Intelligence-Based Medicine**. https://doi.org/10.1016/j.ibmed.2020.100004 📗
 
