@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (182)
+* [2020](#2020) (187)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -95,6 +95,8 @@ Locally Advanced Rectal Cancer. **Cells**. https://doi.org/10.3390/cells9092071 
 
 1. Chou, M. et al. (2020). Optimization of an automated tumor-infiltrating lymphocyte algorithm for improved prognostication in primary melanoma. **Modern Pathology**. https://doi.org/10.1038/s41379-020-00686-6 📗
 
+1. Chung, G. et al. (2020). Persistent Activity of Metabotropic Glutamate Receptor 5 in the Periaqueductal Gray Constrains Emergence of Chronic Neuropathic Pain. **Current Biology**. https://doi.org/10.1016/j.cub.2020.09.008 📗
+
 1. Chung, K. M. et al. (2020). Endocrine-Exocrine Signaling Drives Obesity-Associated Pancreatic Ductal Adenocarcinoma. **Cell**. https://doi.org/10.1016/j.cell.2020.03.062 😞
 
 1. Clé, M. et al. (2020). Study of Usutu virus neuropathogenicity in mice and human cellular models. **PLOS Neglected Tropical Diseases**. https://doi.org/10.1371/journal.pntd.0008223 😞
@@ -148,6 +150,8 @@ https://doi.org/10.1016/j.ultrasmedbio.2020.07.004 📗
 
 1. Gruber, T. et al. (2020). IL-32γ potentiates tumor immunity in melanoma. **JCI Insight**. https://doi.org/10.1172/jci.insight.138772 📗
 
+1. Guadagno, A. et al. (2020). It is all in the right amygdala: increased synaptic plasticity and perineuronal nets in male, but not female juvenile rat pups after exposure to early-life stress. **Journal of Neuroscience**. https://doi.org/10.1523/JNEUROSCI.1029-20.2020 😞
+
 1. Gualandi, M. et al. (2020). Oncogenic ALK<sup>F1174L</sup> drives tumorigenesis in cutaneous squamous cell carcinoma. **Life Science Alliance**. https://dx.doi.org/10.26508/lsa.201900601 📗
 
 1. Gullo, I. et al. (2020). The Dysfunctional Immune System in Common Variable Immunodeficiency Increases the Susceptibility to Gastric Cancer. **Cells**. https://doi.org/10.3390/cells9061498 📗
@@ -162,6 +166,8 @@ https://doi.org/10.1016/j.ultrasmedbio.2020.07.004 📗
 
 1. He, Z. et al. (2020). Loss of the proprotein convertase _Furin_ in T cells represses mammary tumorigenesis in oncogene-driven triple negative breast cancer. **Cancer Letters**. 
 https://doi.org/10.1016/j.canlet.2020.05.001 😞
+
+1. Hecht, M. et al. (2020). Safety and efficacy of single cycle induction treatment with cisplatin/docetaxel/ durvalumab/tremelimumab in locally advanced HNSCC: first results of CheckRad-CD8. **Journal for ImmunoTherapy of Cancer**. http://dx.doi.org/10.1136/jitc-2020-001378 📗
 
 1. Herrspiegel, C. et al. (2020). Digital morphometry of tumor nuclei correlates to BAP-1 status, monosomy 3, gene expression class and survival in uveal melanoma. **Experimental Eye Research**. https://doi.org/10.1016/j.exer.2020.107987 📗
 
@@ -241,6 +247,8 @@ https://doi.org/10.1016/j.tranon.2020.100844 📗
 
 1. Mannix, R. et al. (2020). Internal jugular vein compression collar mitigates histopathological alterations after closed head rotational head impact in swine: A pilot study. **Neuroscience**. https://doi.org/10.1016/j.neuroscience.2020.04.009 😞 
 
+1. Marino, N. et al. (2020). Upregulation of lipid metabolism genes in the breast prior to cancer diagnosis. **npj Breast Cancer**. https://doi.org/10.1038/s41523-020-00191-8 📗
+
 1. Marotte, L. et al. (2020). Increased antitumor efficacy of PD-1-deficient melanoma-specific human lymphocytes. **Journal for ImmunoTherapy of Cancer**. http://dx.doi.org/10.1136/jitc-2019-000311 📗
 
 1. Martino, F. et al. (2020). A Machine-learning Approach for the Assessment of the Proliferative Compartment of Solid Tumors on Hematoxylin-Eosin-Stained Sections. **Cancers**. https://doi.org/10.3390/cancers12051344 📗
@@ -285,6 +293,8 @@ effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. h
 1. Norberg, K. J. et al. (2020). A novel pancreatic tumour and stellate cell 3D co-culture spheroid model. **BMC Cancer**. https://doi.org/10.1186/s12885-020-06867-5 📗
 
 1. Oberbeck, S. et al. (2020). Non-canonical effector functions of the T-memory-like T-PLL cell are shaped by cooperative TCL1A and TCR signaling. **Blood**. https://doi.org/10.1182/blood.2019003348 📗
+
+1. Oh, J. H. Elevated GCN5 expression confers tamoxifen resistance by upregulating AIB1 expression in ER-positive breast cancer. **Cancer Letters**. https://doi.org/10.1016/j.canlet.2020.09.017 😞
 
 1. Ohm, D. T. et al. (2020). Degeneration of the locus coeruleus is a common feature of tauopathies and distinct from TDP-43 proteinopathies in the frontotemporal lobar degeneration spectrum. **Acta Neuropathologica**. https://doi.org/10.1007/s00401-020-02210-1 😞
 
