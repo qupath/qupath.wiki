@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (187)
+* [2020](#2020) (190)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -204,6 +204,8 @@ cortex reveals critical period triggers and brakes. **PNAS**. https://doi.org/10
 
 1. Kesar, N. et al. (2020). Prognostic impact of CD8-positive tumour-infiltrating lymphocytes and PD-L1 expression in salivary gland cancer. **Oral Oncology**. https://doi.org/10.1016/j.oraloncology.2020.104931 📗
 
+1. Kilvaer, T. K. et al. (2020). Digitally Quantified CD8+ Cells – The Best Candidate Marker for an Immune Cell Score in NSCLC? **Carcinogenesis**. https://doi.org/10.1093/carcin/bgaa105 📗
+
 1. Kim, J. H. et al. (2020). Multi-Spheroid-Loaded Human Acellular Dermal Matrix Carrier Preserves Its Spheroid Shape and Improves In Vivo Adipose-Derived Stem Cell Delivery and Engraftment. **Tissue Engineering and Regenerative Medicine**. https://doi.org/10.1007/s13770-020-00252-w 📗
 
 1. Kim, Y. et al. (2020). Identification and Validation of VEGFR2 Kinase as a Target of Voacangine by a Systematic Combination of DARTS and MSI. **Biomolecules**. https://doi.org/10.3390/biom10040508 📗
@@ -228,6 +230,8 @@ https://doi.org/10.1016/j.tranon.2020.100844 📗
 1. Lee, J.A. et al. (2020). Differential immune microenvironmental features of microsatellite-unstable colorectal cancers according to Fusobacterium nucleatum status. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-020-02657-x 📗
 
 1. Liot, S. et al. (2020). Loss of Tenascin-X expression during tumor progression: A new pan-cancer marker. **Matrix Biology Plus**. https://doi.org/10.1016/j.mbplus.2020.100021 😞
+
+1. Liu, B. et al. (2020). Mutant SF3B1 promotes AKT and NF-kB driven mammary tumorigenesis. **Journal of Clinical Investigation**. https://doi.org/10.1172/JCI138315 📗
 
 1. Liu, C-H. et al. (2020). Nodal β spectrins are required to maintain Na+ channel clustering and axon integrity. **eLife**. https://doi.org/10.7554/eLife.52378.sa1 📗
 
@@ -334,6 +338,9 @@ multiple intestinal neoplasia (Min) mice. **International Journal of Experimenta
 1. Roberti, M. P. et al. (2020). Chemotherapy-induced ileal crypt apoptosis and the ileal microbiome shape immunosurveillance and prognosis of proximal colon cancer. **Nature Medicine**. https://doi.org/10.1038/s41591-020-0882-8 📗
 
 1. Robertson, S. et al. (2020). Prognostic potential of automated Ki67 evaluation in breast cancer: different hot spot definitions versus true global score. **Breast Cancer Research and Treatment**. https://doi.org/10.1007/s10549-020-05752-w 📗
+
+
+1. Roelofs, A. J. (2020). Identification of the skeletal progenitor cells forming osteophytes in osteoarthritis. **Osteoarthritis**. https://doi.org/10.1136/annrheumdis-2020-218350 📗
 
 1. Roider, T. et al. (2020). Dissecting intratumour heterogeneity of nodal B-cell lymphomas at the transcriptional, genetic and drug-response levels. **Nature Cell Biology**. https://doi.org/10.1038/s41556-020-0532-x 📗
 
