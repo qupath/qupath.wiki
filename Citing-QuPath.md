@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (190)
+* [2020](#2020) (193)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -130,6 +130,8 @@ Locally Advanced Rectal Cancer. **Cells**. https://doi.org/10.3390/cells9092071 
 1. Fagerland, S-M. T. et al. (2020). Ultrasound-Mediated Delivery of Chemotherapy into the Transgenic Adenocarcinoma of the Mouse Prostate Model. **Ultrasound in Medicine & Biology**. 
 https://doi.org/10.1016/j.ultrasmedbio.2020.07.004 📗
 
+1. Fahr, L. et al. (2020). Expression of the _EWSR1-FLI1_ fusion oncogene in pancreas cells drives pancreatic atrophy and lipomatosis. **Pancreatology**. https://doi.org/10.1016/j.pan.2020.10.033 😞
+
 1. Friedman, G. et al. (2020). Cancer-associated fibroblast compositions change with breast cancer progression linking the ratio of S100A4+ and PDPN+ CAFs to clinical outcome. **Nature Cancer**. https://doi.org/10.1038/s43018-020-0082-y 📗
 
 1. Frangež, Z. et al. (2020). BIF-1 inhibits both mitochondrial and glycolytic ATP production: its downregulation promotes melanoma growth. **Oncogene**. https://doi.org/10.1038/s41388-020-1339-8 📗
@@ -139,6 +141,8 @@ https://doi.org/10.1016/j.ultrasmedbio.2020.07.004 📗
 1. Gil, K. N. et al. (2020). Rorqual whale nasal plugs: protecting the respiratory tract against water entry and barotrauma. **Journal of Experimental Biology**. https://doi.org/10.1242/jeb.219691 📗
 
 1. Gilardi, M. et al. (2020). Tipifarnib as a Precision Therapy for HRAS-Mutant Head and Neck Squamous Cell Carcinomas. **Molecular Cancer Therapeutics**. https://doi.org/10.1158/1535-7163.MCT-19-0958 😞
+
+1. Gillich, A. et al. (2020). Capillary cell-type specialization in the alveolus. **Nature**. https://doi.org/10.1038/s41586-020-2822-7 📗
 
 1. Gitto, S. B. et al. (2020). Identification of a novel IL-5 signaling pathway in chronic pancreatitis and crosstalk with pancreatic tumor cells. **Cell Communication and Signaling**. https://doi.org/10.1186/s12964-020-00594-x 📗
 
@@ -197,6 +201,8 @@ https://doi.org/10.1016/j.canlet.2020.05.001 😞
 cortex reveals critical period triggers and brakes. **PNAS**. https://doi.org/10.1073/pnas.1920433117 📗
 
 1. Karn, T. et al. (2020). A small hypoxia signature predicted pCR response to bevacizumab in the neoadjuvant GeparQuinto breast cancer trial. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-19-1954 📗
+
+1. Kather, J. et al. (2020). Pan-cancer image-based detection of clinically actionable genetic alterations. **Nature Cancer**. https://doi.org/10.1038/s43018-020-0087-6 📗
 
 1. Kerby, A. et al. (2020). Placental Morphology and Cellular Characteristics in Stillbirths in Women With Diabetes and Unexplained Stillbirths. **Archives of Pathology & Laboratory Medicine**. https://doi.org/10.5858/arpa.2019-0524-OA 📗
 
