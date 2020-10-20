@@ -129,8 +129,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Eskiocak, U. et al. (2020). Differentiated agonistic antibody targeting CD137 eradicates large tumors without hepatotoxicity. **JCI Insight**. https://doi.org/10.1172/jci.insight.133647 😞
 
-1. Fagerland, S-M. T. et al. (2020). Ultrasound-Mediated Delivery of Chemotherapy into the Transgenic Adenocarcinoma of the Mouse Prostate Model. **Ultrasound in Medicine & Biology**. 
-https://doi.org/10.1016/j.ultrasmedbio.2020.07.004 📗
+1. Fagerland, S-M. T. et al. (2020). Ultrasound-Mediated Delivery of Chemotherapy into the Transgenic Adenocarcinoma of the Mouse Prostate Model. **Ultrasound in Medicine & Biology**. https://doi.org/10.1016/j.ultrasmedbio.2020.07.004 📗
 
 1. Fahr, L. et al. (2020). Expression of the _EWSR1-FLI1_ fusion oncogene in pancreas cells drives pancreatic atrophy and lipomatosis. **Pancreatology**. https://doi.org/10.1016/j.pan.2020.10.033 😞
 
@@ -170,8 +169,7 @@ https://doi.org/10.1016/j.ultrasmedbio.2020.07.004 📗
 
 1. Hases, L. et al. (2020). High-fat diet and estrogen impacts the colon and its transcriptome in a sex-dependent manner. **Scientific Reports**. https://doi.org/10.1038/s41598-020-73166-1 😞
 
-1. He, Z. et al. (2020). Loss of the proprotein convertase _Furin_ in T cells represses mammary tumorigenesis in oncogene-driven triple negative breast cancer. **Cancer Letters**. 
-https://doi.org/10.1016/j.canlet.2020.05.001 😞
+1. He, Z. et al. (2020). Loss of the proprotein convertase _Furin_ in T cells represses mammary tumorigenesis in oncogene-driven triple negative breast cancer. **Cancer Letters**. https://doi.org/10.1016/j.canlet.2020.05.001 😞
 
 1. Hecht, M. et al. (2020). Safety and efficacy of single cycle induction treatment with cisplatin/docetaxel/ durvalumab/tremelimumab in locally advanced HNSCC: first results of CheckRad-CD8. **Journal for ImmunoTherapy of Cancer**. http://dx.doi.org/10.1136/jitc-2020-001378 📗
 
@@ -223,8 +221,7 @@ https://doi.org/10.1016/j.canlet.2020.05.001 😞
 
 1. Kim, Y. et al. (2020). Protein Expression in Metastatic Melanoma and the Link to Disease Presentation in a Range of Tumor Phenotypes. **Cancers**. https://doi.org/10.3390/cancers12030767 📗
 
-1. Klümper, N. et al. (2020). Downstream neighbor of SON (DONSON) is associated with unfavorable survival across diverse cancers with oncogenic properties in clear cell renal cell carcinoma. **Translational Oncology**. 
-https://doi.org/10.1016/j.tranon.2020.100844 📗
+1. Klümper, N. et al. (2020). Downstream neighbor of SON (DONSON) is associated with unfavorable survival across diverse cancers with oncogenic properties in clear cell renal cell carcinoma. **Translational Oncology**. https://doi.org/10.1016/j.tranon.2020.100844 📗
 
 1. Kretschmer, T. et al. (2020). Maternal high fat diet-induced obesity affects trophoblast differentiation and placental function in mice. **Biology of Reproduction**. https://doi.org/10.1093/biolre/ioaa166 😞
 
