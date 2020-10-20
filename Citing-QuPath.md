@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (193)
+* [2020](#2020) (197)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -113,6 +113,8 @@ Locally Advanced Rectal Cancer. **Cells**. https://doi.org/10.3390/cells9092071 
 
 1. de Jong, I. E. M. et al. (2020). Evidence for Recipient-Derived Cells in Peribiliary Glands and Biliary Epithelium of the Large Donor Bile Ducts After Liver Transplantation. **Frontiers in Cell and Developmental Biology**. https://doi.org/10.3389/fcell.2020.00693 📗
 
+1. Decker, J. T. et al. (2020). Cyclin E overexpression confers resistance to trastuzumab through noncanonical phosphorylation of SMAD3 in HER2+ breast cancer. **Cancer Biology & Therapy**. https://doi.org/10.1080/15384047.2020.1818518 📗
+
 1. Deman, F. et al. (2020). Assessment of stromal tumor infiltrating lymphocytes and immunohistochemical features in invasive micropapillary breast carcinoma with long-term outcomes. **Breast Cancer Research and Treatment**. https://doi.org/10.1007/s10549-020-05913-x 📗
 
 1. Dheilly, E. et al. (2020). Cathepsin S Regulates Antigen Processing and T Cell Activity in Non-Hodgkin Lymphoma. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2020.03.016 😞
@@ -187,6 +189,8 @@ https://doi.org/10.1016/j.canlet.2020.05.001 😞
 
 1. Humphries, M. P. et al. (2020). The adaptive immune and immune checkpoint landscape of neoadjuvant treated esophageal adenocarcinoma using digital pathology quantitation. **BMC Cancer**. https://doi.org/10.1186/s12885-020-06987-y 📗
 
+1. Jiang, J. et al. (2020). Image-to-image translation for automatic ink removal in whole slide images. **Journal of Medical Imaging**. https://doi.org/10.1117/1.JMI.7.5.057502 📗
+
 1. Julià, A. et al. (2020). Lower peripheral helper T cell levels in the synovium are associated with a better response to anti-TNF therapy in rheumatoid arthritis. **Arthritis Research & Therapy**. https://doi.org/10.1186/s13075-020-02287-9 📗
 
 1. Jung, M. et al. (2020). CK14 Expression Identifies a Basal/Squamous-Like Type of Papillary Non-Muscle-Invasive Upper Tract Urothelial Carcinoma. **Frontiers in Oncology**. https://doi.org/10.3389/fonc.2020.00623 📗
@@ -207,6 +211,8 @@ cortex reveals critical period triggers and brakes. **PNAS**. https://doi.org/10
 1. Kerby, A. et al. (2020). Placental Morphology and Cellular Characteristics in Stillbirths in Women With Diabetes and Unexplained Stillbirths. **Archives of Pathology & Laboratory Medicine**. https://doi.org/10.5858/arpa.2019-0524-OA 📗
 
 1. Kelly, L. et al. (2020). Increased Hypothalamic Projections to the Lateral Hypothalamus and Responses to Leptin in Rat Neonates From High Fat Fed Mothers. **Frontiers in Neuroscience**. https://doi.org/10.3389/fnins.2019.01454 📗
+
+1. Kendall, T. J. et al. (2020). Integration of geoscience frameworks into digital pathology analysis permits quantification of microarchitectural relationships in histological landscapes. **Scientific Reports**. https://doi.org/10.1038/s41598-020-74691-9 📗
 
 1. Kesar, N. et al. (2020). Prognostic impact of CD8-positive tumour-infiltrating lymphocytes and PD-L1 expression in salivary gland cancer. **Oral Oncology**. https://doi.org/10.1016/j.oraloncology.2020.104931 📗
 
@@ -327,6 +333,8 @@ effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. h
 1. Portman, N. et al. (2020). MDM2 inhibition in combination with endocrine therapy and CDK4/6 inhibition for the treatment of ER-positive breast cancer. **Breast Cancer Research**. https://doi.org/10.1186/s13058-020-01318-2 😞
 
 1. Prieto‐Garcia, C. et al. (2020). Maintaining protein stability of ∆Np63 via USP28 is required by squamous cancer cells. **EMBO Molecular Medicine**. https://doi.org/10.15252/emmm.201911101 📗
+
+1. Puladi, B. et al. (2020). The relation between tau pathology and granulovacuolar degeneration of neurons. **Neurobiology of Disease**. https://doi.org/10.1016/j.nbd.2020.105138 📗
 
 1. Pulsawatdi, A. V. et al. (2020). A robust multiplex immunofluorescence and digital pathology workflow for the characterisation of the tumour immune microenvironment. **Molecular Oncology**. https://doi.org/10.1002/1878-0261.12764 📗
 
