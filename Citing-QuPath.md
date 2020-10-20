@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (197)
+* [2020](#2020) (201)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -122,6 +122,8 @@ Locally Advanced Rectal Cancer. **Cells**. https://doi.org/10.3390/cells9092071 
 1. Dzaparidze, G. et al. (2020). The decline of FANCM immunohistochemical expression in prostate cancer stroma correlates with the grade group. **Pathology International**. https://doi.org/10.1111/pin.12953 📗
 
 1. Echle, A. et al. (2020). Clinical-grade Detection of Microsatellite Instability in Colorectal Tumors by Deep Learning. **Gastroenterology**. https://doi.org/10.1053/j.gastro.2020.06.021 📗
+
+1. El Kazzi, M. et al. (2020). Nitroxides Mitigate Neutrophil-Mediated Damage to the Myocardium after Experimental Myocardial Infarction in Rats. **International Journal of Molecular Sciences**. https://doi.org/10.3390/ijms21207650 😞
 
 1. Elsherbini D. M. et al. (2020). Effect of meloxicam (cyclooygenase-2 inhibitor) versus vitamin D3 (cholecalciferol) as ameliorating agents of progressive doxorubicin-induced nephrotoxicity in rats. **Anatomy & Cell Biology**. https://doi.org/10.5115/acb.19.231 📗
 
@@ -257,6 +259,8 @@ https://doi.org/10.1016/j.tranon.2020.100844 📗
 
 1. Lucchesi, D. et al. (2020). Impaired IL‐27 Mediated Control of CD4+ T Cell Function Impacts on Ectopic Lymphoid Structure Formation in Patients with Sjögren's Syndrome. **Arthritis & Rheumatology**. https://doi.org/10.1002/art.41289 📗
 
+1. Maguire, A. S. et al. (2020). Whole-slide image analysis outperforms micrograph acquisition for adipocyte size quantification. **Adipocyte**. https://doi.org/10.1080/21623945.2020.1823139 📗
+
 1. Marcelis, L. et al. (2020). In-depth characterization of the tumor microenvironment in central nervous system lymphoma reveals implications for immune-checkpoint therapy. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-020-02575-y 📗
 
 1. Mandal, R. K. et al. (2020). Temporospatial shifts within commercial laboratory mouse gut microbiota impact experimental reproducibility. **BMC Biology**. https://doi.org/10.1186/s12915-020-00810-7 📗
@@ -328,6 +332,8 @@ effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. h
 
 1. Pilot, T. et al. (2020). Heat shock and HSP70 regulate 5-FU-mediated caspase-1 activation in myeloid-derived suppressor cells and tumor growth in mice. **Journal for ImmunoTherapy of Cancer**. http://dx.doi.org/10.1136/jitc-2019-000478 😞
 
+1. Pires, A. et al. (2020). Immune Remodelling of the Extracellular Matrix Drives Loss of Cancer Stem Cells and Tumor Rejection. **Cancer Immunology Research**. http://doi.org/10.1158/2326-6066.CIR-20-0070 📗
+
 1. Plekhanov, A. A. et al. (2020). Histological validation of in vivo assessment of cancer tissue inhomogeneity and automated morphological segmentation enabled by Optical Coherence Elastography. **Scientific Reports**. https://doi.org/10.1038/s41598-020-68631-w 📗
 
 1. Portman, N. et al. (2020). MDM2 inhibition in combination with endocrine therapy and CDK4/6 inhibition for the treatment of ER-positive breast cancer. **Breast Cancer Research**. https://doi.org/10.1186/s13058-020-01318-2 😞
@@ -352,7 +358,6 @@ multiple intestinal neoplasia (Min) mice. **International Journal of Experimenta
 1. Roberti, M. P. et al. (2020). Chemotherapy-induced ileal crypt apoptosis and the ileal microbiome shape immunosurveillance and prognosis of proximal colon cancer. **Nature Medicine**. https://doi.org/10.1038/s41591-020-0882-8 📗
 
 1. Robertson, S. et al. (2020). Prognostic potential of automated Ki67 evaluation in breast cancer: different hot spot definitions versus true global score. **Breast Cancer Research and Treatment**. https://doi.org/10.1007/s10549-020-05752-w 📗
-
 
 1. Roelofs, A. J. (2020). Identification of the skeletal progenitor cells forming osteophytes in osteoarthritis. **Osteoarthritis**. https://doi.org/10.1136/annrheumdis-2020-218350 📗
 
@@ -407,6 +412,8 @@ multiple intestinal neoplasia (Min) mice. **International Journal of Experimenta
 1. Tedeschi, A. et al. (2020). Cep55 promotes cytokinesis of neural progenitors but is dispensable for most mammalian cell divisions. **Nature Communications**. https://doi.org/10.1038/s41467-020-15359-w 📗
 
 1. Tiwari, L. et al. (2020). Clinico‐pathological correlation of optical fluorescence imaging in oral mucosal lesions. **Oral Diseases**. https://doi.org/10.1111/odi.13334 📗
+
+1. Tratwal, J. et al. (2020). _MarrowQuant_ Across Aging and Aplasia: A Digital Pathology Workflow for Quantification of Bone Marrow Compartments in Histological Sections. **Frontiers in Endocrinology**. https://doi.org/10.3389/fendo.2020.00480 📗
 
 1. Tsunoda, Y. et al. (2020). Expression level of long noncoding RNA H19 of normotensive placentas in late pregnancy relates to the fetal growth restriction. **Journal of Obstetrics and Gynaecology Research**. https://doi.org/10.1111/jog.14260 📗
 
