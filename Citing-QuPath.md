@@ -432,7 +432,7 @@ https://doi.org/10.1016/j.tranon.2020.100844 📗
 
 1. Zhang, Y. et al. (2020). Mutant IDH Sensitizes Gliomas to Endoplasmic Reticulum Stress and Triggers Apoptosis via miR-183-Mediated Inhibition of Semaphorin 3E. **Cancer Research**. https://doi.org/10.1158/0008-5472.CAN-19-0054 📗
 
-1. Zheng, H. et al. (2020) Overexpression of Long Noncoding RNA _HOTAIR_ Is a Unique Epigenetic Characteristic of Myxopapillary Ependymoma. **Journal of Neuropathology & Experimental Neurology**. https://doi.org/10.1093/jnen/nlaa103 📗
+1. Zheng, H. et al. (2020). Overexpression of Long Noncoding RNA _HOTAIR_ Is a Unique Epigenetic Characteristic of Myxopapillary Ependymoma. **Journal of Neuropathology & Experimental Neurology**. https://doi.org/10.1093/jnen/nlaa103 📗
 
 1. Zhou, S. et al. (2020). Deep learning assistance for the histopathologic diagnosis of _Helicobacter pylori_. **Intelligence-Based Medicine**. https://doi.org/10.1016/j.ibmed.2020.100004 📗
 
@@ -482,7 +482,7 @@ https://doi.org/10.1016/j.tranon.2020.100844 📗
 
 1. Chamessian, A. et al. (2019). Is Optogenetic Activation of Vglut1-positive Aβ Low-Threshold Mechanoreceptors Sufficient to Induce Tactile Allodynia in Mice after Nerve Injury? **Journal of Neuroscience**. https://doi.org/10.1523/JNEUROSCI.2064-18.2019 📗
 
-1. Chkheidze, R. et al. (2019). Distinct Expression Patterns of Carbonic Anhydrase IX in Clear Cell, Microcystic, and Angiomatous Meningiomas. **Journal of Neuropathology & Experimental Neurology** https://doi.org/10.1093/jnen/nlz091 📗
+1. Chkheidze, R. et al. (2019). Distinct Expression Patterns of Carbonic Anhydrase IX in Clear Cell, Microcystic, and Angiomatous Meningiomas. **Journal of Neuropathology & Experimental Neurology**. https://doi.org/10.1093/jnen/nlz091 📗
 
 1. Chitty, J. L. et al. (2019). The Mini‐Organo: A rapid high‐throughput 3D coculture organotypic assay for oncology screening and drug development. **Cancer Reports**. https://doi.org/10.1002/cnr2.1209 📗
 
@@ -510,7 +510,7 @@ https://doi.org/10.1016/j.tranon.2020.100844 📗
 
 1. Elmasry, M. et al. (2019). RBP7 is a clinically prognostic biomarker and linked to tumor invasion and EMT in colon cancer. **Journal of Cancer**. https://doi.org/10.7150/jca.35180 📗
 
-1. Evans, R. et al. (2019). Integrin-Mediated Macrophage Adhesion Promotes Lymphovascular Dissemination in Breast Cancer. **Cell Reports.** https://doi.org/10.1016/j.celrep.2019.04.076 😞
+1. Evans, R. et al. (2019). Integrin-Mediated Macrophage Adhesion Promotes Lymphovascular Dissemination in Breast Cancer. **Cell Reports**. https://doi.org/10.1016/j.celrep.2019.04.076 😞
 
 1. Evrova, O. et al. (2019). Elastic and surgeon friendly electrospun tubes delivering PDGF-BB positively impact tendon rupture healing in a rabbit Achilles tendon model. **Biomaterials**. https://doi.org/10.1016/j.biomaterials.2019.119722 😞
 
@@ -582,7 +582,7 @@ https://doi.org/10.1016/j.tranon.2020.100844 📗
 
 1. Marchione, D. M. et al. (2019). Histone H3K27 dimethyl loss is highly specific for malignant peripheral nerve sheath tumor and distinguishes true PRC2 loss from isolated H3K27 trimethyl loss. **Modern Pathology**. https://doi.org/10.1038/s41379-019-0287-8 📗
 
-1. Marshall, A. E. et al. (2019) RB1 deletion in RB-pathway disrupted cells results in DNA damage and cancer progression. **Molecular and Cellular Biology**. https://doi.org/10.1128/MCB.00105-19 📗
+1. Marshall, A. E. et al. (2019). RB1 deletion in RB-pathway disrupted cells results in DNA damage and cancer progression. **Molecular and Cellular Biology**. https://doi.org/10.1128/MCB.00105-19 📗
 
 1. Martin, J. C. et al. (2019). Single-cell analysis of Crohn’s disease lesions identifies a pathogenic cellular module associated with resistance to anti-TNF therapy. **Cell**. https://doi.org/10.1016/j.cell.2019.08.008 📗
 
@@ -590,7 +590,7 @@ https://doi.org/10.1016/j.tranon.2020.100844 📗
 
 1. Michael, I. P. et al. (2019). ALK7 Signaling Manifests a Homeostatic Tissue Barrier That Is Abrogated during Tumorigenesis and Metastasis. **Developmental Cell**. https://doi.org/10.1016/j.devcel.2019.04.015 📗
 
-1. Micossé, C. et al. (2019). Human “T<sub>H</sub>9” cells are a subpopulation of PPAR-γ<sup>+</sup> T<sub>H</sub>2 cells. **Science Immunology** https://doi.org/10.1126/sciimmunol.aat5943 😞
+1. Micossé, C. et al. (2019). Human “T<sub>H</sub>9” cells are a subpopulation of PPAR-γ<sup>+</sup> T<sub>H</sub>2 cells. **Science Immunology**. https://doi.org/10.1126/sciimmunol.aat5943 😞
 
 1. Milan, M. et al. (2019). FOXA2 controls the cis‐regulatory networks of pancreatic cancer cells in a differentiation grade‐specific manner. **The EMBO Journal**. https://doi.org/10.15252/embj.2019102161 😞
 
@@ -672,7 +672,7 @@ https://doi.org/10.1016/j.tranon.2020.100844 📗
 
 1. Stålhammar, G. et al. (2019). Expression of immune checkpoint receptors Indoleamine 2,3‐dioxygenase and T cell Ig and ITIM domain in metastatic versus nonmetastatic choroidal melanoma. **Cancer Medicine**. https://doi.org/10.1002/cam4.2167 📗
 
-1. Stålhammar, G. et al. (2019). Digital Image Analysis of BAP-1 Accurately Predicts Uveal Melanoma Metastasis. **Translational Vision Science & Technology .** https://doi.org/10.1167/tvst.8.3.11 📗
+1. Stålhammar, G. et al. (2019). Digital Image Analysis of BAP-1 Accurately Predicts Uveal Melanoma Metastasis. **Translational Vision Science & Technology**. https://doi.org/10.1167/tvst.8.3.11 📗
 
 1. Steinmann, S. et al. (2019). DAPK1 loss triggers tumor invasion in colorectal tumor cells. **Cell Death & Disease**. https://doi.org/10.1038/s41419-019-2122-z 😞
 
@@ -738,9 +738,9 @@ https://doi.org/10.1016/j.tranon.2020.100844 📗
 
 1. Allen, W. L. et al. (2018). Transcriptional Subtyping and CD8 Immunohistochemistry Identifies Patients With Stage II and III Colorectal Cancer With Poor Prognosis Who Benefit From Adjuvant Chemotherapy. **JCO Precision Oncology**. https://doi.org/10.1200/PO.17.00241 😞 
 
-1. Avgustinova A. et al. (2018) Loss of G9a preserves mutation patterns but increases chromatin accessibility, genomic instability and aggressiveness in skin tumours. **Nature Cell Biology**. https://doi.org/10.1038/s41556-018-0233-x 😞
+1. Avgustinova A. et al. (2018). Loss of G9a preserves mutation patterns but increases chromatin accessibility, genomic instability and aggressiveness in skin tumours. **Nature Cell Biology**. https://doi.org/10.1038/s41556-018-0233-x 😞
 
-1. Bathini P. et al. (2018) Progressive signaling changes in the olfactory nerve of Alzheimer’s disease patients. **Neurobiology of Aging**. https://doi.org/10.1016/j.neurobiolaging.2018.12.006 😞
+1. Bathini P. et al. (2018). Progressive signaling changes in the olfactory nerve of Alzheimer’s disease patients. **Neurobiology of Aging**. https://doi.org/10.1016/j.neurobiolaging.2018.12.006 😞
 
 1. Bankhead, P. et al. (2018). Integrated tumor identification and automated scoring minimizes pathologist involvement and provides new insights to key biomarkers in breast cancer. **Laboratory Investigation**. https://doi.org/10.1038/labinvest.2017.131
 
@@ -802,7 +802,7 @@ https://doi.org/10.1016/j.tranon.2020.100844 📗
 
 1. Manresa-Arraut, A. et al. (2018). RhoA Drives T-Cell Activation and Encephalitogenic Potential in an Animal Model of Multiple Sclerosis. **Frontiers in Immunology**. https://doi.org/10.3389/fimmu.2018.01235 📗 
 
-1. Medfai, H. et al. (2018). Human Peroxidasin 1 Promotes Angiogenesis through ERK1/2, Akt and FAK Pathways. **Cardiovascular Research** https://doi.org/10.1093/cvr/cvy179 😞
+1. Medfai, H. et al. (2018). Human Peroxidasin 1 Promotes Angiogenesis through ERK1/2, Akt and FAK Pathways. **Cardiovascular Research**. https://doi.org/10.1093/cvr/cvy179 😞
 
 1. Momcilovic, M. et al. (2018). The GSK3 Signaling Axis Regulates Adaptive Glutamine Metabolism in Lung Squamous Cell Carcinoma. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2018.04.002 📗 
 
