@@ -63,15 +63,13 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Bezemer, R. E. et al. (2020). Altered Levels of Decidual Immune Cell Subsets in Fetal Growth Restriction, Stillbirth, and Placental Pathology. **Frontiers in Immunology**. https://doi.org/10.3389/fimmu.2020.01898 📗
 
-1. Blagih, J. et al. (2020). Cancer-Specific Loss of p53 Leads to a Modulation of
-Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep.2019.12.028 📗
+1. Blagih, J. et al. (2020). Cancer-Specific Loss of p53 Leads to a Modulation of Myeloid and T Cell Responses. **Cell Reports**. https://doi.org/10.1016/j.celrep.2019.12.028 📗
 
 1. Blajan, I. et al. (2020). Comprehensive Analysis of the ATP-binding Cassette Subfamily B Across Renal Cancers Identifies ABCB8 Overexpression in Phenotypically Aggressive Clear Cell Renal Cell Carcinoma. **European Urology Focus**. https://doi.org/10.1016/j.euf.2020.09.007 📗
 
 1. Bolm, L. et al. (2020). Alignment of stroma fibers, microvessel density and immune cell populations determine overall survival in pancreatic cancer—An analysis of stromal morphology. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0234568 📗
 
-1. Boustani, J. et al. (2020). Radiotherapy Scheme Effect on PD-L1 Expression for
-Locally Advanced Rectal Cancer. **Cells**. https://doi.org/10.3390/cells9092071 📗
+1. Boustani, J. et al. (2020). Radiotherapy Scheme Effect on PD-L1 Expression for Locally Advanced Rectal Cancer. **Cells**. https://doi.org/10.3390/cells9092071 📗
 
 1. Brial, F. et al. (2020). The Natural Metabolite 4-Cresol Improves Glucose Homeostasis and Enhances β-Cell Function. **Cell Reports**. https://doi.org/10.1016/j.celrep.2020.01.066 😞
 
@@ -203,8 +201,7 @@ https://doi.org/10.1016/j.canlet.2020.05.001 😞
 
 1. Kaalund, S. S. et al. (2020). Locus coeruleus pathology in progressive supranuclear palsy, and its relation to disease severity. **Acta Neuropathologica Communications**. https://doi.org/10.1186/s40478-020-0886-0 😞
 
-1. Kalish, B. T. et al. (2020). Single-nucleus RNA sequencing of mouse auditory
-cortex reveals critical period triggers and brakes. **PNAS**. https://doi.org/10.1073/pnas.1920433117 📗
+1. Kalish, B. T. et al. (2020). Single-nucleus RNA sequencing of mouse auditory cortex reveals critical period triggers and brakes. **PNAS**. https://doi.org/10.1073/pnas.1920433117 📗
 
 1. Karn, T. et al. (2020). A small hypoxia signature predicted pCR response to bevacizumab in the neoadjuvant GeparQuinto breast cancer trial. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-19-1954 📗
 
@@ -283,8 +280,7 @@ https://doi.org/10.1016/j.tranon.2020.100844 📗
 
 1. Milan, M. et al. (2020). Pancreatic Cancer Cells Require the Transcription Factor MYRF to Maintain ER Homeostasis. **Developmental Cell**. https://doi.org/10.1016/j.devcel.2020.09.011 📗
 
-1. Milne, E. et al. (2020). Cytological and microbiological characteristics of middle ear
-effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. https://doi.org/10.1111/jvim.15792 📗
+1. Milne, E. et al. (2020). Cytological and microbiological characteristics of middle ear effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. https://doi.org/10.1111/jvim.15792 📗
 
 1. Mohanty, A. et al. (2020). A Non-genetic Mechanism Involving the Integrin β4/Paxillin Axis Contributes to Chemoresistance in Lung Cancer. **iScience**. https://doi.org/10.1016/j.isci.2020.101496 📗
 
@@ -314,7 +310,7 @@ effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. h
 
 1. Oberbeck, S. et al. (2020). Non-canonical effector functions of the T-memory-like T-PLL cell are shaped by cooperative TCL1A and TCR signaling. **Blood**. https://doi.org/10.1182/blood.2019003348 📗
 
-1. Oh, J. H. Elevated GCN5 expression confers tamoxifen resistance by upregulating AIB1 expression in ER-positive breast cancer. **Cancer Letters**. https://doi.org/10.1016/j.canlet.2020.09.017 😞
+1. Oh, J. H. (2020). Elevated GCN5 expression confers tamoxifen resistance by upregulating AIB1 expression in ER-positive breast cancer. **Cancer Letters**. https://doi.org/10.1016/j.canlet.2020.09.017 😞
 
 1. Ohm, D. T. et al. (2020). Degeneration of the locus coeruleus is a common feature of tauopathies and distinct from TDP-43 proteinopathies in the frontotemporal lobar degeneration spectrum. **Acta Neuropathologica**. https://doi.org/10.1007/s00401-020-02210-1 😞
 
@@ -348,8 +344,7 @@ effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. h
 
 1. Ramos, C. V. et al. (2020). Cell Competition, the Kinetics of Thymopoiesis, and Thymus Cellularity Are Regulated by DoubleNegative 2 to 3 Early Thymocytes. **Cell Reports**. https://doi.org/10.1016/j.celrep.2020.107910 📗
 
-1. Raposo, T. P. et al. (2020). Tensin4 (TNS4) is upregulated by Wnt signalling in adenomas in
-multiple intestinal neoplasia (Min) mice. **International Journal of Experimental Pathology**. https://doi.org/10.1111/iep.12352 😞
+1. Raposo, T. P. et al. (2020). Tensin4 (TNS4) is upregulated by Wnt signalling in adenomas in multiple intestinal neoplasia (Min) mice. **International Journal of Experimental Pathology**. https://doi.org/10.1111/iep.12352 😞
 
 1. Rasmussen, J. H. et al. (2020). Does multiparametric imaging with 18F-FDG-PET/MRI capture spatial variation in immunohistochemical cancer biomarkers in head and neck squamous cell carcinoma? **British Journal of Cancer**. https://doi.org/10.1038/s41416-020-0876-9 📗
 
@@ -579,8 +574,7 @@ multiple intestinal neoplasia (Min) mice. **International Journal of Experimenta
 
 1. Lebdai, S. et al. (2019). Potentiating vascular-targeted photodynamic therapy through CSF-1R modulation of myeloid cells in a preclinical model of prostate cancer. **OncoImmunology**. https://doi.org/10.1080/2162402X.2019.1581528 😞
 
-1. Li, A. et al. (2019). IL-33 Signaling Alters Regulatory T Cell Diversity in
-Support of Tumor Development. **Cell Reports**. https://doi.org/10.1016/j.celrep.2019.10.120 📗
+1. Li, A. et al. (2019). IL-33 Signaling Alters Regulatory T Cell Diversity in Support of Tumor Development. **Cell Reports**. https://doi.org/10.1016/j.celrep.2019.10.120 📗
 
 1. Liu, M. et al. (2019). Discrimination of cervical cancer cells via cognition-based features. **Journal of Innovative Optical Health Sciences**. https://doi.org/10.1142/S1793545820500017 📗
 
