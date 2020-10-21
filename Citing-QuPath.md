@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (201)
+* [2020](#2020) (203)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -193,6 +193,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Jung, M. et al. (2020). CK14 Expression Identifies a Basal/Squamous-Like Type of Papillary Non-Muscle-Invasive Upper Tract Urothelial Carcinoma. **Frontiers in Oncology**. https://doi.org/10.3389/fonc.2020.00623 📗
 
+1. Jung, M. et al. (2020). Non-Muscle-Invasive Bladder Carcinoma with Respect to Basal Versus Luminal Keratin Expression. **International Journal of Molecular Sciences**. https://doi.org/10.3390/ijms21207726 📗
+
 1. Jung, S. et al. (2020). Seizure-induced neuronal apoptosis is related to dysregulation of the RNA-edited GluR2 subunit in the developing mouse brain. **Brain Research**. https://doi.org/10.1016/j.brainres.2020.146760 😞
 
 1. Junttila, A. et al. (2020). Immunophenotype based on inflammatory cells, PD-1/PD-L1 signalling pathway and M2 macrophages predicts survival in gastric cancer. **British Journal of Cancer**. https://doi.org/10.1038/s41416-020-01053-7 😞
@@ -350,6 +352,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Roberti, M. P. et al. (2020). Chemotherapy-induced ileal crypt apoptosis and the ileal microbiome shape immunosurveillance and prognosis of proximal colon cancer. **Nature Medicine**. https://doi.org/10.1038/s41591-020-0882-8 📗
 
 1. Robertson, S. et al. (2020). Prognostic potential of automated Ki67 evaluation in breast cancer: different hot spot definitions versus true global score. **Breast Cancer Research and Treatment**. https://doi.org/10.1007/s10549-020-05752-w 📗
+
+1. Rodriguez-Hernandez, I. et al. (2020). WNT11-FZD7-DAAM1 signalling supports tumour initiating abilities and melanoma amoeboid invasion. **Nature Communications**. https://doi.org/10.1038/s41467-020-18951-2 📗
 
 1. Roelofs, A. J. (2020). Identification of the skeletal progenitor cells forming osteophytes in osteoarthritis. **Osteoarthritis**. https://doi.org/10.1136/annrheumdis-2020-218350 📗
 
