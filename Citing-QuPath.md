@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (203)
+* [2020](#2020) (204)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -178,6 +178,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Huang, A. Y-S. et al. (2020). Region-Specific Transcriptional Control of Astrocyte Function Oversees Local Circuit Activities. **Neuron**. https://doi.org/10.1016/j.neuron.2020.03.025 📗
 
 1. Hodgson, A. et al. (2020). Suppression of ovarian hormones in adolescent rats has no effect on anxiety‐like behaviour or c‐fos activation in the amygdala. **Journal of Endocrinology**. https://doi.org/10.1111/jne.12897 📗
+
+1. Hornsby, A. K. E. et al. (2020). Unacylated-Ghrelin Impairs Hippocampal Neurogenesis and Memory in Mice and Is Altered in Parkinson’s Dementia in Humans. **Cell Reports Medicine**. https://doi.org/10.1016/j.xcrm.2020.100120 📗
 
 1. Hudeček, J. et al. (2020). Application of a risk-management framework for integration of stromal tumor-infiltrating lymphocytes in clinical trials. **npj Breast Cancer**. https://doi.org/10.1038/s41523-020-0155-1 📗
 
