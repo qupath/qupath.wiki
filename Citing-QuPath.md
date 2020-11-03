@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (207)
+* [2020](#2020) (213)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -34,6 +34,8 @@ The following key indicates what, if anything, was cited in the main references 
 ### 2020
 
 1. Abengozar-Muela, M. et al. (2020). Diverse immune environments in human lung tuberculosis granulomas assessed by quantitative multiplexed immunofluorescence. **Modern Pathology**. https://doi.org/10.1038/s41379-020-0600-6 📗
+
+1. Aguanno, D. et al. (2020). The intestinal quorum sensing 3-oxo-C12:2 Acyl homoserine lactone limits cytokine-induced tight junction disruption. **Tissue Barriers**. https://doi.org/10.1080/21688370.2020.1832877 📗
 
 1. Ansermet, C. et al. (2020). Renal tubular Arginase‐2 participates in the formation of the corticomedullary urea gradient and attenuates kidney damage in ischemia‐reperfusion injury in mice. **Acta Physiologica**. https://doi.org/10.1111/apha.13457 😞
 
@@ -133,9 +135,13 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Fahr, L. et al. (2020). Expression of the _EWSR1-FLI1_ fusion oncogene in pancreas cells drives pancreatic atrophy and lipomatosis. **Pancreatology**. https://doi.org/10.1016/j.pan.2020.10.033 😞
 
+1. Frangež, Ž. et al. (2020). Loss of Concurrent Regulation of the Expression of BIF-1, BAX, and Beclin-1 in Primary and Metastatic Melanoma. **Biochemistry (Moscow)**. https://doi.org/10.1134/S0006297920100107 📗
+
 1. Friedman, G. et al. (2020). Cancer-associated fibroblast compositions change with breast cancer progression linking the ratio of S100A4+ and PDPN+ CAFs to clinical outcome. **Nature Cancer**. https://doi.org/10.1038/s43018-020-0082-y 📗
 
 1. Frangež, Z. et al. (2020). BIF-1 inhibits both mitochondrial and glycolytic ATP production: its downregulation promotes melanoma growth. **Oncogene**. https://doi.org/10.1038/s41388-020-1339-8 📗
+
+1. Gao, W. et al. (2020). Targeting SKA3 suppresses the proliferation and chemoresistance of laryngeal squamous cell carcinoma via impairing PLK1–AKT axis-mediated glycolysis. **Cell Death & Disease**. https://doi.org/10.1038/s41419-020-03104-6 😞
 
 1. Ghasemi, F. et al. (2020). High MHC-II expression in Epstein–Barr virus-associated gastric cancers suggests that tumor cells serve an important role in antigen presentation. **Scientific Reports**. https://doi.org/10.1038/s41598-020-71775-4 📗
 
@@ -210,6 +216,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Karn, T. et al. (2020). A small hypoxia signature predicted pCR response to bevacizumab in the neoadjuvant GeparQuinto breast cancer trial. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-19-1954 📗
 
 1. Kather, J. et al. (2020). Pan-cancer image-based detection of clinically actionable genetic alterations. **Nature Cancer**. https://doi.org/10.1038/s43018-020-0087-6 📗
+
+1. Kenney, H. M. et al. (2020). Lineage tracing reveals evidence of a popliteal lymphatic muscle progenitor cell that is distinct from skeletal and vascular muscle progenitors. **Scientific Reports**. https://doi.org/10.1038/s41598-020-75190-7 📗
 
 1. Kerby, A. et al. (2020). Placental Morphology and Cellular Characteristics in Stillbirths in Women With Diabetes and Unexplained Stillbirths. **Archives of Pathology & Laboratory Medicine**. https://doi.org/10.5858/arpa.2019-0524-OA 📗
 
@@ -287,6 +295,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Mohanty, A. et al. (2020). A Non-genetic Mechanism Involving the Integrin β4/Paxillin Axis Contributes to Chemoresistance in Lung Cancer. **iScience**. https://doi.org/10.1016/j.isci.2020.101496 📗
 
+1. Molitor, D. C. A. et al. (2020). Macrophage frequency in the bone marrow correlates with morphologic subtype of myeloproliferative neoplasm. **Annals of Hematology**. https://doi.org/10.1007/s00277-020-04304-y 📗
+
 1. Morral, C. et al. (2020). Zonation of Ribosomal DNA Transcription Defines a Stem Cell Hierarchy in Colorectal Cancer. **Cell Stem Cell**. https://doi.org/10.1016/j.stem.2020.04.012 😞
 
 1. Morriss, N. J. et al. (2020). Automated quantification of immunohistochemical staining of large animal brain tissue using QuPath software. **Neuroscience**. https://doi.org/10.1016/j.neuroscience.2020.01.006 📗
@@ -294,6 +304,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Moyano‐Galceran, L. et al. (2020). Adaptive RSK‐EphA2‐GPRC5A signaling switch triggers chemotherapy resistance in ovarian cancer. **EMBO Molecular Medicine**. https://doi.org/10.15252/emmm.201911177 📗
 
 1. Mulvaney, E. et al. (2020). NTP42, a novel antagonist of the thromboxane receptor, attenuates experimentally induced pulmonary arterial hypertension. **BMC Pulmonary Medicine**. https://dx.doi.org/10.21203/rs.2.18445/v4 📗
+
+1. Mulvaney, E. P. et al. (2020). Efficacy of the thromboxane receptor antagonist _NTP42_ alone, or in combination with sildenafil, in the sugen/hypoxia-induced model of pulmonary arterial hypertension. **European Journal of Pharmacology**. https://doi.org/10.1016/j.ejphar.2020.173658 📗
 
 1. Muthalagu, N. et al. (2020). Repression of the Type I Interferon pathway underlies MYC & KRAS-dependent evasion of NK & B cells in Pancreatic Ductal Adenocarcinoma. **Cancer Discovery**. http://doi.org/10.1158/2159-8290.CD-19-0620 😞
 
