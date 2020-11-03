@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (213)
+* [2020](#2020) (216)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -251,6 +251,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Lee, J.A. et al. (2020). Differential immune microenvironmental features of microsatellite-unstable colorectal cancers according to Fusobacterium nucleatum status. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-020-02657-x 📗
 
+1. Lee, K. et al. (2020). _Proline rich 11 (PRR11)_ overexpression amplifies PI3K signaling and promotes antiestrogen resistance in breast cancer. **Nature Communications**. https://doi.org/10.1038/s41467-020-19291-x 📗
+
 1. Liot, S. et al. (2020). Loss of Tenascin-X expression during tumor progression: A new pan-cancer marker. **Matrix Biology Plus**. https://doi.org/10.1016/j.mbplus.2020.100021 😞
 
 1. Liu, B. et al. (2020). Mutant SF3B1 promotes AKT and NF-kB driven mammary tumorigenesis. **Journal of Clinical Investigation**. https://doi.org/10.1172/JCI138315 📗
@@ -280,6 +282,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Marotte, L. et al. (2020). Increased antitumor efficacy of PD-1-deficient melanoma-specific human lymphocytes. **Journal for ImmunoTherapy of Cancer**. http://dx.doi.org/10.1136/jitc-2019-000311 📗
 
 1. Martino, F. et al. (2020). A Machine-learning Approach for the Assessment of the Proliferative Compartment of Solid Tumors on Hematoxylin-Eosin-Stained Sections. **Cancers**. https://doi.org/10.3390/cancers12051344 📗
+
+1. Mast, N. et al. (2020). CYP46A1-dependent and independent effects of efavirenz treatment. **Brain Communications**. https://doi.org/10.1093/braincomms/fcaa180 📗
 
 1. McBurney-Lin, J. et al. (2020). Bidirectional pharmacological perturbations of the noradrenergic system differentially affect tactile detection. **Neuropharmacology**. https://doi.org/10.1016/j.neuropharm.2020.108151 📗
 
@@ -398,6 +402,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Schmauch, B. et al. (2020). A deep learning model to predict RNA-Seq expression of tumours from whole slide images. **Nature Communications**. https://doi.org/10.1038/s41467-020-17678-4 📗
 
 1. Ščupáková, K. et al. (2020). Morphometric Cell Classification for Single‐Cell MALDI‐Mass Spectrometry Imaging. **Angewandte Chemie**. https://doi.org/10.1002/ange.202007315 📗
+
+1. Sebastiano, M. R. et al. (2020). ACSL3–PAI-1 signaling axis mediates tumor-stroma cross-talk promoting pancreatic cancer progression. **Science Advances**. https://doi.org/10.1126/sciadv.abb9200 😞
 
 1. Sharps, M. C. et al. (2020). Increased Placental Macrophages and a Pro‐inflammatory Profile in Placentas and Maternal Serum in Infants with a Decreased Growth Rate in the Third Trimester of Pregnancy. **American Journal of Reproductive Immunology**. https://doi.org/10.1111/aji.13267 😞
 
