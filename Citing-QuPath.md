@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (204)
+* [2020](#2020) (207)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -175,6 +175,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Herrspiegel, C. et al. (2020). Digital morphometry of tumor nuclei correlates to BAP-1 status, monosomy 3, gene expression class and survival in uveal melanoma. **Experimental Eye Research**. https://doi.org/10.1016/j.exer.2020.107987 📗
 
+1. Holczer, M. et al. (2020). Fine-tuning of AMPK–ULK1–mTORC1 regulatory triangle is crucial for autophagy oscillation. **Scientific Reports**. https://doi.org/10.1038/s41598-020-75030-8 😞
+
 1. Huang, A. Y-S. et al. (2020). Region-Specific Transcriptional Control of Astrocyte Function Oversees Local Circuit Activities. **Neuron**. https://doi.org/10.1016/j.neuron.2020.03.025 📗
 
 1. Hodgson, A. et al. (2020). Suppression of ovarian hormones in adolescent rats has no effect on anxiety‐like behaviour or c‐fos activation in the amygdala. **Journal of Endocrinology**. https://doi.org/10.1111/jne.12897 📗
@@ -321,6 +323,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Ottley, E. C. et al. (2020). Greater utility of molecular subtype rather than epithelial‐to‐mesenchymal transition (EMT) markers for prognosis in high‐risk non‐muscle‐invasive (HGT1) bladder cancer. **Journal of Pathology: Clinical Research**. https://doi.org/10.1002/cjp2.167 📗
 
+1. Oulès, B. et al. (2020). Contribution of GATA6 to homeostasis of the human upper pilosebaceous unit and acne pathogenesis. **Nature Communications**. https://doi.org/10.1038/s41467-020-18784-z 😞
+
 1. Owens, R. et al. (2020). Comparison of different anti‐Ki67 antibody clones and hot‐spot sizes for assessing proliferative index and grading in pancreatic neuroendocrine tumours using manual and image analysis. **Histopathology**. https://doi.org/10.1111/his.14200 📗
 
 1. Patel, K. S. et al. (2020). Decorin expression is associated with predictive diffusion MR phenotypes of anti-VEGF efficacy in glioblastoma. **Scientific Reports**. https://doi.org/10.1038/s41598-020-71799-w 📗
@@ -372,6 +376,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Safari, R. et al. (2020). Ablation of non-coding RNAs affects bovine leukemia virus B lymphocyte proliferation and abrogates oncogenesis. **PLoS Pathogens**. https://doi.org/10.1371/journal.ppat.1008502 😞
 
 1. Saleh, R. et al. (2020). Differential gene expression of tumor-infiltrating CD8+ T cells in advanced versus early-stage colorectal cancer and identification of a gene signature of poor prognosis. **Journal for ImmunoTherapy of Cancer**. http://dx.doi.org/10.1136/jitc-2020-001294 📗
+
+1. Saliakoura, M. et al. (2020). PLCγ1 suppression promotes the adaptation of KRAS-mutant lung adenocarcinomas to hypoxia. **Nature Cell Biology**. https://doi.org/10.1038/s41556-020-00592-8 😞
 
 1. Samueli, B. et al. (2020). Remote pathology education during the COVID-19 era: Crisis converted to opportunity. **Annals of Diagnostic Pathology**. https://doi.org/10.1016/j.anndiagpath.2020.151612 😞
 
