@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (222)
+* [2020](#2020) (228)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -85,6 +85,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Caruana, D. et al. (2020). Association between low estrogen receptor positive breast cancer and staining performance. **npj Breast Cancer**. https://doi.org/10.1038/s41523-020-0146-2 📗
 
+1. Cazettes, F. et al. (2020). Phasic Activation of Dorsal Raphe Serotonergic Neurons Increases Pupil Size. **Current Biology**. https://doi.org/10.1016/j.cub.2020.09.090 📗
+
 1. Cengiz, I. F. et al. (2020). Entrapped in cage (EiC) scaffolds of 3D-printed polycaprolactone and porous silk fibroin for meniscus tissue engineering. **Biofabrication**. https://doi.org/10.1088/1758-5090/ab779f 📗
 
 1. Challoner, B. R. et al. (2020). Computational image analysis of T-cell infiltrates in resectable gastric cancer: association with survival and molecular subtypes. **Journal of the National Cancer Institute**. https://doi.org/10.1093/jnci/djaa051 📗
@@ -119,6 +121,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. de Vries, G. et al. (2020). Establishment and characterisation of testicular cancer patient-derived xenograft models for preclinical evaluation of novel therapeutic strategies. **Scientific Reports**. https://doi.org/10.1038/s41598-020-75518-3 📗
 
+1. de Winter, D. et al. (2020). Glomerular developmental delay and proteinuria in the preterm neonatal rabbit. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0241384 📗
+
 1. Decker, J. T. et al. (2020). Cyclin E overexpression confers resistance to trastuzumab through noncanonical phosphorylation of SMAD3 in HER2+ breast cancer. **Cancer Biology & Therapy**. https://doi.org/10.1080/15384047.2020.1818518 📗
 
 1. Deman, F. et al. (2020). Assessment of stromal tumor infiltrating lymphocytes and immunohistochemical features in invasive micropapillary breast carcinoma with long-term outcomes. **Breast Cancer Research and Treatment**. https://doi.org/10.1007/s10549-020-05913-x 📗
@@ -141,11 +145,17 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Fahr, L. et al. (2020). Expression of the _EWSR1-FLI1_ fusion oncogene in pancreas cells drives pancreatic atrophy and lipomatosis. **Pancreatology**. https://doi.org/10.1016/j.pan.2020.10.033 😞
 
+1. Fercoq, F. et al. (2020). Microfilaria-dependent thoracic pathology associated with eosinophilic and fibrotic polyps in filaria-infected rodents. **Parasites & Vectors**. https://doi.org/10.1186/s13071-020-04428-0 📗
+
+1. Finney, C. A. et al. (2020). A scalable, fully automated approach for regional quantification of immunohistochemical staining of astrocytes in the rat brain. **Journal of Neuroscience Methods**. https://doi.org/10.1016/j.jneumeth.2020.108994 📗
+
 1. Frangež, Ž. et al. (2020). Loss of Concurrent Regulation of the Expression of BIF-1, BAX, and Beclin-1 in Primary and Metastatic Melanoma. **Biochemistry (Moscow)**. https://doi.org/10.1134/S0006297920100107 📗
+
+1. Frangež, Z. et al. (2020). BIF-1 inhibits both mitochondrial and glycolytic ATP production: its downregulation promotes melanoma growth. **Oncogene**. https://doi.org/10.1038/s41388-020-1339-8 📗
 
 1. Friedman, G. et al. (2020). Cancer-associated fibroblast compositions change with breast cancer progression linking the ratio of S100A4+ and PDPN+ CAFs to clinical outcome. **Nature Cancer**. https://doi.org/10.1038/s43018-020-0082-y 📗
 
-1. Frangež, Z. et al. (2020). BIF-1 inhibits both mitochondrial and glycolytic ATP production: its downregulation promotes melanoma growth. **Oncogene**. https://doi.org/10.1038/s41388-020-1339-8 📗
+1. Jäntti, T. et al. (2020). Characterization of immunoreactivity with whole-slide imaging and digital analysis in high-grade serous ovarian cancer. **Tumor Biology**. https://doi.org/10.1177/1010428320971404 📗
 
 1. Gao, W. et al. (2020). Targeting SKA3 suppresses the proliferation and chemoresistance of laryngeal squamous cell carcinoma via impairing PLK1–AKT axis-mediated glycolysis. **Cell Death & Disease**. https://doi.org/10.1038/s41419-020-03104-6 😞
 
@@ -455,6 +465,8 @@ The following key indicates what, if anything, was cited in the main references 
 https://doi.org/10.1016/j.nbd.2020.105173 📗
 
 1. Väyrynen, J. P. et al. (2020). Prognostic significance of immune cell populations identified by machine learning in colorectal cancer using routine hematoxylin & eosin stained sections, **Clinical Cancer Research**. http://doi.org/10.1158/1078-0432.CCR-20-0071 📗
+
+1. Wahab, A. et al. (2020). Impact of Astroprincin (FAM171A1) Expression in Oral Tongue Cancer. **Frontiers in Oral Health**. https://doi.org/10.3389/froh.2020.599421 😞
 
 1. Wakashin, H. et al. (2020). APOL1 renal risk variants exacerbate podocyte injury by increasing inflammatory stress. **BMC Nephrology**. https://doi.org/10.1186/s12882-020-01995-3 😞
 
