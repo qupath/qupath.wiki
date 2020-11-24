@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (228)
+* [2020](#2020) (231)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -128,6 +128,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Deman, F. et al. (2020). Assessment of stromal tumor infiltrating lymphocytes and immunohistochemical features in invasive micropapillary breast carcinoma with long-term outcomes. **Breast Cancer Research and Treatment**. https://doi.org/10.1007/s10549-020-05913-x 📗
 
 1. Dheilly, E. et al. (2020). Cathepsin S Regulates Antigen Processing and T Cell Activity in Non-Hodgkin Lymphoma. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2020.03.016 😞
+
+1. Dorward, D. A. et al. (2020). Tissue-specific Immunopathology in Fatal COVID-19. **American Journal of Respiratory and Critical Care Medicine**. https://doi.org/10.1164/rccm.202008-3265oc 📗
 
 1. Dzaparidze, G. et al. (2020). The decline of FANCM immunohistochemical expression in prostate cancer stroma correlates with the grade group. **Pathology International**. https://doi.org/10.1111/pin.12953 📗
 
@@ -464,11 +466,15 @@ The following key indicates what, if anything, was cited in the main references 
 1. Varea, O. et al. (2020). Suppression of glycogen synthesis as a treatment for Lafora disease: Establishing the window of opportunity. **Neurobiology of Disease**. 
 https://doi.org/10.1016/j.nbd.2020.105173 📗
 
+1. Vaysse, P-M. et al. (2020). Stromal vapors for real-time molecular guidance of breast-conserving surgery. **Scientific Reports**. https://doi.org/10.1038/s41598-020-77102-1 😞
+
 1. Väyrynen, J. P. et al. (2020). Prognostic significance of immune cell populations identified by machine learning in colorectal cancer using routine hematoxylin & eosin stained sections, **Clinical Cancer Research**. http://doi.org/10.1158/1078-0432.CCR-20-0071 📗
 
 1. Wahab, A. et al. (2020). Impact of Astroprincin (FAM171A1) Expression in Oral Tongue Cancer. **Frontiers in Oral Health**. https://doi.org/10.3389/froh.2020.599421 😞
 
 1. Wakashin, H. et al. (2020). APOL1 renal risk variants exacerbate podocyte injury by increasing inflammatory stress. **BMC Nephrology**. https://doi.org/10.1186/s12882-020-01995-3 😞
+
+1. Wheeler, D. A. et al. (2020). Molecular Features of Cancers Exhibiting Exceptional Responses to Treatment. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2020.10.015 📗
 
 1. Wirta, E-V. et al. (2020). Prognostic Value of Immune Environment Analysis in Small Bowel Adenocarcinomas with Verified Mutational Landscape and Predisposing Conditions. **Cancers**. https://doi.org/10.3390/cancers12082018 📗
 
