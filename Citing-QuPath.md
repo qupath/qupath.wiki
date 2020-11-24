@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (231)
+* [2020](#2020) (232)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -74,6 +74,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Boustani, J. et al. (2020). Radiotherapy Scheme Effect on PD-L1 Expression for Locally Advanced Rectal Cancer. **Cells**. https://doi.org/10.3390/cells9092071 📗
 
 1. Bouteldja, N. et al. (2020). Deep Learning–Based Segmentation and Quantification in Experimental Kidney Histopathology. **Journal of the American Society of Nephrology**. https://doi.org/10.1681/ASN.2020050597 📗
+
+1. Braun, F. et al. (2020). The proteomic landscape of small urinary extracellular vesicles during kidney transplantation. **Journal of Extracellular Vesicles**. https://doi.org/10.1002/jev2.12026 📗
 
 1. Brial, F. et al. (2020). The Natural Metabolite 4-Cresol Improves Glucose Homeostasis and Enhances β-Cell Function. **Cell Reports**. https://doi.org/10.1016/j.celrep.2020.01.066 😞
 
