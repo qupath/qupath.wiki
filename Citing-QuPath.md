@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (232)
+* [2020](#2020) (234)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -339,6 +339,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Nair-Menon, J. et al. (2020). Predominant Distribution of the RNAi Machinery at Apical Adherens Junctions in Colonic Epithelia Is Disrupted in Cancer. **International Journal of Molecular Sciences**. https://doi.org/10.3390/ijms21072559 📗
 
+1. Naughton, M. et al. (2020). CCN3 is dynamically regulated by treatment and disease state in multiple sclerosis. **Journal of Neuroinflammation**. https://doi.org/10.1186/s12974-020-02025-7 📗
+
 1. Nejman, D. et al. (2020). The human tumor microbiome is composed of tumor type–specific intracellular bacteria. **Science**. https://doi.org/10.1126/science.aay9189 📗
 
 1. Ng, S. S. et al. (2020). The NK cell granule protein NKG7 regulates cytotoxic granule exocytosis and inflammation. **Nature Immunology**. https://doi.org/10.1038/s41590-020-0758-6 😞
@@ -481,6 +483,8 @@ https://doi.org/10.1016/j.nbd.2020.105173 📗
 1. Wirta, E-V. et al. (2020). Prognostic Value of Immune Environment Analysis in Small Bowel Adenocarcinomas with Verified Mutational Landscape and Predisposing Conditions. **Cancers**. https://doi.org/10.3390/cancers12082018 📗
 
 1. Wood, A-C. et al. (2020). Deep Learning Predicts Molecular Subtype of Muscle-invasive Bladder Cancer from Conventional Histopathological Slides. **European Urology**. https://doi.org/10.1016/j.eururo.2020.04.023 📗
+
+1. Wu, K. et al. (2020). Function-blocking RHAMM peptides attenuate fibrosis and promote anti-fibrotic adipokines in a bleomycin-induced murine model of systemic sclerosis. **Journal of Investigative Dermatology**. https://doi.org/10.1016/j.jid.2019.11.032 😞
 
 1. Xie, C. et al. (2020). Immune checkpoint blockade in combination with stereotactic body radiotherapy in patients with metastatic pancreatic ductal adenocarcinoma. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-19-3624 😞
 
