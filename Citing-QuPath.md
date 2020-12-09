@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (239)
+* [2020](#2020) (244)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -149,6 +149,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Fahr, L. et al. (2020). Expression of the _EWSR1-FLI1_ fusion oncogene in pancreas cells drives pancreatic atrophy and lipomatosis. **Pancreatology**. https://doi.org/10.1016/j.pan.2020.10.033 😞
 
+1. Feinauer, M. J. et al. (2020). Local blood coagulation drives cancer cell arrest and brain metastasis in a mouse model. **Blood**. https://doi.org/10.1182/blood.2020005710 📗
+
 1. Fercoq, F. et al. (2020). Microfilaria-dependent thoracic pathology associated with eosinophilic and fibrotic polyps in filaria-infected rodents. **Parasites & Vectors**. https://doi.org/10.1186/s13071-020-04428-0 📗
 
 1. Finney, C. A. et al. (2020). A scalable, fully automated approach for regional quantification of immunohistochemical staining of astrocytes in the rat brain. **Journal of Neuroscience Methods**. https://doi.org/10.1016/j.jneumeth.2020.108994 📗
@@ -194,6 +196,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Hameed, Z. et al. (2020). Breast Cancer Histopathology Image Classification Using an Ensemble of Deep Learning Models. **Sensors**. https://doi.org/10.3390/s20164373 📗
 
 1. Hases, L. et al. (2020). High-fat diet and estrogen impacts the colon and its transcriptome in a sex-dependent manner. **Scientific Reports**. https://doi.org/10.1038/s41598-020-73166-1 😞
+
+1. Hayward, M-K. et al. (2020). Derivation of a nuclear heterogeneity image index to grade DCIS. **Computational and Structural Biotechnology Journal**. https://doi.org/10.1016/j.csbj.2020.11.040 📗
 
 1. He, Z. et al. (2020). Loss of the proprotein convertase _Furin_ in T cells represses mammary tumorigenesis in oncogene-driven triple negative breast cancer. **Cancer Letters**. https://doi.org/10.1016/j.canlet.2020.05.001 😞
 
@@ -242,6 +246,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Kerby, A. et al. (2020). Placental Morphology and Cellular Characteristics in Stillbirths in Women With Diabetes and Unexplained Stillbirths. **Archives of Pathology & Laboratory Medicine**. https://doi.org/10.5858/arpa.2019-0524-OA 📗
 
 1. Kelly, L. et al. (2020). Increased Hypothalamic Projections to the Lateral Hypothalamus and Responses to Leptin in Rat Neonates From High Fat Fed Mothers. **Frontiers in Neuroscience**. https://doi.org/10.3389/fnins.2019.01454 📗
+
+1. Kemi, N. et al. (2020). Immune Cell Infiltrate and Prognosis in Gastric Cancer. **Cancers**. https://doi.org/10.3390/cancers12123604 📗
 
 1. Kendall, T. J. et al. (2020). Integration of geoscience frameworks into digital pathology analysis permits quantification of microarchitectural relationships in histological landscapes. **Scientific Reports**. https://doi.org/10.1038/s41598-020-74691-9 📗
 
@@ -377,6 +383,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Peluso, M. O. et al. (2020). The Fully human anti-CD47 antibody SRF231 exerts dual-mechanism antitumor activity via engagement of the activating receptor CD32a. **Journal for Immunotherapy of Cancer**. https://doi.org/10.1136/jitc-2019-000413 📗
 
+1. Picard, M. et al. (2020). Ileal immune tonus is a prognosis marker of proximal colon cancer in mice and patients. **Cell Death & Differentiation**. https://doi.org/10.1038/s41418-020-00684-w 📗
+
 1. Pilot, T. et al. (2020). Heat shock and HSP70 regulate 5-FU-mediated caspase-1 activation in myeloid-derived suppressor cells and tumor growth in mice. **Journal for ImmunoTherapy of Cancer**. http://dx.doi.org/10.1136/jitc-2019-000478 😞
 
 1. Pires, A. et al. (2020). Immune Remodelling of the Extracellular Matrix Drives Loss of Cancer Stem Cells and Tumor Rejection. **Cancer Immunology Research**. http://doi.org/10.1158/2326-6066.CIR-20-0070 📗
@@ -422,6 +430,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Russo, D. et al. (2020). Expression of P16INK4a in Uveal Melanoma: New Perspectives. **Frontiers in Oncology**. https://doi.org/10.3389/fonc.2020.562074 📗
 
 1. Safari, R. et al. (2020). Ablation of non-coding RNAs affects bovine leukemia virus B lymphocyte proliferation and abrogates oncogenesis. **PLoS Pathogens**. https://doi.org/10.1371/journal.ppat.1008502 😞
+
+1. Safari, H. et al. (2020). Biodegradable, bile salt microparticles forlocalized fat dissolution. **Science Advances**. https://doi.org/10.1126/sciadv.abd8019 😞
 
 1. Saleh, R. et al. (2020). Differential gene expression of tumor-infiltrating CD8+ T cells in advanced versus early-stage colorectal cancer and identification of a gene signature of poor prognosis. **Journal for ImmunoTherapy of Cancer**. http://dx.doi.org/10.1136/jitc-2020-001294 📗
 
