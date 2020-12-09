@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (238)
+* [2020](#2020) (239)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -428,6 +428,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Saliakoura, M. et al. (2020). PLCγ1 suppression promotes the adaptation of KRAS-mutant lung adenocarcinomas to hypoxia. **Nature Cell Biology**. https://doi.org/10.1038/s41556-020-00592-8 😞
 
 1. Samueli, B. et al. (2020). Remote pathology education during the COVID-19 era: Crisis converted to opportunity. **Annals of Diagnostic Pathology**. https://doi.org/10.1016/j.anndiagpath.2020.151612 😞
+
+1. Sarma, J. D. et al. (2020). Ifit2 deficiency restricts microglial activation and leukocyte migration following murine coronavirus (m-CoV) CNS infection. **PLOS Pathogens**. https://doi.org/10.1371/journal.ppat.1009034 📗
 
 1. Schottlaender, L. V. et al. (2020). Bi-allelic JAM2 Variants Lead to Early-Onset Recessive Primary Familial Brain Calcification. **AJHG**. https://doi.org/10.1016/j.ajhg.2020.02.007 😞
 
