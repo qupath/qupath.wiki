@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (234)
+* [2020](#2020) (238)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -273,6 +273,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Lee, K. et al. (2020). _Proline rich 11 (PRR11)_ overexpression amplifies PI3K signaling and promotes antiestrogen resistance in breast cancer. **Nature Communications**. https://doi.org/10.1038/s41467-020-19291-x 📗
 
+1. Li, Q. et al. (2020). Anti-PD-1 antibody-mediated activation of type 17 T-cells undermines checkpoint blockade therapy. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-020-02795-2 😞
+
 1. Liot, S. et al. (2020). Loss of Tenascin-X expression during tumor progression: A new pan-cancer marker. **Matrix Biology Plus**. https://doi.org/10.1016/j.mbplus.2020.100021 😞
 
 1. Liu, B. et al. (2020). Mutant SF3B1 promotes AKT and NF-kB driven mammary tumorigenesis. **Journal of Clinical Investigation**. https://doi.org/10.1172/JCI138315 📗
@@ -333,6 +335,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Mulvaney, E. P. et al. (2020). Efficacy of the thromboxane receptor antagonist _NTP42_ alone, or in combination with sildenafil, in the sugen/hypoxia-induced model of pulmonary arterial hypertension. **European Journal of Pharmacology**. https://doi.org/10.1016/j.ejphar.2020.173658 📗
 
+1. Mustofa, et al. (2020). Polyherbal formula (ASILACT®) induces Milk production in lactating rats through Upregulation of α-Lactalbumin and aquaporin expression. **MBC Complementary Medicine and Therapies**. https://doi.org/10.1186/s12906-020-03152-7 😞
+
 1. Muthalagu, N. et al. (2020). Repression of the Type I Interferon pathway underlies MYC & KRAS-dependent evasion of NK & B cells in Pancreatic Ductal Adenocarcinoma. **Cancer Discovery**. http://doi.org/10.1158/2159-8290.CD-19-0620 😞
 
 1. Mysona, B. A. et al. (2020). QuPath Automated Analysis of Optic Nerve Degeneration in Brown Norway Rats. **Translational Vision Science & Technology**. https://doi.org/10.1167/tvst.9.3.22 📗
@@ -342,6 +346,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Naughton, M. et al. (2020). CCN3 is dynamically regulated by treatment and disease state in multiple sclerosis. **Journal of Neuroinflammation**. https://doi.org/10.1186/s12974-020-02025-7 📗
 
 1. Nejman, D. et al. (2020). The human tumor microbiome is composed of tumor type–specific intracellular bacteria. **Science**. https://doi.org/10.1126/science.aay9189 📗
+
+1. Nerviani, A. et al. (2020). IL-23 skin and joint profiling in psoriatic arthritis: novel perspectives in understanding clinical responses to IL-23 inhibitors. **Annals of the Rheumatic Diseases**. http://dx.doi.org/10.1136/annrheumdis-2020-218186 📗
 
 1. Ng, S. S. et al. (2020). The NK cell granule protein NKG7 regulates cytotoxic granule exocytosis and inflammation. **Nature Immunology**. https://doi.org/10.1038/s41590-020-0758-6 😞
 
@@ -436,6 +442,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Shawer, H. et al. (2020). A missense mutation of ErbB2 produces a novel mouse model of stillbirth associated with a cardiac abnormality but lacking abnormalities of placental structure. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0233007 📗
 
 1. Shochet, G. E. et al. (2020). Integrin alpha-5 silencing leads to myofibroblastic differentiation in IPF-derived human lung fibroblasts. **Therapeutic Advances in Chronic Disease**. https://doi.org/10.1177/2040622320936023 📗
+
+1. Shochet, G. E. et al. (2020). Galectin-3 levels are elevated following nintedanib treatment. **Therapeutic Advances in Chronic Disease**. https://doi.org/10.1177/2040622320968412 📗
 
 1. Siersbaek, R. et al. (2020). IL6/STAT3 Signaling Hijacks Estrogen Receptor α Enhancers to Drive Breast Cancer Metastasis. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2020.06.007 📗
 
