@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (244)
+* [2020](#2020) (251)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -165,6 +165,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Gao, W. et al. (2020). Targeting SKA3 suppresses the proliferation and chemoresistance of laryngeal squamous cell carcinoma via impairing PLK1–AKT axis-mediated glycolysis. **Cell Death & Disease**. https://doi.org/10.1038/s41419-020-03104-6 😞
 
+1. George-Jones, N. A. (2020). MRI Texture Features are Associated with Vestibular Schwannoma Histology. **The Laryngoscope**. https://doi.org/10.1002/lary.29309 📗
+
 1. Ghasemi, F. et al. (2020). High MHC-II expression in Epstein–Barr virus-associated gastric cancers suggests that tumor cells serve an important role in antigen presentation. **Scientific Reports**. https://doi.org/10.1038/s41598-020-71775-4 📗
 
 1. Gil, K. N. et al. (2020). Rorqual whale nasal plugs: protecting the respiratory tract against water entry and barotrauma. **Journal of Experimental Biology**. https://doi.org/10.1242/jeb.219691 📗
@@ -279,6 +281,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Lee, K. et al. (2020). _Proline rich 11 (PRR11)_ overexpression amplifies PI3K signaling and promotes antiestrogen resistance in breast cancer. **Nature Communications**. https://doi.org/10.1038/s41467-020-19291-x 📗
 
+1. Li, B. et al. (2020). Single image super-resolution for whole slide image using convolutional neural networks and self-supervised color normalization. **Medical Image Analysis**. https://doi.org/10.1016/j.media.2020.101938 📗
+
 1. Li, Q. et al. (2020). Anti-PD-1 antibody-mediated activation of type 17 T-cells undermines checkpoint blockade therapy. **Cancer Immunology, Immunotherapy**. https://doi.org/10.1007/s00262-020-02795-2 😞
 
 1. Liot, S. et al. (2020). Loss of Tenascin-X expression during tumor progression: A new pan-cancer marker. **Matrix Biology Plus**. https://doi.org/10.1016/j.mbplus.2020.100021 😞
@@ -379,6 +383,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Owens, R. et al. (2020). Comparison of different anti‐Ki67 antibody clones and hot‐spot sizes for assessing proliferative index and grading in pancreatic neuroendocrine tumours using manual and image analysis. **Histopathology**. https://doi.org/10.1111/his.14200 📗
 
+1. Park, J. A. et al. (2020). GD2 or HER2 targeting T cell engaging bispecific antibodies to treat osteosarcoma. **Journal of Hematology & Oncology**. https://doi.org/10.1186/s13045-020-01012-y 😞
+
 1. Patel, K. S. et al. (2020). Decorin expression is associated with predictive diffusion MR phenotypes of anti-VEGF efficacy in glioblastoma. **Scientific Reports**. https://doi.org/10.1038/s41598-020-71799-w 📗
 
 1. Peluso, M. O. et al. (2020). The Fully human anti-CD47 antibody SRF231 exerts dual-mechanism antitumor activity via engagement of the activating receptor CD32a. **Journal for Immunotherapy of Cancer**. https://doi.org/10.1136/jitc-2019-000413 📗
@@ -471,6 +477,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Starkl, P. et al. (2020). IgE Effector Mechanisms, in Concert with Mast Cells, Contribute to Acquired Host Defense against _Staphylococcus aureus_. **Immunity**. https://doi.org/10.1016/j.immuni.2020.08.002 📗
 
+1. Stępniewski, J. et al. (2020). Human Induced Pluripotent Stem Cell-Derived Cardiomyocytes, in Contrast to Adipose Tissue-Derived Stromal Cells, Efficiently Improve Heart Function in Murine Model of Myocardial Infarction. **Biomedicines**. https://doi.org/10.3390/biomedicines8120578 📗
+
 1. Stranahan, L. W. et al. (2020). Evaluation of the Efficacy of the _Brucella canis_ RM6/66 ΔvjbR Vaccine Candidate for Protection against B. _canis_ Infection in Mice. **mSphere**. https://doi.org/10.1128/mSphere.00172-20 📗
 
 1. Swiderska-Chadaj, Z. et al. (2020). Impact of rescanning and normalization on convolutional neural network performance in multi-center, whole-slide classification of prostate cancer. **Scientific Reports**. https://doi.org/10.1038/s41598-020-71420-0 📗
@@ -480,6 +488,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Tedeschi, A. et al. (2020). Cep55 promotes cytokinesis of neural progenitors but is dispensable for most mammalian cell divisions. **Nature Communications**. https://doi.org/10.1038/s41467-020-15359-w 📗
 
 1. Tiwari, L. et al. (2020). Clinico‐pathological correlation of optical fluorescence imaging in oral mucosal lesions. **Oral Diseases**. https://doi.org/10.1111/odi.13334 📗
+
+1. Tkachev, S. Y. et al. (2020). Visualization of different anatomical parts of the enucleated human eye using X-ray micro-CT imaging. **Experimental Eye Research**. https://doi.org/10.1016/j.exer.2020.108394 📗
 
 1. Tratwal, J. et al. (2020). _MarrowQuant_ Across Aging and Aplasia: A Digital Pathology Workflow for Quantification of Bone Marrow Compartments in Histological Sections. **Frontiers in Endocrinology**. https://doi.org/10.3389/fendo.2020.00480 📗
 
@@ -498,6 +508,8 @@ https://doi.org/10.1016/j.nbd.2020.105173 📗
 
 1. Wakashin, H. et al. (2020). APOL1 renal risk variants exacerbate podocyte injury by increasing inflammatory stress. **BMC Nephrology**. https://doi.org/10.1186/s12882-020-01995-3 😞
 
+1. Wang, A. et al. (2020). Treatment of granuloma annulare and suppression of proinflammatory cytokine activity with tofacitinib. **Journal of Allergy and Clinical Immunology**. https://doi.org/10.1016/j.jaci.2020.10.012 😞
+
 1. Wheeler, D. A. et al. (2020). Molecular Features of Cancers Exhibiting Exceptional Responses to Treatment. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2020.10.015 📗
 
 1. Wirta, E-V. et al. (2020). Prognostic Value of Immune Environment Analysis in Small Bowel Adenocarcinomas with Verified Mutational Landscape and Predisposing Conditions. **Cancers**. https://doi.org/10.3390/cancers12082018 📗
@@ -509,6 +521,8 @@ https://doi.org/10.1016/j.nbd.2020.105173 📗
 1. Xie, C. et al. (2020). Immune checkpoint blockade in combination with stereotactic body radiotherapy in patients with metastatic pancreatic ductal adenocarcinoma. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-19-3624 😞
 
 1. Yang, T. et al. (2020). Small-molecule modulation of the p75 neurotrophin receptor inhibits a wide range of tau molecular pathologies and their sequelae in P301S tauopathy mice. **Acta Neuropathologica Communications**. https://doi.org/10.1186/s40478-020-01034-0 😞
+
+1. Yatsenko, A. A. et al. (2020). Cultivation of Melanoma Cells in vitro on a 3D Scaffold Prepared on the Basis of Gelatin. **Cell and Tissue Biology**. https://doi.org/10.1134/S1990519X20060097 😞
 
 1. Yu, M. et al. (2020). Islet transplantation in the subcutaneous space achieves long-term euglycaemia in preclinical models of type 1 diabetes. **Nature Metabolism**. https://doi.org/10.1038/s42255-020-0269-7 📗
 
