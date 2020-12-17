@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (251)
+* [2020](#2020) (253)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -455,6 +455,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Sebastiano, M. R. et al. (2020). ACSL3–PAI-1 signaling axis mediates tumor-stroma cross-talk promoting pancreatic cancer progression. **Science Advances**. https://doi.org/10.1126/sciadv.abb9200 😞
 
+1. Seok, J. Y. et al. (2020). TROP-2, 5hmC, and IDH1 Expression in Anaplastic Thyroid Carcinoma. **International Journal of Surgical Pathology**. https://doi.org/10.1177/1066896920978597 📗
+
 1. Sharps, M. C. et al. (2020). Increased Placental Macrophages and a Pro‐inflammatory Profile in Placentas and Maternal Serum in Infants with a Decreased Growth Rate in the Third Trimester of Pregnancy. **American Journal of Reproductive Immunology**. https://doi.org/10.1111/aji.13267 😞
 
 1. Shawer, H. et al. (2020). A missense mutation of ErbB2 produces a novel mouse model of stillbirth associated with a cardiac abnormality but lacking abnormalities of placental structure. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0233007 📗
@@ -523,6 +525,8 @@ https://doi.org/10.1016/j.nbd.2020.105173 📗
 1. Yang, T. et al. (2020). Small-molecule modulation of the p75 neurotrophin receptor inhibits a wide range of tau molecular pathologies and their sequelae in P301S tauopathy mice. **Acta Neuropathologica Communications**. https://doi.org/10.1186/s40478-020-01034-0 😞
 
 1. Yatsenko, A. A. et al. (2020). Cultivation of Melanoma Cells in vitro on a 3D Scaffold Prepared on the Basis of Gelatin. **Cell and Tissue Biology**. https://doi.org/10.1134/S1990519X20060097 😞
+
+1. Yildiz, S. et al. (2020). Respiratory tissue-associated commensal bacteria offer therapeutic potential against pneumococcal colonization. **eLife**. https://doi.org/10.7554/eLife.53581 😞
 
 1. Yu, M. et al. (2020). Islet transplantation in the subcutaneous space achieves long-term euglycaemia in preclinical models of type 1 diabetes. **Nature Metabolism**. https://doi.org/10.1038/s42255-020-0269-7 📗
 
