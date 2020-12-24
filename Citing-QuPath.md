@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (253)
+* [2020](#2020) (262)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -48,6 +48,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Ataca, D. et al. (2020). The secreted protease Adamts18 links hormone action to activation of the mammary stem cell niche. **Nature Communications**. https://doi.org/10.1038/s41467-020-15357-y 😞
 
 1. Balancin, M. L. et al. (2020). An integrative histopathologic clustering model based on immuno‐matrix elements to predict the risk of death in malignant mesothelioma. **Cancer Medicine**. https://doi.org/10.1002/cam4.3111 📗
+
+1. Banville, A. C. et al. (2020). Co-expression patterns of chimeric antigen receptor (CAR)-T cell target antigens in primary and recurrent ovarian cancer. **Gynecologic Oncology**. https://doi.org/10.1016/j.ygyno.2020.12.005 😞
 
 1. Bartolomé-Casado, R. et al. (2020). CD4+ T cells persist for years in the human small intestine and display a TH1 cytokine profile. **Mucosal Immunology**. https://doi.org/10.1038/s41385-020-0315-5 📗
 
@@ -167,6 +169,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. George-Jones, N. A. (2020). MRI Texture Features are Associated with Vestibular Schwannoma Histology. **The Laryngoscope**. https://doi.org/10.1002/lary.29309 📗
 
+1. Georges, N. D. R. et al. (2020). Tumour budding and CD8+ T‐cells: “attackers” and “defenders” in rectal cancer with and without neoadjuvant chemoradiotherapy. **Histopathology**. https://doi.org/10.1111/his.14319 📗
+
 1. Ghasemi, F. et al. (2020). High MHC-II expression in Epstein–Barr virus-associated gastric cancers suggests that tumor cells serve an important role in antigen presentation. **Scientific Reports**. https://doi.org/10.1038/s41598-020-71775-4 📗
 
 1. Gil, K. N. et al. (2020). Rorqual whale nasal plugs: protecting the respiratory tract against water entry and barotrauma. **Journal of Experimental Biology**. https://doi.org/10.1242/jeb.219691 📗
@@ -207,6 +211,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Herrspiegel, C. et al. (2020). Digital morphometry of tumor nuclei correlates to BAP-1 status, monosomy 3, gene expression class and survival in uveal melanoma. **Experimental Eye Research**. https://doi.org/10.1016/j.exer.2020.107987 📗
 
+1. Hewitt, G. et al. (2020). Defective ALC1 nucleosome remodeling confers PARPi sensitization and synthetic lethality with HRD. **Molecular Cell**. https://doi.org/10.1016/j.molcel.2020.12.006 📗
+
 1. Holczer, M. et al. (2020). Fine-tuning of AMPK–ULK1–mTORC1 regulatory triangle is crucial for autophagy oscillation. **Scientific Reports**. https://doi.org/10.1038/s41598-020-75030-8 😞
 
 1. Huang, A. Y-S. et al. (2020). Region-Specific Transcriptional Control of Astrocyte Function Oversees Local Circuit Activities. **Neuron**. https://doi.org/10.1016/j.neuron.2020.03.025 📗
@@ -238,6 +244,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Kaalund, S. S. et al. (2020). Locus coeruleus pathology in progressive supranuclear palsy, and its relation to disease severity. **Acta Neuropathologica Communications**. https://doi.org/10.1186/s40478-020-0886-0 😞
 
 1. Kalish, B. T. et al. (2020). Single-nucleus RNA sequencing of mouse auditory cortex reveals critical period triggers and brakes. **PNAS**. https://doi.org/10.1073/pnas.1920433117 📗
+
+1. Karkampouna, S. et al. (2020). Stroma Transcriptomic and Proteomic Profile of Prostate Cancer Metastasis Xenograft Models Reveals Prognostic Value of Stroma Signatures. **Cancers**. https://doi.org/10.3390/cancers12123786 📗
 
 1. Karn, T. et al. (2020). A small hypoxia signature predicted pCR response to bevacizumab in the neoadjuvant GeparQuinto breast cancer trial. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-19-1954 📗
 
@@ -317,6 +325,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Mast, N. et al. (2020). CYP46A1-dependent and independent effects of efavirenz treatment. **Brain Communications**. https://doi.org/10.1093/braincomms/fcaa180 📗
 
+1. Mayer, A. et al. (2020). Role of Hypoxia and the Adenosine System in Immune Evasion and Prognosis of Patients with Brain Metastases of Melanoma: A Multiplex Whole Slide Immunofluorescence Study. **Cancers**. https://doi.org/10.3390/cancers12123753 📗
+
 1. McBurney-Lin, J. et al. (2020). Bidirectional pharmacological perturbations of the noradrenergic system differentially affect tactile detection. **Neuropharmacology**. https://doi.org/10.1016/j.neuropharm.2020.108151 📗
 
 1. McLeod, R. et al. (2020). First-in-human study of AT13148, a dual ROCK-AKT inhibitor in patients with solid tumors. **Clinical Cancer Research**. https://doi.org/10.1158/1078-0432.CCR-20-0700 📗
@@ -326,6 +336,10 @@ The following key indicates what, if anything, was cited in the main references 
 1. Merritt, C. R. et al. (2020). Multiplex digital spatial profiling of proteins and RNA in fixed tissue. **Nature Biotechnology**. https://doi.org/10.1038/s41587-020-0472-9 😞
 
 1. Milan, M. et al. (2020). Pancreatic Cancer Cells Require the Transcription Factor MYRF to Maintain ER Homeostasis. **Developmental Cell**. https://doi.org/10.1016/j.devcel.2020.09.011 📗
+
+1. Miles, G. J. et al. (2020). Evaluating and comparing immunostaining and computational methods for spatial profiling of drug response in patient-derived explants. **Laboratory Investigation**. https://doi.org/10.1038/s41374-020-00511-3 📗
+
+1. Millar, E. K. A. et al. (2020). Tumour Stroma Ratio Assessment Using Digital Image Analysis Predicts Survival in Triple Negative and Luminal Breast Cancer. **Cancers**. https://doi.org/10.3390/cancers12123749 📗
 
 1. Milne, E. et al. (2020). Cytological and microbiological characteristics of middle ear effusions in brachycephalic dogs. **Journal of Veterinary Internal Medicine**. https://doi.org/10.1111/jvim.15792 📗
 
@@ -455,6 +469,8 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Sebastiano, M. R. et al. (2020). ACSL3–PAI-1 signaling axis mediates tumor-stroma cross-talk promoting pancreatic cancer progression. **Science Advances**. https://doi.org/10.1126/sciadv.abb9200 😞
 
+1. Semba, T. et al. (2020). Lung Adenocarcinoma Mouse Models Based on Orthotopic Transplantation of Syngeneic Tumor-Initiating Cells Expressing EpCAM, SCA-1, and Ly6d. **Cancers**. https://doi.org/10.3390/cancers12123805 📗
+
 1. Seok, J. Y. et al. (2020). TROP-2, 5hmC, and IDH1 Expression in Anaplastic Thyroid Carcinoma. **International Journal of Surgical Pathology**. https://doi.org/10.1177/1066896920978597 📗
 
 1. Sharps, M. C. et al. (2020). Increased Placental Macrophages and a Pro‐inflammatory Profile in Placentas and Maternal Serum in Infants with a Decreased Growth Rate in the Third Trimester of Pregnancy. **American Journal of Reproductive Immunology**. https://doi.org/10.1111/aji.13267 😞
@@ -496,6 +512,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Tratwal, J. et al. (2020). _MarrowQuant_ Across Aging and Aplasia: A Digital Pathology Workflow for Quantification of Bone Marrow Compartments in Histological Sections. **Frontiers in Endocrinology**. https://doi.org/10.3389/fendo.2020.00480 📗
 
 1. Tsunoda, Y. et al. (2020). Expression level of long noncoding RNA H19 of normotensive placentas in late pregnancy relates to the fetal growth restriction. **Journal of Obstetrics and Gynaecology Research**. https://doi.org/10.1111/jog.14260 📗
+
+1. Tuominen, S. et al. (2020). Evaluation of [18F]F-DPA as a target for TSPO in head and neck cancer under normal conditions and after radiotherapy. **European Journal of Nuclear Medicine and Molecular Imaging**. https://doi.org/10.1007/s00259-020-05115-z 📗
 
 1. Van Looveren, K. et al. (2020). Glucocorticoids limit lipopolysaccharide‐induced lethal inflammation by a double control system. **EMBO Reports**. https://doi.org/10.15252/embr.201949762 😞
 
