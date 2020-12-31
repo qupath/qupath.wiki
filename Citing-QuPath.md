@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (263)
+* [2020](#2020) (264)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -480,6 +480,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Shochet, G. E. et al. (2020). Integrin alpha-5 silencing leads to myofibroblastic differentiation in IPF-derived human lung fibroblasts. **Therapeutic Advances in Chronic Disease**. https://doi.org/10.1177/2040622320936023 📗
 
 1. Shochet, G. E. et al. (2020). Galectin-3 levels are elevated following nintedanib treatment. **Therapeutic Advances in Chronic Disease**. https://doi.org/10.1177/2040622320968412 📗
+
+1. Sidi, F. A. et al. (2020). PD-L1 Multiplex and Quantitative Image Analysis for Molecular Diagnostics. **Cancers**. https://doi.org/10.3390/cancers13010029 📗
 
 1. Siersbaek, R. et al. (2020). IL6/STAT3 Signaling Hijacks Estrogen Receptor α Enhancers to Drive Breast Cancer Metastasis. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2020.06.007 📗
 
