@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (262)
+* [2020](#2020) (263)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
@@ -514,6 +514,8 @@ The following key indicates what, if anything, was cited in the main references 
 1. Tsunoda, Y. et al. (2020). Expression level of long noncoding RNA H19 of normotensive placentas in late pregnancy relates to the fetal growth restriction. **Journal of Obstetrics and Gynaecology Research**. https://doi.org/10.1111/jog.14260 📗
 
 1. Tuominen, S. et al. (2020). Evaluation of [18F]F-DPA as a target for TSPO in head and neck cancer under normal conditions and after radiotherapy. **European Journal of Nuclear Medicine and Molecular Imaging**. https://doi.org/10.1007/s00259-020-05115-z 📗
+
+1. Van Gils, N. et al. (2020). IGFBP7 activates retinoid acid–induced responses in acute myeloid leukemia stem and progenitor cells. **Blood Advances**. https://doi.org/10.1182/bloodadvances.2020002812 😞
 
 1. Van Looveren, K. et al. (2020). Glucocorticoids limit lipopolysaccharide‐induced lethal inflammation by a double control system. **EMBO Reports**. https://doi.org/10.15252/embr.201949762 😞
 
