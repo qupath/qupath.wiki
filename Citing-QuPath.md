@@ -26,14 +26,27 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2020](#2020) (264)
+* [2021](#2021) (3)
+* [2020](#2020) (265)
 * [2019](#2019) (144)
 * [2018](#2018) (48)
 * [2017](#2017) (5)
 
+### 2021
+
+1. Grisaru-Tal, S. et al. (2021). Primary tumors from mucosal barrier organs drive unique eosinophil infiltration patterns and clinical associations. **OncoImmunology**. https://doi.org/10.1080/2162402X.2020.1859732 📗
+
+1. Luchicchi, A. et al. (2021). Axon‐myelin unit blistering as early event in MS normal appearing white matter. **Annals of Neurology**. https://doi.org/10.1002/ana.26014 😞
+
+1. Wang, X. et al. (2021). White button mushroom (Agaricus bisporus) disrupts androgen receptor signaling in human prostate cancer cells and patient-derived xenograft. **The Journal of Nutritional Biochemistry**. https://doi.org/10.1016/j.jnutbio.2020.108580 😞
+
+[Top](#contents)
+
 ### 2020
 
 1. Abengozar-Muela, M. et al. (2020). Diverse immune environments in human lung tuberculosis granulomas assessed by quantitative multiplexed immunofluorescence. **Modern Pathology**. https://doi.org/10.1038/s41379-020-0600-6 📗
+
+1. Abdullahi Sidi, F. et al. (2020). PD-L1 Multiplex and Quantitative Image Analysis for Molecular Diagnostics. **Cancers**. https://doi.org/10.3390/cancers13010029 📗
 
 1. Aguanno, D. et al. (2020). The intestinal quorum sensing 3-oxo-C12:2 Acyl homoserine lactone limits cytokine-induced tight junction disruption. **Tissue Barriers**. https://doi.org/10.1080/21688370.2020.1832877 📗
 
