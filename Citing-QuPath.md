@@ -50,7 +50,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Baldavira, C. M. et al. (2021). The expression patterns and prognostic significance of pleckstrin homology-like domain family A (PHLDA) in lung cancer and malignant mesothelioma. **Journal of Thoracic Disease**. https://dx.doi.org/10.21037/jtd-20-2909 😞
 
-1. Balkrishna, A. et al. (2021). Supercritical Fluid Extract of _Putranjiva roxburghii_ Wall. Seeds Mitigates Fertility Impairment in a Zebrafish Model. https://doi.org/10.3390/molecules26041020 📗
+1. Balkrishna, A. et al. (2021). Supercritical Fluid Extract of _Putranjiva roxburghii_ Wall. Seeds Mitigates Fertility Impairment in a Zebrafish Model. **Molecules**. https://doi.org/10.3390/molecules26041020 📗
 
 1. Barber-Axthelm, I. M. et al. (2021). Stem cell–derived CAR T cells traffic to HIV reservoirs in macaques. **JCI Insight**. https://doi.org/10.1172/jci.insight.141502 📗
 
@@ -144,7 +144,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Liu, X. et al. (2021). Modelling human blastocysts by reprogramming fibroblasts into iBlastoids. **Nature**. https://doi.org/10.1038/s41586-021-03372-y 📗
 
-1. López-Martínez, S. et al. (2021). A Natural Xenogeneic Endometrial Extracellular Matrix Hydrogel Toward Improving Current Human _in vitro_ Models and Future _in vivo_ Applications. https://doi.org/10.3389/fbioe.2021.639688 📗
+1. López-Martínez, S. et al. (2021). A Natural Xenogeneic Endometrial Extracellular Matrix Hydrogel Toward Improving Current Human _in vitro_ Models and Future _in vivo_ Applications. **Frontiers in Bioengineering and Biotechnology**. https://doi.org/10.3389/fbioe.2021.639688 📗
 
 1. Luchicchi, A. et al. (2021). Axon‐myelin unit blistering as early event in MS normal appearing white matter. **Annals of Neurology**. https://doi.org/10.1002/ana.26014 😞
 
@@ -230,7 +230,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Su, Y. et al. (2021). CD11c-CD8 Spatial Cross Presentation: A Novel Approach to Link Immune Surveillance and Patient Survival in Soft Tissue Sarcoma. **Cancers**. https://doi.org/10.3390/cancers13051175 📗
 
-1. Sun, Z. et al. (2021). Developing an enhanced 7-color multiplex IHC protocol to dissect immune infiltration in human cancers. **PLOS ONE** https://doi.org/10.1371/journal.pone.0247238 📗
+1. Sun, Z. et al. (2021). Developing an enhanced 7-color multiplex IHC protocol to dissect immune infiltration in human cancers. **PLOS ONE**. https://doi.org/10.1371/journal.pone.0247238 📗
 
 1. Van Hove, L. et al. (2021). Fibrotic enzymes modulate wound‐induced skin tumorigenesis. **EMBO Reports**. https://doi.org/10.15252/embr.202051573 😞
 
