@@ -26,7 +26,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 ### Contents
 
-* [2021](#2021) (153)
+* [2021](#2021) (154)
 * [2020](#2020) (265)
 * [2019](#2019) (145)
 * [2018](#2018) (48)
@@ -35,6 +35,8 @@ The following key indicates what, if anything, was cited in the main references 
 ### 2021
 
 1. Affo, S. et al. (2021). Promotion of cholangiocarcinoma growth by diverse cancer-associated fibroblast subpopulations. **Cancer Cell**. https://doi.org/10.1016/j.ccell.2021.03.012 📗
+
+1. Ahtianinen, M. et al. (2021). Immune Contexture of MMR-Proficient Primary Colorectal Cancer and Matched Liver and Lung Metastases. **Cancers**. https://doi.org/10.3390/cancers13071530 📗
 
 1. Al-Sahaf, S. et al. (2021). Increased Abundance of Tumour-Associated Neutrophils in HPV-Negative Compared to HPV-Positive Oropharyngeal Squamous Cell Carcinoma Is Mediated by IL-1R Signalling. **Frontiers in Oral Health**. https://doi.org/10.3389/froh.2021.604565 📗
 
