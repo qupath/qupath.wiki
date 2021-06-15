@@ -1172,7 +1172,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Suarez-Carmona, M. et al. (2019). CCR5 status and metastatic progression in colorectal cancer. **OncoImmunology**. https://doi.org/10.1080/2162402X.2019.1626193 📗
 
-1. Sudoyo, A. W. et al. (2019). Increased CD8 Tumor Infiltrating Lymphocytes in Colorectal Cancer Microenvironment Supports an Adaptive Immune Resistance Mechanism of PD-L1 Expression. **Asian Pacific Journal of Cancer Prevention**. 10.31557/APJCP.2019.20.11.3421 📗
+1. Sudoyo, A. W. et al. (2019). Increased CD8 Tumor Infiltrating Lymphocytes in Colorectal Cancer Microenvironment Supports an Adaptive Immune Resistance Mechanism of PD-L1 Expression. **Asian Pacific Journal of Cancer Prevention**. https://doi.org/10.31557/apjcp.2019.20.11.3421 📗
 
 1. Tam, O. H. et al. (2019). Postmortem Cortex Samples Identify Distinct Molecular Subtypes of ALS: Retrotransposon Activation, Oxidative Stress, and Activated Glia. **Cell Reports**. https://doi.org/10.1016/j.celrep.2019.09.066 📗
 
