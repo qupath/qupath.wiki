@@ -980,7 +980,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Choudhury, S. R. et al. (2019). Dipeptidase-1 Is an Adhesion Receptor for Neutrophil Recruitment in Lungs and Liver. **Cell**. https://doi.org/10.1016/j.cell.2019.07.017 📗
 
-1. Damgaard, R. B. et al. (2019). OTULIN deficiency in ORAS causes cell type‐specific LUBAC degradation, dysregulated TNF signalling and cell death.  **EMBO Molecular Medicine**.  https://doi.org/10.15252/emmm.201809324 📗
+1. Damgaard, R. B. et al. (2019). OTULIN deficiency in ORAS causes cell type‐specific LUBAC degradation, dysregulated TNF signalling and cell death. **EMBO Molecular Medicine**.  https://doi.org/10.15252/emmm.201809324 📗
 
 1. Dawson, H. et al. (2019). Tumour Budding/T‐cell infiltrates in Colorectal Cancer: Proposal of a Novel Combined Score. **Histopathology**. https://doi.org/10.1111/his.14006 📗
 
