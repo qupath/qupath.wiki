@@ -890,8 +890,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Van Looveren, K. et al. (2020). Glucocorticoids limit lipopolysaccharide‐induced lethal inflammation by a double control system. **EMBO Reports**. https://doi.org/10.15252/embr.201949762 😞
 
-1. Varea, O. et al. (2020). Suppression of glycogen synthesis as a treatment for Lafora disease: Establishing the window of opportunity. **Neurobiology of Disease**. 
-https://doi.org/10.1016/j.nbd.2020.105173 📗
+1. Varea, O. et al. (2020). Suppression of glycogen synthesis as a treatment for Lafora disease: Establishing the window of opportunity. **Neurobiology of Disease**. https://doi.org/10.1016/j.nbd.2020.105173 📗
 
 1. Vaysse, P-M. et al. (2020). Stromal vapors for real-time molecular guidance of breast-conserving surgery. **Scientific Reports**. https://doi.org/10.1038/s41598-020-77102-1 😞
 
