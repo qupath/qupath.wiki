@@ -464,7 +464,7 @@ The following key indicates what, if anything, was cited in the main references 
 
 1. Challoner, B. R. et al. (2020). Computational image analysis of T-cell infiltrates in resectable gastric cancer: association with survival and molecular subtypes. **Journal of the National Cancer Institute**. https://doi.org/10.1093/jnci/djaa051 📗
 
-1. Chatzopoulos, K. et al. (2020). Transcriptomic and Immunophenotypic Characterization of Tumor Immune Microenvironment in Squamous Cell Carcinoma of the Oral Tongue. **Head and Neck Pathology**. 📗
+1. Chatzopoulos, K. et al. (2020). Transcriptomic and Immunophenotypic Characterization of Tumor Immune Microenvironment in Squamous Cell Carcinoma of the Oral Tongue. **Head and Neck Pathology**. https://doi.org/10.1007/s12105-020-01229-w 📗
 
 1. Chaursiya, S. et al. (2020). Oncolytic poxvirus CF33-hNIS-ΔF14.5 favorably modulates tumor immune microenvironment and works synergistically with anti-PD-L1 antibody in a triple-negative breast cancer model. **OncoImmunology**. https://doi.org/10.1080/2162402X.2020.1729300 😞
 
