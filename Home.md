@@ -1,6 +1,16 @@
+# QuPath's documentation has moved!
+
+**You can now find it at http://qupath.readthedocs.io**
+
+*This page is very out of date - it refers to QuPath v0.1.2 and earlier.*
+
+*For recent versions of QuPath, please use [ReadTheDocs](http://qupath.readthedocs.io), [YouTube](http://youtube.com/c/qupath) or ask for help on the forum at https://forum.image.sc/tag/qupath*
+
+-----
+
 ## Welcome to the QuPath wiki!
 
-This is the main place for **QuPath** documentation, to help you become familiar with using QuPath for whole slide image analysis.
+This ~is~ **was** the main place for **QuPath** documentation, to help you become familiar with using QuPath for whole slide image analysis.
 
 ![QuPath logo](wiki/images/qupath_128.png)
 
